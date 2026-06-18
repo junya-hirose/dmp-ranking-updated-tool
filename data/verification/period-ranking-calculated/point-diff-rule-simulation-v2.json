@@ -1,0 +1,4203 @@
+{
+  "generatedAt": "2026-05-21T06:20:59.888Z",
+  "periods": {
+    "2018": {
+      "totalDiffPlayers": 3,
+      "resolved": 3,
+      "unresolved": 0,
+      "positivePlayers": 3,
+      "positiveResolved": 3,
+      "negativePlayers": 0,
+      "negativeResolved": 0,
+      "positiveSubtractTournaments": [
+        {
+          "period": "2018",
+          "date": "2018/04/21",
+          "tournamentKey": "1-32-1",
+          "name": "グランプリ6th",
+          "eventType": "GP",
+          "format": "アドバンス",
+          "players": 3,
+          "totalPoints": 720,
+          "totalDiff": 720,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=1&EventID=32&Seq=1"
+        }
+      ],
+      "negativeFreedTournaments": [],
+      "largeTournamentsInNegativePlayers": [],
+      "unresolvedPlayers": [],
+      "players": [
+        {
+          "playerId": 2485,
+          "name": "765",
+          "diff": 240,
+          "adjustment": -240,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "1-32-1",
+              "date": "2018/04/21",
+              "tournament": "グランプリ6th",
+              "points": 240
+            }
+          ]
+        },
+        {
+          "playerId": 15539,
+          "name": "旧多",
+          "diff": 240,
+          "adjustment": -240,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "1-32-1",
+              "date": "2018/04/21",
+              "tournament": "グランプリ6th",
+              "points": 240
+            }
+          ]
+        },
+        {
+          "playerId": 12407,
+          "name": "＠naru",
+          "diff": 240,
+          "adjustment": -240,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "1-32-1",
+              "date": "2018/04/21",
+              "tournament": "グランプリ6th",
+              "points": 240
+            }
+          ]
+        }
+      ]
+    },
+    "2022-2nd": {
+      "totalDiffPlayers": 31,
+      "resolved": 0,
+      "unresolved": 31,
+      "positivePlayers": 0,
+      "positiveResolved": 0,
+      "negativePlayers": 31,
+      "negativeResolved": 0,
+      "positiveSubtractTournaments": [],
+      "negativeFreedTournaments": [],
+      "largeTournamentsInNegativePlayers": [
+        {
+          "period": "2022-2nd",
+          "date": "2022/10/01",
+          "tournamentKey": "3954-128-1",
+          "name": "GP1日目CS1",
+          "eventType": "CS",
+          "format": "アドバンス",
+          "players": 3,
+          "totalPoints": 1272,
+          "totalDiff": -450,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3954&EventID=128&Seq=1"
+        },
+        {
+          "period": "2022-2nd",
+          "date": "2022/10/01",
+          "tournamentKey": "3954-128-3",
+          "name": "GP1日目CS3",
+          "eventType": "CS",
+          "format": "アドバンス",
+          "players": 2,
+          "totalPoints": 312,
+          "totalDiff": -200,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3954&EventID=128&Seq=3"
+        },
+        {
+          "period": "2022-2nd",
+          "date": "2022/10/02",
+          "tournamentKey": "3954-128-4",
+          "name": "GP2日目CS1",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 72,
+          "totalDiff": -250,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3954&EventID=128&Seq=4"
+        },
+        {
+          "period": "2022-2nd",
+          "date": "2022/10/02",
+          "tournamentKey": "3954-128-6",
+          "name": "GP2日目CS3",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 72,
+          "totalDiff": -100,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3954&EventID=128&Seq=6"
+        }
+      ],
+      "unresolvedPlayers": [
+        {
+          "playerId": 1567,
+          "name": "UMEBA",
+          "diff": -50,
+          "adjustment": -14150,
+          "adjustedDiff": -14200,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 886,
+          "name": "あーしぇ",
+          "diff": -50,
+          "adjustment": -10029,
+          "adjustedDiff": -10079,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "adjustment": -5894,
+          "adjustedDiff": -6044,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "adjustment": -3987,
+          "adjustedDiff": -4037,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 29984,
+          "name": "しあ一ん",
+          "diff": -250,
+          "adjustment": -3947,
+          "adjustedDiff": -4197,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "adjustment": -4067,
+          "adjustedDiff": -4167,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 66984,
+          "name": "百鬼夜行",
+          "diff": -50,
+          "adjustment": -1575,
+          "adjustedDiff": -1625,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 699,
+          "name": "しろ",
+          "diff": -150,
+          "adjustment": -2599,
+          "adjustedDiff": -2749,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 243,
+          "name": "緑おでん",
+          "diff": -50,
+          "adjustment": -3185,
+          "adjustedDiff": -3235,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 8586,
+          "name": "キズナ",
+          "diff": -50,
+          "adjustment": -1787,
+          "adjustedDiff": -1837,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 24608,
+          "name": "まゆずみ",
+          "diff": -100,
+          "adjustment": -2629,
+          "adjustedDiff": -2729,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "adjustment": -3280,
+          "adjustedDiff": -3430,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 29684,
+          "name": "卜モ八⺍匕ー",
+          "diff": -250,
+          "adjustment": -3090,
+          "adjustedDiff": -3340,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 35741,
+          "name": "コットン",
+          "diff": -50,
+          "adjustment": -1495,
+          "adjustedDiff": -1545,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 5703,
+          "name": "志乃",
+          "diff": -1000,
+          "adjustment": -1059,
+          "adjustedDiff": -2059,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 71535,
+          "name": "タナトスの花",
+          "diff": -50,
+          "adjustment": -1160,
+          "adjustedDiff": -1210,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 40904,
+          "name": "とひおな",
+          "diff": -100,
+          "adjustment": -597,
+          "adjustedDiff": -697,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 10061,
+          "name": "コーオン",
+          "diff": -50,
+          "adjustment": -610,
+          "adjustedDiff": -660,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 69644,
+          "name": "(ノリマキ)",
+          "diff": -500,
+          "adjustment": -1190,
+          "adjustedDiff": -1690,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 75666,
+          "name": "せイ帝",
+          "diff": -100,
+          "adjustment": -822,
+          "adjustedDiff": -922,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 52354,
+          "name": "あんこ玉",
+          "diff": -50,
+          "adjustment": -470,
+          "adjustedDiff": -520,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 7033,
+          "name": "たん",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 65775,
+          "name": "浮球",
+          "diff": -50,
+          "adjustment": -25,
+          "adjustedDiff": -75,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 78114,
+          "name": "言葉狩りのゾロ",
+          "diff": -100,
+          "adjustment": -250,
+          "adjustedDiff": -350,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 44767,
+          "name": "tatu/",
+          "diff": -150,
+          "adjustment": -300,
+          "adjustedDiff": -450,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 65971,
+          "name": "とろろだるま",
+          "diff": -100,
+          "adjustment": -50,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 80635,
+          "name": "Genji_Star",
+          "diff": -50,
+          "adjustment": -150,
+          "adjustedDiff": -200,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 13181,
+          "name": "Yoshiki.",
+          "diff": -50,
+          "adjustment": -50,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 44081,
+          "name": "マカク",
+          "diff": -100,
+          "adjustment": -25,
+          "adjustedDiff": -125,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 93586,
+          "name": "楪",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 76091,
+          "name": "雪化粧🏢◆🐧",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        }
+      ],
+      "players": [
+        {
+          "playerId": 1567,
+          "name": "UMEBA",
+          "diff": -50,
+          "adjustment": -14150,
+          "adjustedDiff": -14200,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 886,
+          "name": "あーしぇ",
+          "diff": -50,
+          "adjustment": -10029,
+          "adjustedDiff": -10079,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "adjustment": -5894,
+          "adjustedDiff": -6044,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "adjustment": -3987,
+          "adjustedDiff": -4037,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 29984,
+          "name": "しあ一ん",
+          "diff": -250,
+          "adjustment": -3947,
+          "adjustedDiff": -4197,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "adjustment": -4067,
+          "adjustedDiff": -4167,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 66984,
+          "name": "百鬼夜行",
+          "diff": -50,
+          "adjustment": -1575,
+          "adjustedDiff": -1625,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 699,
+          "name": "しろ",
+          "diff": -150,
+          "adjustment": -2599,
+          "adjustedDiff": -2749,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 243,
+          "name": "緑おでん",
+          "diff": -50,
+          "adjustment": -3185,
+          "adjustedDiff": -3235,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 8586,
+          "name": "キズナ",
+          "diff": -50,
+          "adjustment": -1787,
+          "adjustedDiff": -1837,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 24608,
+          "name": "まゆずみ",
+          "diff": -100,
+          "adjustment": -2629,
+          "adjustedDiff": -2729,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "adjustment": -3280,
+          "adjustedDiff": -3430,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 29684,
+          "name": "卜モ八⺍匕ー",
+          "diff": -250,
+          "adjustment": -3090,
+          "adjustedDiff": -3340,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 35741,
+          "name": "コットン",
+          "diff": -50,
+          "adjustment": -1495,
+          "adjustedDiff": -1545,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 5703,
+          "name": "志乃",
+          "diff": -1000,
+          "adjustment": -1059,
+          "adjustedDiff": -2059,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 71535,
+          "name": "タナトスの花",
+          "diff": -50,
+          "adjustment": -1160,
+          "adjustedDiff": -1210,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 40904,
+          "name": "とひおな",
+          "diff": -100,
+          "adjustment": -597,
+          "adjustedDiff": -697,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 10061,
+          "name": "コーオン",
+          "diff": -50,
+          "adjustment": -610,
+          "adjustedDiff": -660,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 69644,
+          "name": "(ノリマキ)",
+          "diff": -500,
+          "adjustment": -1190,
+          "adjustedDiff": -1690,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 75666,
+          "name": "せイ帝",
+          "diff": -100,
+          "adjustment": -822,
+          "adjustedDiff": -922,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 52354,
+          "name": "あんこ玉",
+          "diff": -50,
+          "adjustment": -470,
+          "adjustedDiff": -520,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 7033,
+          "name": "たん",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 65775,
+          "name": "浮球",
+          "diff": -50,
+          "adjustment": -25,
+          "adjustedDiff": -75,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 78114,
+          "name": "言葉狩りのゾロ",
+          "diff": -100,
+          "adjustment": -250,
+          "adjustedDiff": -350,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 44767,
+          "name": "tatu/",
+          "diff": -150,
+          "adjustment": -300,
+          "adjustedDiff": -450,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 65971,
+          "name": "とろろだるま",
+          "diff": -100,
+          "adjustment": -50,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 80635,
+          "name": "Genji_Star",
+          "diff": -50,
+          "adjustment": -150,
+          "adjustedDiff": -200,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 13181,
+          "name": "Yoshiki.",
+          "diff": -50,
+          "adjustment": -50,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 44081,
+          "name": "マカク",
+          "diff": -100,
+          "adjustment": -25,
+          "adjustedDiff": -125,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 93586,
+          "name": "楪",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 76091,
+          "name": "雪化粧🏢◆🐧",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        }
+      ]
+    },
+    "2024-1st": {
+      "totalDiffPlayers": 44,
+      "resolved": 0,
+      "unresolved": 44,
+      "positivePlayers": 0,
+      "positiveResolved": 0,
+      "negativePlayers": 44,
+      "negativeResolved": 0,
+      "positiveSubtractTournaments": [],
+      "negativeFreedTournaments": [],
+      "largeTournamentsInNegativePlayers": [
+        {
+          "period": "2024-1st",
+          "date": "2024/04/21",
+          "tournamentKey": "4358-196-1",
+          "name": "DMGP2024-1stチーム戦",
+          "eventType": "GP",
+          "format": "オリジナル",
+          "players": 9,
+          "totalPoints": 15720,
+          "totalDiff": -1735,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4358&EventID=196&Seq=1"
+        },
+        {
+          "period": "2024-1st",
+          "date": "2024/04/20",
+          "tournamentKey": "4358-197-1",
+          "name": "DMGP2024‐1st",
+          "eventType": "GP",
+          "format": "アドバンス",
+          "players": 4,
+          "totalPoints": 3960,
+          "totalDiff": -510,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4358&EventID=197&Seq=1"
+        }
+      ],
+      "unresolvedPlayers": [
+        {
+          "playerId": 43884,
+          "name": "かいそら/はっちCS",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 299,
+          "name": "ZweiLance",
+          "diff": -750,
+          "adjustment": 0,
+          "adjustedDiff": -750,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 4923,
+          "name": "るかちゃみん",
+          "diff": -180,
+          "adjustment": 0,
+          "adjustedDiff": -180,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 37506,
+          "name": "あんだんて",
+          "diff": -220,
+          "adjustment": 0,
+          "adjustedDiff": -220,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 58401,
+          "name": "馬剃天愛星",
+          "diff": -150,
+          "adjustment": 0,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 1970,
+          "name": "のすけ",
+          "diff": -180,
+          "adjustment": 0,
+          "adjustedDiff": -180,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 3202,
+          "name": "はるる",
+          "diff": -240,
+          "adjustment": 0,
+          "adjustedDiff": -240,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 3604,
+          "name": "リルク",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 43131,
+          "name": "みれちゃそ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 50670,
+          "name": "リン卜",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 25855,
+          "name": "顔面ボルメテウス",
+          "diff": -150,
+          "adjustment": 0,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 40474,
+          "name": "愚っちゃん",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 76781,
+          "name": "にゃすけ",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 4083,
+          "name": "とり🐥",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 74592,
+          "name": "あるふ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 99884,
+          "name": "だいご/前田界隈",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 83661,
+          "name": "ドライブデート都内",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 24999,
+          "name": "meno",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 79365,
+          "name": "鑑純夏/幸せにするよ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 25240,
+          "name": "ながはみ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 18531,
+          "name": "劇場/きりまり",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 109963,
+          "name": "ゼニスザーク秩序",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 79156,
+          "name": "かいこちゃん",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 4624,
+          "name": "とにゃこ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 7613,
+          "name": "きくらげ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 78954,
+          "name": "スチック",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 224,
+          "name": "おんそく",
+          "diff": -125,
+          "adjustment": 0,
+          "adjustedDiff": -125,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 67346,
+          "name": "サンダーボルトII",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 96203,
+          "name": "退職届",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 481,
+          "name": "ルゥ/Rue1DM",
+          "diff": -90,
+          "adjustment": 0,
+          "adjustedDiff": -90,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 32315,
+          "name": "風呂リー",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 22531,
+          "name": "ぜーた",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 26619,
+          "name": "葵唯",
+          "diff": -90,
+          "adjustment": 0,
+          "adjustedDiff": -90,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 59880,
+          "name": "とらくん",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 37894,
+          "name": "オズ",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 52053,
+          "name": "トップ轟轟轟",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 112709,
+          "name": "Devl.m.c",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 6189,
+          "name": "びっくらぽん隊長",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 63032,
+          "name": "卍しょーけん卍",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 63494,
+          "name": "䡛",
+          "diff": -150,
+          "adjustment": 0,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 84057,
+          "name": "3can/えもとも",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 63219,
+          "name": "✖️TERU✖️",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 30181,
+          "name": "Badguy/GTG",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 107202,
+          "name": "3tarasi",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        }
+      ],
+      "players": [
+        {
+          "playerId": 43884,
+          "name": "かいそら/はっちCS",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 299,
+          "name": "ZweiLance",
+          "diff": -750,
+          "adjustment": 0,
+          "adjustedDiff": -750,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 4923,
+          "name": "るかちゃみん",
+          "diff": -180,
+          "adjustment": 0,
+          "adjustedDiff": -180,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 37506,
+          "name": "あんだんて",
+          "diff": -220,
+          "adjustment": 0,
+          "adjustedDiff": -220,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 58401,
+          "name": "馬剃天愛星",
+          "diff": -150,
+          "adjustment": 0,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 1970,
+          "name": "のすけ",
+          "diff": -180,
+          "adjustment": 0,
+          "adjustedDiff": -180,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 3202,
+          "name": "はるる",
+          "diff": -240,
+          "adjustment": 0,
+          "adjustedDiff": -240,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 3604,
+          "name": "リルク",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 43131,
+          "name": "みれちゃそ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 50670,
+          "name": "リン卜",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 25855,
+          "name": "顔面ボルメテウス",
+          "diff": -150,
+          "adjustment": 0,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 40474,
+          "name": "愚っちゃん",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 76781,
+          "name": "にゃすけ",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 4083,
+          "name": "とり🐥",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 74592,
+          "name": "あるふ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 99884,
+          "name": "だいご/前田界隈",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 83661,
+          "name": "ドライブデート都内",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 24999,
+          "name": "meno",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 79365,
+          "name": "鑑純夏/幸せにするよ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 25240,
+          "name": "ながはみ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 18531,
+          "name": "劇場/きりまり",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 109963,
+          "name": "ゼニスザーク秩序",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 79156,
+          "name": "かいこちゃん",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 4624,
+          "name": "とにゃこ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 7613,
+          "name": "きくらげ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 78954,
+          "name": "スチック",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 224,
+          "name": "おんそく",
+          "diff": -125,
+          "adjustment": 0,
+          "adjustedDiff": -125,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 67346,
+          "name": "サンダーボルトII",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 96203,
+          "name": "退職届",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 481,
+          "name": "ルゥ/Rue1DM",
+          "diff": -90,
+          "adjustment": 0,
+          "adjustedDiff": -90,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 32315,
+          "name": "風呂リー",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 22531,
+          "name": "ぜーた",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 26619,
+          "name": "葵唯",
+          "diff": -90,
+          "adjustment": 0,
+          "adjustedDiff": -90,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 59880,
+          "name": "とらくん",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 37894,
+          "name": "オズ",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 52053,
+          "name": "トップ轟轟轟",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 112709,
+          "name": "Devl.m.c",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 6189,
+          "name": "びっくらぽん隊長",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 63032,
+          "name": "卍しょーけん卍",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 63494,
+          "name": "䡛",
+          "diff": -150,
+          "adjustment": 0,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 84057,
+          "name": "3can/えもとも",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 63219,
+          "name": "✖️TERU✖️",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 30181,
+          "name": "Badguy/GTG",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 107202,
+          "name": "3tarasi",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        }
+      ]
+    },
+    "2024-2nd": {
+      "totalDiffPlayers": 42,
+      "resolved": 1,
+      "unresolved": 41,
+      "positivePlayers": 1,
+      "positiveResolved": 1,
+      "negativePlayers": 41,
+      "negativeResolved": 0,
+      "positiveSubtractTournaments": [
+        {
+          "period": "2024-2nd",
+          "date": "2025/03/08",
+          "tournamentKey": "3289-243-1",
+          "name": "まつばCS‐茨城‐トレカエース結城店",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 50,
+          "totalDiff": 50,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3289&EventID=243&Seq=1"
+        }
+      ],
+      "negativeFreedTournaments": [],
+      "largeTournamentsInNegativePlayers": [
+        {
+          "period": "2024-2nd",
+          "date": "2024/10/27",
+          "tournamentKey": "3954-235-2",
+          "name": "デュエル・マスターズグランプリ2024-2nd",
+          "eventType": "GP",
+          "format": "オリジナル",
+          "players": 3,
+          "totalPoints": 2400,
+          "totalDiff": -312,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3954&EventID=235&Seq=2"
+        },
+        {
+          "period": "2024-2nd",
+          "date": "2024/10/26",
+          "tournamentKey": "3954-235-1",
+          "name": "デュエル・マスターズグランプリ2024-2nd",
+          "eventType": "GP",
+          "format": "アドバンス",
+          "players": 1,
+          "totalPoints": 240,
+          "totalDiff": -60,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3954&EventID=235&Seq=1"
+        }
+      ],
+      "unresolvedPlayers": [
+        {
+          "playerId": 8632,
+          "name": "デンネ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 1725,
+          "name": "ユウキング/わいきん",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 727,
+          "name": "オチャッピィ",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 193,
+          "name": "すめらぎ",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 15185,
+          "name": "にわか",
+          "diff": -150,
+          "adjustment": 0,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 23974,
+          "name": "ざわもり",
+          "diff": -200,
+          "adjustment": 0,
+          "adjustedDiff": -200,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 2018,
+          "name": "カイザ/はっちcs",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 7157,
+          "name": "◆ドラ焼き",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 224,
+          "name": "おんそく",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 68160,
+          "name": "オガワ",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 74592,
+          "name": "あるふ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 60106,
+          "name": "いちみる/東京在住",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 47743,
+          "name": "Chatty",
+          "diff": -372,
+          "adjustment": 0,
+          "adjustedDiff": -372,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 2251,
+          "name": "Sabaki",
+          "diff": -90,
+          "adjustment": 0,
+          "adjustedDiff": -90,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 33934,
+          "name": "みるえめ",
+          "diff": -300,
+          "adjustment": 0,
+          "adjustedDiff": -300,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 36150,
+          "name": "はねね",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 33966,
+          "name": "セロ",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 90859,
+          "name": "丸九",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 35102,
+          "name": "マサキDX",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 971,
+          "name": "いにい",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 4852,
+          "name": "†カナタ†",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 69082,
+          "name": "ガマゲ/Ra+",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 7613,
+          "name": "きくらげ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 84057,
+          "name": "3can/えもとも",
+          "diff": -180,
+          "adjustment": 0,
+          "adjustedDiff": -180,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 3949,
+          "name": "今泉",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 61733,
+          "name": "a;wake/羽那P",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 63683,
+          "name": "つっかー/",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 60665,
+          "name": "ぽんで",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 5716,
+          "name": "アグロ奈美恵",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 2902,
+          "name": "たねばく",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 11314,
+          "name": "ぽちぽち",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 58630,
+          "name": "ビトメ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 2752,
+          "name": "たぐ",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 80542,
+          "name": "ディアヴロ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 65627,
+          "name": "faST",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 58870,
+          "name": "ちぇろい",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 3021,
+          "name": "酒災グリム-3",
+          "diff": -90,
+          "adjustment": 0,
+          "adjustedDiff": -90,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 106080,
+          "name": "ゾエ@runa",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 2808,
+          "name": "こっしー",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 73422,
+          "name": "タイガ一",
+          "diff": -90,
+          "adjustment": 0,
+          "adjustedDiff": -90,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 7332,
+          "name": "箱庭",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        }
+      ],
+      "players": [
+        {
+          "playerId": 8632,
+          "name": "デンネ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 1725,
+          "name": "ユウキング/わいきん",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 727,
+          "name": "オチャッピィ",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 193,
+          "name": "すめらぎ",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 15185,
+          "name": "にわか",
+          "diff": -150,
+          "adjustment": 0,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 23974,
+          "name": "ざわもり",
+          "diff": -200,
+          "adjustment": 0,
+          "adjustedDiff": -200,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 2018,
+          "name": "カイザ/はっちcs",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 7157,
+          "name": "◆ドラ焼き",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 224,
+          "name": "おんそく",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 68160,
+          "name": "オガワ",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 74592,
+          "name": "あるふ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 60106,
+          "name": "いちみる/東京在住",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 47743,
+          "name": "Chatty",
+          "diff": -372,
+          "adjustment": 0,
+          "adjustedDiff": -372,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 2251,
+          "name": "Sabaki",
+          "diff": -90,
+          "adjustment": 0,
+          "adjustedDiff": -90,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 33934,
+          "name": "みるえめ",
+          "diff": -300,
+          "adjustment": 0,
+          "adjustedDiff": -300,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 36150,
+          "name": "はねね",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 33966,
+          "name": "セロ",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 90859,
+          "name": "丸九",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 35102,
+          "name": "マサキDX",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 971,
+          "name": "いにい",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 4852,
+          "name": "†カナタ†",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 69082,
+          "name": "ガマゲ/Ra+",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 7613,
+          "name": "きくらげ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 84057,
+          "name": "3can/えもとも",
+          "diff": -180,
+          "adjustment": 0,
+          "adjustedDiff": -180,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 3949,
+          "name": "今泉",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 61733,
+          "name": "a;wake/羽那P",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 63683,
+          "name": "つっかー/",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 60665,
+          "name": "ぽんで",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 5716,
+          "name": "アグロ奈美恵",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 2902,
+          "name": "たねばく",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 11314,
+          "name": "ぽちぽち",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 58630,
+          "name": "ビトメ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 2752,
+          "name": "たぐ",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 80542,
+          "name": "ディアヴロ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 65627,
+          "name": "faST",
+          "diff": -100,
+          "adjustment": 0,
+          "adjustedDiff": -100,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 58870,
+          "name": "ちぇろい",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 3021,
+          "name": "酒災グリム-3",
+          "diff": -90,
+          "adjustment": 0,
+          "adjustedDiff": -90,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 106080,
+          "name": "ゾエ@runa",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 48222,
+          "name": "高海薫/モノクロ",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3289-243-1",
+              "date": "2025/03/08",
+              "tournament": "まつばCS‐茨城‐トレカエース結城店",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 2808,
+          "name": "こっしー",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 73422,
+          "name": "タイガ一",
+          "diff": -90,
+          "adjustment": 0,
+          "adjustedDiff": -90,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 7332,
+          "name": "箱庭",
+          "diff": -50,
+          "adjustment": 0,
+          "adjustedDiff": -50,
+          "resolved": false,
+          "applied": []
+        }
+      ]
+    },
+    "2025-1st": {
+      "totalDiffPlayers": 46,
+      "resolved": 1,
+      "unresolved": 45,
+      "positivePlayers": 1,
+      "positiveResolved": 1,
+      "negativePlayers": 45,
+      "negativeResolved": 0,
+      "positiveSubtractTournaments": [
+        {
+          "period": "2025-1st",
+          "date": "2025/04/04",
+          "tournamentKey": "3119-246-1",
+          "name": "音速CSin柏",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 120,
+          "totalDiff": 120,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3119&EventID=246&Seq=1"
+        }
+      ],
+      "negativeFreedTournaments": [],
+      "largeTournamentsInNegativePlayers": [
+        {
+          "period": "2025-1st",
+          "date": "2025/05/25",
+          "tournamentKey": "3954-261-2",
+          "name": "DMGP2025‐1st",
+          "eventType": "GP",
+          "format": "オリジナル",
+          "players": 6,
+          "totalPoints": 1920,
+          "totalDiff": -982,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3954&EventID=261&Seq=2"
+        },
+        {
+          "period": "2025-1st",
+          "date": "2025/05/24",
+          "tournamentKey": "3954-261-1",
+          "name": "DMGP2025‐1st",
+          "eventType": "GP",
+          "format": "アドバンス",
+          "players": 2,
+          "totalPoints": 600,
+          "totalDiff": -280,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3954&EventID=261&Seq=1"
+        }
+      ],
+      "unresolvedPlayers": [
+        {
+          "playerId": 3202,
+          "name": "はるる",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 13069,
+          "name": "鰤＠ちーむだいありー",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 126409,
+          "name": "海とレモンティー",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 8972,
+          "name": "濱田拓海",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 69082,
+          "name": "ガマゲ/Ra+",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 60403,
+          "name": "表サイバー龍",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 23974,
+          "name": "ざわもり",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 63782,
+          "name": "そーな/前田界隈",
+          "diff": -240,
+          "adjustment": 0,
+          "adjustedDiff": -240,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 68160,
+          "name": "オガワ",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 68151,
+          "name": "るなかす",
+          "diff": -240,
+          "adjustment": 0,
+          "adjustedDiff": -240,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 13195,
+          "name": "ワッショイみょん太郎",
+          "diff": -240,
+          "adjustment": 0,
+          "adjustedDiff": -240,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 126252,
+          "name": "ミリリ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 59205,
+          "name": "てんすう",
+          "diff": -144,
+          "adjustment": 0,
+          "adjustedDiff": -144,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 33966,
+          "name": "セロ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 99501,
+          "name": "たくと",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 78039,
+          "name": "さとーS/46",
+          "diff": -30,
+          "adjustment": 0,
+          "adjustedDiff": -30,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 48876,
+          "name": "りん",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 17327,
+          "name": "ちばしん/はっちcs",
+          "diff": -540,
+          "adjustment": 0,
+          "adjustedDiff": -540,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 83175,
+          "name": "醤油せんべぇ",
+          "diff": -240,
+          "adjustment": 0,
+          "adjustedDiff": -240,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 111391,
+          "name": "ふねみかん",
+          "diff": -144,
+          "adjustment": 0,
+          "adjustedDiff": -144,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 60665,
+          "name": "ぽんで",
+          "diff": -144,
+          "adjustment": 0,
+          "adjustedDiff": -144,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 58780,
+          "name": "てん",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 4760,
+          "name": "@Matsu",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 79590,
+          "name": "財布",
+          "diff": -180,
+          "adjustment": 0,
+          "adjustedDiff": -180,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 77138,
+          "name": "時とシャケ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 64959,
+          "name": "えたさ",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 85573,
+          "name": "猫又/",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 16651,
+          "name": "わたそん",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 79863,
+          "name": "くる乃/邪眼教皇軍",
+          "diff": -96,
+          "adjustment": 0,
+          "adjustedDiff": -96,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 67370,
+          "name": "隆盛",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 112578,
+          "name": "たいsay!!",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 15542,
+          "name": "ぺて",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 84784,
+          "name": "おーがぽんいどのめん",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 37244,
+          "name": "よーへい",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 37506,
+          "name": "あんだんて",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 111132,
+          "name": "ツンデレ・スナイパー",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 33042,
+          "name": "魔法少女轟轟轟マギカ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 6955,
+          "name": "亘",
+          "diff": -150,
+          "adjustment": 0,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 88798,
+          "name": "双葉",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 49031,
+          "name": "マチュー．",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 139224,
+          "name": "通りすがりの社畜",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 52559,
+          "name": "かれまる",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 86268,
+          "name": "ゆったりさん",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 86261,
+          "name": "Romanov.",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 2499,
+          "name": "大谷",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        }
+      ],
+      "players": [
+        {
+          "playerId": 3202,
+          "name": "はるる",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 13069,
+          "name": "鰤＠ちーむだいありー",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 126409,
+          "name": "海とレモンティー",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 8972,
+          "name": "濱田拓海",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 69082,
+          "name": "ガマゲ/Ra+",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 60403,
+          "name": "表サイバー龍",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 23974,
+          "name": "ざわもり",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 63782,
+          "name": "そーな/前田界隈",
+          "diff": -240,
+          "adjustment": 0,
+          "adjustedDiff": -240,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 68160,
+          "name": "オガワ",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 68151,
+          "name": "るなかす",
+          "diff": -240,
+          "adjustment": 0,
+          "adjustedDiff": -240,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 13195,
+          "name": "ワッショイみょん太郎",
+          "diff": -240,
+          "adjustment": 0,
+          "adjustedDiff": -240,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 126252,
+          "name": "ミリリ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 59205,
+          "name": "てんすう",
+          "diff": -144,
+          "adjustment": 0,
+          "adjustedDiff": -144,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 33966,
+          "name": "セロ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 99501,
+          "name": "たくと",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 193,
+          "name": "すめらぎ",
+          "diff": 120,
+          "adjustment": -120,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3119-246-1",
+              "date": "2025/04/04",
+              "tournament": "音速CSin柏",
+              "points": 120
+            }
+          ]
+        },
+        {
+          "playerId": 78039,
+          "name": "さとーS/46",
+          "diff": -30,
+          "adjustment": 0,
+          "adjustedDiff": -30,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 48876,
+          "name": "りん",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 17327,
+          "name": "ちばしん/はっちcs",
+          "diff": -540,
+          "adjustment": 0,
+          "adjustedDiff": -540,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 83175,
+          "name": "醤油せんべぇ",
+          "diff": -240,
+          "adjustment": 0,
+          "adjustedDiff": -240,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 111391,
+          "name": "ふねみかん",
+          "diff": -144,
+          "adjustment": 0,
+          "adjustedDiff": -144,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 60665,
+          "name": "ぽんで",
+          "diff": -144,
+          "adjustment": 0,
+          "adjustedDiff": -144,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 58780,
+          "name": "てん",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 4760,
+          "name": "@Matsu",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 79590,
+          "name": "財布",
+          "diff": -180,
+          "adjustment": 0,
+          "adjustedDiff": -180,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 77138,
+          "name": "時とシャケ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 64959,
+          "name": "えたさ",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 85573,
+          "name": "猫又/",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 16651,
+          "name": "わたそん",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 79863,
+          "name": "くる乃/邪眼教皇軍",
+          "diff": -96,
+          "adjustment": 0,
+          "adjustedDiff": -96,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 67370,
+          "name": "隆盛",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 112578,
+          "name": "たいsay!!",
+          "diff": -160,
+          "adjustment": 0,
+          "adjustedDiff": -160,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 15542,
+          "name": "ぺて",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 84784,
+          "name": "おーがぽんいどのめん",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 37244,
+          "name": "よーへい",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 37506,
+          "name": "あんだんて",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 111132,
+          "name": "ツンデレ・スナイパー",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 33042,
+          "name": "魔法少女轟轟轟マギカ",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 6955,
+          "name": "亘",
+          "diff": -150,
+          "adjustment": 0,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 88798,
+          "name": "双葉",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 49031,
+          "name": "マチュー．",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 139224,
+          "name": "通りすがりの社畜",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 52559,
+          "name": "かれまる",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 86268,
+          "name": "ゆったりさん",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 86261,
+          "name": "Romanov.",
+          "diff": -72,
+          "adjustment": 0,
+          "adjustedDiff": -72,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 2499,
+          "name": "大谷",
+          "diff": -120,
+          "adjustment": 0,
+          "adjustedDiff": -120,
+          "resolved": false,
+          "applied": []
+        }
+      ]
+    },
+    "2025-2nd": {
+      "totalDiffPlayers": 41,
+      "resolved": 35,
+      "unresolved": 6,
+      "positivePlayers": 36,
+      "positiveResolved": 35,
+      "negativePlayers": 5,
+      "negativeResolved": 0,
+      "positiveSubtractTournaments": [
+        {
+          "period": "2025-2nd",
+          "date": "2026/03/29",
+          "tournamentKey": "3792-306-1",
+          "name": "豊潤CS",
+          "eventType": "CS",
+          "format": "アドバンス",
+          "players": 13,
+          "totalPoints": 2300,
+          "totalDiff": 2300,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3792&EventID=306&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2026/02/22",
+          "tournamentKey": "3792-303-1",
+          "name": "豊潤CS",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 3,
+          "totalPoints": 350,
+          "totalDiff": 350,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3792&EventID=303&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2026/01/25",
+          "tournamentKey": "3792-297-1",
+          "name": "豊潤CS",
+          "eventType": "CS",
+          "format": "アドバンス",
+          "players": 2,
+          "totalPoints": 200,
+          "totalDiff": 200,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3792&EventID=297&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/10/19",
+          "tournamentKey": "4210-276-2",
+          "name": "第45回流星CS　in カースタ那覇新都心店",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 2,
+          "totalPoints": 100,
+          "totalDiff": 100,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4210&EventID=276&Seq=2"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2026/01/17",
+          "tournamentKey": "4210-297-1",
+          "name": "第55回流星CS　in カースタ那覇新都心店",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 500,
+          "totalDiff": 500,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4210&EventID=297&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/11/01",
+          "tournamentKey": "4117-285-1",
+          "name": "第37回JTCライカムCS",
+          "eventType": "CS",
+          "format": "アドバンス",
+          "players": 1,
+          "totalPoints": 250,
+          "totalDiff": 250,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4117&EventID=285&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2026/03/20",
+          "tournamentKey": "3726-306-2",
+          "name": "トイコンプチャンピオンシップin岸和田店(アドバンス)",
+          "eventType": "CS",
+          "format": "アドバンス",
+          "players": 1,
+          "totalPoints": 180,
+          "totalDiff": 180,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3726&EventID=306&Seq=2"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/10/05",
+          "tournamentKey": "304-276-1",
+          "name": "DM飛梅CS in 晴れる屋3",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 72,
+          "totalDiff": 72,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=304&EventID=276&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/12/28",
+          "tournamentKey": "3319-288-1",
+          "name": "ABOOKCS 第15回オリジナル杯",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 60,
+          "totalDiff": 60,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3319&EventID=288&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/11/01",
+          "tournamentKey": "3610-285-1",
+          "name": "うるまシマCS アドバンス",
+          "eventType": "CS",
+          "format": "アドバンス",
+          "players": 1,
+          "totalPoints": 50,
+          "totalDiff": 50,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3610&EventID=285&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/10/05",
+          "tournamentKey": "4210-276-1",
+          "name": "第43回流星CS　in カースタ那覇新都心店",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 50,
+          "totalDiff": 50,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4210&EventID=276&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/10/13",
+          "tournamentKey": "4117-276-1",
+          "name": "第36回JTCライカムCS -アドバンス-",
+          "eventType": "CS",
+          "format": "アドバンス",
+          "players": 1,
+          "totalPoints": 50,
+          "totalDiff": 50,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4117&EventID=276&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/10/04",
+          "tournamentKey": "3610-276-1",
+          "name": "うるまシマCS オリジナル",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 50,
+          "totalDiff": 50,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3610&EventID=276&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2026/01/24",
+          "tournamentKey": "4210-297-2",
+          "name": "第57回流星CS　in カースタ那覇新都心店",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 50,
+          "totalDiff": 50,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4210&EventID=297&Seq=2"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/10/18",
+          "tournamentKey": "3610-276-2",
+          "name": "うるまシマCS アドバンス",
+          "eventType": "CS",
+          "format": "アドバンス",
+          "players": 1,
+          "totalPoints": 50,
+          "totalDiff": 50,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3610&EventID=276&Seq=2"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/11/29",
+          "tournamentKey": "4308-285-2",
+          "name": "第50回 妖精屋流星CS in カースタ首里店",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 50,
+          "totalDiff": 50,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4308&EventID=285&Seq=2"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/12/13",
+          "tournamentKey": "3610-288-1",
+          "name": "うるまシマCS",
+          "eventType": "CS",
+          "format": "アドバンス",
+          "players": 1,
+          "totalPoints": 50,
+          "totalDiff": 50,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=3610&EventID=288&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/10/12",
+          "tournamentKey": "4308-276-1",
+          "name": "第44回 妖精屋流星CS in カースタ首里店",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 50,
+          "totalDiff": 50,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4308&EventID=276&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2026/01/18",
+          "tournamentKey": "4308-297-1",
+          "name": "第56回 妖精屋流星CS in カースタ首里店",
+          "eventType": "CS",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 50,
+          "totalDiff": 50,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4308&EventID=297&Seq=1"
+        }
+      ],
+      "negativeFreedTournaments": [],
+      "largeTournamentsInNegativePlayers": [
+        {
+          "period": "2025-2nd",
+          "date": "2025/10/26",
+          "tournamentKey": "4358-292-1",
+          "name": "DMGP2025-2nd Day2",
+          "eventType": "GP",
+          "format": "オリジナル",
+          "players": 1,
+          "totalPoints": 12000,
+          "totalDiff": -60,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4358&EventID=292&Seq=1"
+        },
+        {
+          "period": "2025-2nd",
+          "date": "2025/10/25",
+          "tournamentKey": "4358-291-1",
+          "name": "DMGP2025-2nd Day1",
+          "eventType": "GP",
+          "format": "アドバンス",
+          "players": 1,
+          "totalPoints": 600,
+          "totalDiff": -90,
+          "resultUrl": "https://www.dmp-ranking.com/result.asp?ShopID=4358&EventID=291&Seq=1"
+        }
+      ],
+      "unresolvedPlayers": [
+        {
+          "playerId": 45733,
+          "name": "ペリュ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 99884,
+          "name": "だいご/前田界隈",
+          "diff": -90,
+          "adjustment": 0,
+          "adjustedDiff": -90,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 7613,
+          "name": "きくらげ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 87540,
+          "name": "ネバー",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 99898,
+          "name": "ガベル",
+          "diff": -150,
+          "adjustment": 0,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 144486,
+          "name": "透かし王冠",
+          "diff": 150,
+          "adjustment": 0,
+          "adjustedDiff": 150,
+          "resolved": false,
+          "applied": []
+        }
+      ],
+      "players": [
+        {
+          "playerId": 45733,
+          "name": "ペリュ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 99884,
+          "name": "だいご/前田界隈",
+          "diff": -90,
+          "adjustment": 0,
+          "adjustedDiff": -90,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 63234,
+          "name": "あんちょ",
+          "diff": 72,
+          "adjustment": -72,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "304-276-1",
+              "date": "2025/10/05",
+              "tournament": "DM飛梅CS in 晴れる屋3",
+              "points": 72
+            }
+          ]
+        },
+        {
+          "playerId": 7613,
+          "name": "きくらげ",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 87540,
+          "name": "ネバー",
+          "diff": -60,
+          "adjustment": 0,
+          "adjustedDiff": -60,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 99898,
+          "name": "ガベル",
+          "diff": -150,
+          "adjustment": 0,
+          "adjustedDiff": -150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 26330,
+          "name": "フェルト",
+          "diff": 150,
+          "adjustment": -150,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 150
+            }
+          ]
+        },
+        {
+          "playerId": 119845,
+          "name": "トビウオ",
+          "diff": 250,
+          "adjustment": -250,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "4117-285-1",
+              "date": "2025/11/01",
+              "tournament": "第37回JTCライカムCS",
+              "points": 250
+            }
+          ]
+        },
+        {
+          "playerId": 4171,
+          "name": "こば@妖精屋(仮)",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "4210-276-2",
+              "date": "2025/10/19",
+              "tournament": "第45回流星CS　in カースタ那覇新都心店",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 66113,
+          "name": "ヤマツカ",
+          "diff": 100,
+          "adjustment": -100,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-297-1",
+              "date": "2026/01/25",
+              "tournament": "豊潤CS",
+              "points": 100
+            }
+          ]
+        },
+        {
+          "playerId": 88482,
+          "name": "@星",
+          "diff": 150,
+          "adjustment": -150,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 150
+            }
+          ]
+        },
+        {
+          "playerId": 64119,
+          "name": "きよちゃん*",
+          "diff": 1000,
+          "adjustment": -1000,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 1000
+            }
+          ]
+        },
+        {
+          "playerId": 106723,
+          "name": "セイナ”",
+          "diff": 250,
+          "adjustment": -250,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-303-1",
+              "date": "2026/02/22",
+              "tournament": "豊潤CS",
+              "points": 250
+            }
+          ]
+        },
+        {
+          "playerId": 13961,
+          "name": "はんとん",
+          "diff": 100,
+          "adjustment": -100,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 100
+            }
+          ]
+        },
+        {
+          "playerId": 16514,
+          "name": "はっしー07",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3610-285-1",
+              "date": "2025/11/01",
+              "tournament": "うるまシマCS アドバンス",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 26423,
+          "name": "田中タロウ",
+          "diff": 150,
+          "adjustment": -150,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 150
+            }
+          ]
+        },
+        {
+          "playerId": 125426,
+          "name": "YU_TO",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "4210-276-1",
+              "date": "2025/10/05",
+              "tournament": "第43回流星CS　in カースタ那覇新都心店",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 109359,
+          "name": "Fi",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "4117-276-1",
+              "date": "2025/10/13",
+              "tournament": "第36回JTCライカムCS -アドバンス-",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 241,
+          "name": "エレファントマスター",
+          "diff": 500,
+          "adjustment": -500,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "4210-297-1",
+              "date": "2026/01/17",
+              "tournament": "第55回流星CS　in カースタ那覇新都心店",
+              "points": 500
+            }
+          ]
+        },
+        {
+          "playerId": 74003,
+          "name": "デューラー",
+          "diff": 150,
+          "adjustment": -150,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 150
+            }
+          ]
+        },
+        {
+          "playerId": 103378,
+          "name": "みぞれ@雪たらこ",
+          "diff": 100,
+          "adjustment": -100,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-297-1",
+              "date": "2026/01/25",
+              "tournament": "豊潤CS",
+              "points": 100
+            }
+          ]
+        },
+        {
+          "playerId": 112454,
+          "name": "シュウ.h",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3610-276-1",
+              "date": "2025/10/04",
+              "tournament": "うるまシマCS オリジナル",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 61904,
+          "name": "しらすー",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "4210-297-2",
+              "date": "2026/01/24",
+              "tournament": "第57回流星CS　in カースタ那覇新都心店",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 49056,
+          "name": "マスカド",
+          "diff": 100,
+          "adjustment": -100,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 100
+            }
+          ]
+        },
+        {
+          "playerId": 10637,
+          "name": "あ～さ",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "4210-276-2",
+              "date": "2025/10/19",
+              "tournament": "第45回流星CS　in カースタ那覇新都心店",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 99118,
+          "name": "クラウドセブン/藍羅",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3610-276-2",
+              "date": "2025/10/18",
+              "tournament": "うるまシマCS アドバンス",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 111323,
+          "name": "しらしら",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "4308-285-2",
+              "date": "2025/11/29",
+              "tournament": "第50回 妖精屋流星CS in カースタ首里店",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 16719,
+          "name": "Jhonson",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-303-1",
+              "date": "2026/02/22",
+              "tournament": "豊潤CS",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 134674,
+          "name": "ゆうとっち",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3610-288-1",
+              "date": "2025/12/13",
+              "tournament": "うるまシマCS",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 144486,
+          "name": "透かし王冠",
+          "diff": 150,
+          "adjustment": 0,
+          "adjustedDiff": 150,
+          "resolved": false,
+          "applied": []
+        },
+        {
+          "playerId": 61553,
+          "name": "TRD",
+          "diff": 180,
+          "adjustment": -180,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3726-306-2",
+              "date": "2026/03/20",
+              "tournament": "トイコンプチャンピオンシップin岸和田店(アドバンス)",
+              "points": 180
+            }
+          ]
+        },
+        {
+          "playerId": 5310,
+          "name": "オヤシロ様",
+          "diff": 60,
+          "adjustment": -60,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3319-288-1",
+              "date": "2025/12/28",
+              "tournament": "ABOOKCS 第15回オリジナル杯",
+              "points": 60
+            }
+          ]
+        },
+        {
+          "playerId": 40896,
+          "name": "Tsuー",
+          "diff": 100,
+          "adjustment": -100,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 100
+            }
+          ]
+        },
+        {
+          "playerId": 28427,
+          "name": "yuckey",
+          "diff": 100,
+          "adjustment": -100,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 100
+            }
+          ]
+        },
+        {
+          "playerId": 88501,
+          "name": "シバッシー",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "4308-276-1",
+              "date": "2025/10/12",
+              "tournament": "第44回 妖精屋流星CS in カースタ首里店",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 121960,
+          "name": "眠",
+          "diff": 100,
+          "adjustment": -100,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 100
+            }
+          ]
+        },
+        {
+          "playerId": 103379,
+          "name": "龍希",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-303-1",
+              "date": "2026/02/22",
+              "tournament": "豊潤CS",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 37749,
+          "name": "たりおん",
+          "diff": 100,
+          "adjustment": -100,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 100
+            }
+          ]
+        },
+        {
+          "playerId": 99874,
+          "name": "さもっち",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "4308-297-1",
+              "date": "2026/01/18",
+              "tournament": "第56回 妖精屋流星CS in カースタ首里店",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 88490,
+          "name": "exm",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 50
+            }
+          ]
+        },
+        {
+          "playerId": 88535,
+          "name": "Audio",
+          "diff": 50,
+          "adjustment": -50,
+          "adjustedDiff": 0,
+          "resolved": true,
+          "applied": [
+            {
+              "kind": "subtract",
+              "tournamentKey": "3792-306-1",
+              "date": "2026/03/29",
+              "tournament": "豊潤CS",
+              "points": 50
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

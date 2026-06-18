@@ -1,0 +1,1692 @@
+{
+  "generatedAt": "2026-05-21T17:18:31.456Z",
+  "period": "2022-2nd",
+  "diffPlayerCount": 31,
+  "diffSum": -4150,
+  "absDiffSum": 4150,
+  "direction": "official period ranking points are higher than calculated/userresult yellow sums",
+  "hyojiNendoInOfficialFile": "202202",
+  "rowCheck": {
+    "allYellowEqualsCalculated": true,
+    "yellowMatchesOfficial": 0,
+    "mismatchCountSum": 0,
+    "pointChangingMismatchCountSum": 0
+  },
+  "keywordCounts": {},
+  "players": [
+    {
+      "playerId": 5703,
+      "name": "志乃",
+      "diff": -1000,
+      "missing": 1000,
+      "officialPoints": 3379,
+      "calculatedPoints": 2379,
+      "yellowPoints": 2379,
+      "yellowMinusOfficial": -1000,
+      "zeroCS": 5,
+      "zeroCS33_64": 5,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 69644,
+      "name": "(ノリマキ)",
+      "diff": -500,
+      "missing": 500,
+      "officialPoints": 2440,
+      "calculatedPoints": 1940,
+      "yellowPoints": 1940,
+      "yellowMinusOfficial": -500,
+      "zeroCS": 3,
+      "zeroCS33_64": 2,
+      "zeroCS65_128": 1,
+      "keywordHits": []
+    },
+    {
+      "playerId": 29984,
+      "name": "しあ一ん",
+      "diff": -250,
+      "missing": 250,
+      "officialPoints": 6469,
+      "calculatedPoints": 6219,
+      "yellowPoints": 6219,
+      "yellowMinusOfficial": -250,
+      "zeroCS": 9,
+      "zeroCS33_64": 8,
+      "zeroCS65_128": 1,
+      "keywordHits": []
+    },
+    {
+      "playerId": 29684,
+      "name": "卜モ八⺍匕ー",
+      "diff": -250,
+      "missing": 250,
+      "officialPoints": 3940,
+      "calculatedPoints": 3690,
+      "yellowPoints": 3690,
+      "yellowMinusOfficial": -250,
+      "zeroCS": 11,
+      "zeroCS33_64": 9,
+      "zeroCS65_128": 2,
+      "keywordHits": []
+    },
+    {
+      "playerId": 3623,
+      "name": "はたなか",
+      "diff": -150,
+      "missing": 150,
+      "officialPoints": 8684,
+      "calculatedPoints": 8534,
+      "yellowPoints": 8534,
+      "yellowMinusOfficial": -150,
+      "zeroCS": 18,
+      "zeroCS33_64": 16,
+      "zeroCS65_128": 2,
+      "keywordHits": []
+    },
+    {
+      "playerId": 699,
+      "name": "しろ",
+      "diff": -150,
+      "missing": 150,
+      "officialPoints": 4349,
+      "calculatedPoints": 4199,
+      "yellowPoints": 4199,
+      "yellowMinusOfficial": -150,
+      "zeroCS": 6,
+      "zeroCS33_64": 6,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 64592,
+      "name": "金子  .",
+      "diff": -150,
+      "missing": 150,
+      "officialPoints": 4030,
+      "calculatedPoints": 3880,
+      "yellowPoints": 3880,
+      "yellowMinusOfficial": -150,
+      "zeroCS": 16,
+      "zeroCS33_64": 14,
+      "zeroCS65_128": 1,
+      "keywordHits": []
+    },
+    {
+      "playerId": 44767,
+      "name": "tatu/",
+      "diff": -150,
+      "missing": 150,
+      "officialPoints": 570,
+      "calculatedPoints": 420,
+      "yellowPoints": 420,
+      "yellowMinusOfficial": -150,
+      "zeroCS": 8,
+      "zeroCS33_64": 8,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 5934,
+      "name": "あべこ",
+      "diff": -100,
+      "missing": 100,
+      "officialPoints": 6067,
+      "calculatedPoints": 5967,
+      "yellowPoints": 5967,
+      "yellowMinusOfficial": -100,
+      "zeroCS": 19,
+      "zeroCS33_64": 19,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 24608,
+      "name": "まゆずみ",
+      "diff": -100,
+      "missing": 100,
+      "officialPoints": 4073,
+      "calculatedPoints": 3973,
+      "yellowPoints": 3973,
+      "yellowMinusOfficial": -100,
+      "zeroCS": 8,
+      "zeroCS33_64": 8,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 40904,
+      "name": "とひおな",
+      "diff": -100,
+      "missing": 100,
+      "officialPoints": 2147,
+      "calculatedPoints": 2047,
+      "yellowPoints": 2047,
+      "yellowMinusOfficial": -100,
+      "zeroCS": 5,
+      "zeroCS33_64": 4,
+      "zeroCS65_128": 1,
+      "keywordHits": []
+    },
+    {
+      "playerId": 75666,
+      "name": "せイ帝",
+      "diff": -100,
+      "missing": 100,
+      "officialPoints": 1672,
+      "calculatedPoints": 1572,
+      "yellowPoints": 1572,
+      "yellowMinusOfficial": -100,
+      "zeroCS": 11,
+      "zeroCS33_64": 11,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 7033,
+      "name": "たん",
+      "diff": -100,
+      "missing": 100,
+      "officialPoints": 600,
+      "calculatedPoints": 500,
+      "yellowPoints": 500,
+      "yellowMinusOfficial": -100,
+      "zeroCS": 1,
+      "zeroCS33_64": 1,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 78114,
+      "name": "言葉狩りのゾロ",
+      "diff": -100,
+      "missing": 100,
+      "officialPoints": 550,
+      "calculatedPoints": 450,
+      "yellowPoints": 450,
+      "yellowMinusOfficial": -100,
+      "zeroCS": 4,
+      "zeroCS33_64": 3,
+      "zeroCS65_128": 1,
+      "keywordHits": []
+    },
+    {
+      "playerId": 65971,
+      "name": "とろろだるま",
+      "diff": -100,
+      "missing": 100,
+      "officialPoints": 450,
+      "calculatedPoints": 350,
+      "yellowPoints": 350,
+      "yellowMinusOfficial": -100,
+      "zeroCS": 0,
+      "zeroCS33_64": 0,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 44081,
+      "name": "マカク",
+      "diff": -100,
+      "missing": 100,
+      "officialPoints": 300,
+      "calculatedPoints": 200,
+      "yellowPoints": 200,
+      "yellowMinusOfficial": -100,
+      "zeroCS": 3,
+      "zeroCS33_64": 1,
+      "zeroCS65_128": 2,
+      "keywordHits": []
+    },
+    {
+      "playerId": 1567,
+      "name": "UMEBA",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 17800,
+      "calculatedPoints": 17750,
+      "yellowPoints": 17750,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 12,
+      "zeroCS33_64": 11,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 886,
+      "name": "あーしぇ",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 13751,
+      "calculatedPoints": 13701,
+      "yellowPoints": 13701,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 16,
+      "zeroCS33_64": 15,
+      "zeroCS65_128": 1,
+      "keywordHits": []
+    },
+    {
+      "playerId": 33590,
+      "name": "ぼーい。",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 6437,
+      "calculatedPoints": 6387,
+      "yellowPoints": 6387,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 14,
+      "zeroCS33_64": 10,
+      "zeroCS65_128": 1,
+      "keywordHits": []
+    },
+    {
+      "playerId": 66984,
+      "name": "百鬼夜行",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 5025,
+      "calculatedPoints": 4975,
+      "yellowPoints": 4975,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 4,
+      "zeroCS33_64": 4,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 243,
+      "name": "緑おでん",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 4195,
+      "calculatedPoints": 4145,
+      "yellowPoints": 4145,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 10,
+      "zeroCS33_64": 8,
+      "zeroCS65_128": 2,
+      "keywordHits": []
+    },
+    {
+      "playerId": 8586,
+      "name": "キズナ",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 4037,
+      "calculatedPoints": 3987,
+      "yellowPoints": 3987,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 15,
+      "zeroCS33_64": 14,
+      "zeroCS65_128": 1,
+      "keywordHits": []
+    },
+    {
+      "playerId": 35741,
+      "name": "コットン",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 2725,
+      "calculatedPoints": 2675,
+      "yellowPoints": 2675,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 7,
+      "zeroCS33_64": 3,
+      "zeroCS65_128": 2,
+      "keywordHits": []
+    },
+    {
+      "playerId": 71535,
+      "name": "タナトスの花",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 2310,
+      "calculatedPoints": 2260,
+      "yellowPoints": 2260,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 6,
+      "zeroCS33_64": 4,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 10061,
+      "name": "コーオン",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 2010,
+      "calculatedPoints": 1960,
+      "yellowPoints": 1960,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 6,
+      "zeroCS33_64": 6,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 52354,
+      "name": "あんこ玉",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 760,
+      "calculatedPoints": 710,
+      "yellowPoints": 710,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 0,
+      "zeroCS33_64": 0,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 65775,
+      "name": "浮球",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 525,
+      "calculatedPoints": 475,
+      "yellowPoints": 475,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 2,
+      "zeroCS33_64": 2,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 80635,
+      "name": "Genji_Star",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 300,
+      "calculatedPoints": 250,
+      "yellowPoints": 250,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 3,
+      "zeroCS33_64": 3,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 13181,
+      "name": "Yoshiki.",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 260,
+      "calculatedPoints": 210,
+      "yellowPoints": 210,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 1,
+      "zeroCS33_64": 1,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 93586,
+      "name": "楪",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 100,
+      "calculatedPoints": 50,
+      "yellowPoints": 50,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 0,
+      "zeroCS33_64": 0,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    },
+    {
+      "playerId": 76091,
+      "name": "雪化粧🏢◆🐧",
+      "diff": -50,
+      "missing": 50,
+      "officialPoints": 50,
+      "calculatedPoints": 0,
+      "yellowPoints": 0,
+      "yellowMinusOfficial": -50,
+      "zeroCS": 1,
+      "zeroCS33_64": 1,
+      "zeroCS65_128": 0,
+      "keywordHits": []
+    }
+  ],
+  "commonZeroPointRankedTournaments": [
+    {
+      "key": "3451-124-2",
+      "date": "2022/10/09",
+      "tournament": "伊達CS",
+      "players": [
+        {
+          "playerId": 29984,
+          "name": "しあ一ん",
+          "diff": -250,
+          "rank": "37位"
+        },
+        {
+          "playerId": 699,
+          "name": "しろ",
+          "diff": -150,
+          "rank": "54位"
+        },
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "rank": "57位"
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "48位"
+        },
+        {
+          "playerId": 24608,
+          "name": "まゆずみ",
+          "diff": -100,
+          "rank": "53位"
+        },
+        {
+          "playerId": 8586,
+          "name": "キズナ",
+          "diff": -50,
+          "rank": "65位"
+        }
+      ],
+      "ranks": [
+        37,
+        48,
+        53,
+        54,
+        57,
+        65
+      ],
+      "playerCount": 6
+    },
+    {
+      "key": "169-124-2",
+      "date": "2022/10/23",
+      "tournament": "第72回・仙台CS@協賛シーガル 【仙台駅前店】オリジナル構築戦",
+      "players": [
+        {
+          "playerId": 699,
+          "name": "しろ",
+          "diff": -150,
+          "rank": "61位"
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "41位"
+        },
+        {
+          "playerId": 40904,
+          "name": "とひおな",
+          "diff": -100,
+          "rank": "46位"
+        },
+        {
+          "playerId": 7033,
+          "name": "たん",
+          "diff": -100,
+          "rank": "37位"
+        },
+        {
+          "playerId": 78114,
+          "name": "言葉狩りのゾロ",
+          "diff": -100,
+          "rank": "65位"
+        },
+        {
+          "playerId": 44081,
+          "name": "マカク",
+          "diff": -100,
+          "rank": "67位"
+        }
+      ],
+      "ranks": [
+        37,
+        41,
+        46,
+        61,
+        65,
+        67
+      ],
+      "playerCount": 6
+    },
+    {
+      "key": "173-129-1",
+      "date": "2022/12/11",
+      "tournament": "伊達CS シーガル泉中央店",
+      "players": [
+        {
+          "playerId": 699,
+          "name": "しろ",
+          "diff": -150,
+          "rank": "48位"
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "38位"
+        },
+        {
+          "playerId": 886,
+          "name": "あーしぇ",
+          "diff": -50,
+          "rank": "67位"
+        },
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "rank": "76位"
+        },
+        {
+          "playerId": 66984,
+          "name": "百鬼夜行",
+          "diff": -50,
+          "rank": "54位"
+        },
+        {
+          "playerId": 243,
+          "name": "緑おでん",
+          "diff": -50,
+          "rank": "70位"
+        }
+      ],
+      "ranks": [
+        38,
+        48,
+        54,
+        67,
+        70,
+        76
+      ],
+      "playerCount": 6
+    },
+    {
+      "key": "224-129-2",
+      "date": "2022/12/28",
+      "tournament": "第9回 うめーばCS オリジナル戦＠協賛シーガル",
+      "players": [
+        {
+          "playerId": 69644,
+          "name": "(ノリマキ)",
+          "diff": -500,
+          "rank": "48位"
+        },
+        {
+          "playerId": 29684,
+          "name": "卜モ八⺍匕ー",
+          "diff": -250,
+          "rank": "60位"
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "36位"
+        },
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "rank": "39位"
+        },
+        {
+          "playerId": 243,
+          "name": "緑おでん",
+          "diff": -50,
+          "rank": "34位"
+        },
+        {
+          "playerId": 8586,
+          "name": "キズナ",
+          "diff": -50,
+          "rank": "47位"
+        }
+      ],
+      "ranks": [
+        34,
+        36,
+        39,
+        47,
+        48,
+        60
+      ],
+      "playerCount": 6
+    },
+    {
+      "key": "173-132-2",
+      "date": "2023/01/29",
+      "tournament": "第78回・仙台CS@協賛シーガル【泉中央駅前伊達店】アドバンス構築戦",
+      "players": [
+        {
+          "playerId": 29684,
+          "name": "卜モ八⺍匕ー",
+          "diff": -250,
+          "rank": "44位"
+        },
+        {
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "rank": "36位"
+        },
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "rank": "34位"
+        },
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "rank": "52位"
+        },
+        {
+          "playerId": 243,
+          "name": "緑おでん",
+          "diff": -50,
+          "rank": "48位"
+        },
+        {
+          "playerId": 8586,
+          "name": "キズナ",
+          "diff": -50,
+          "rank": "55位"
+        }
+      ],
+      "ranks": [
+        34,
+        36,
+        44,
+        48,
+        52,
+        55
+      ],
+      "playerCount": 6
+    },
+    {
+      "key": "173-124-2",
+      "date": "2022/10/30",
+      "tournament": "第3回シーガル泉中央CS",
+      "players": [
+        {
+          "playerId": 44767,
+          "name": "tatu/",
+          "diff": -150,
+          "rank": "49位"
+        },
+        {
+          "playerId": 1567,
+          "name": "UMEBA",
+          "diff": -50,
+          "rank": "55位"
+        },
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "rank": "46位"
+        },
+        {
+          "playerId": 243,
+          "name": "緑おでん",
+          "diff": -50,
+          "rank": "60位"
+        },
+        {
+          "playerId": 35741,
+          "name": "コットン",
+          "diff": -50,
+          "rank": "67位"
+        }
+      ],
+      "ranks": [
+        46,
+        49,
+        55,
+        60,
+        67
+      ],
+      "playerCount": 5
+    },
+    {
+      "key": "414-125-1",
+      "date": "2022/11/05",
+      "tournament": "第38回 真CS＠協賛シーガル　オリジナル構築",
+      "players": [
+        {
+          "playerId": 29684,
+          "name": "卜モ八⺍匕ー",
+          "diff": -250,
+          "rank": "51位"
+        },
+        {
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "rank": "37位"
+        },
+        {
+          "playerId": 243,
+          "name": "緑おでん",
+          "diff": -50,
+          "rank": "48位"
+        },
+        {
+          "playerId": 8586,
+          "name": "キズナ",
+          "diff": -50,
+          "rank": "33位"
+        },
+        {
+          "playerId": 71535,
+          "name": "タナトスの花",
+          "diff": -50,
+          "rank": "49位"
+        }
+      ],
+      "ranks": [
+        33,
+        37,
+        48,
+        49,
+        51
+      ],
+      "playerCount": 5
+    },
+    {
+      "key": "3741-125-2",
+      "date": "2022/11/20",
+      "tournament": "第4回　デュエマ駅シーS　オリジナル構築戦",
+      "players": [
+        {
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "rank": "48位"
+        },
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "rank": "50位"
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "42位"
+        },
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "rank": "34位"
+        },
+        {
+          "playerId": 10061,
+          "name": "コーオン",
+          "diff": -50,
+          "rank": "47位"
+        }
+      ],
+      "ranks": [
+        34,
+        42,
+        47,
+        48,
+        50
+      ],
+      "playerCount": 5
+    },
+    {
+      "key": "173-129-2",
+      "date": "2022/12/18",
+      "tournament": "第76回・仙台CS@協賛シーガル【泉中央店】アドバンス構築戦",
+      "players": [
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "38位"
+        },
+        {
+          "playerId": 24608,
+          "name": "まゆずみ",
+          "diff": -100,
+          "rank": "37位"
+        },
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "rank": "51位"
+        },
+        {
+          "playerId": 243,
+          "name": "緑おでん",
+          "diff": -50,
+          "rank": "33位"
+        },
+        {
+          "playerId": 10061,
+          "name": "コーオン",
+          "diff": -50,
+          "rank": "34位"
+        }
+      ],
+      "ranks": [
+        33,
+        34,
+        37,
+        38,
+        51
+      ],
+      "playerCount": 5
+    },
+    {
+      "key": "3648-134-1",
+      "date": "2023/02/04",
+      "tournament": "BSB仙台泉古内店CS",
+      "players": [
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "rank": "43位"
+        },
+        {
+          "playerId": 44767,
+          "name": "tatu/",
+          "diff": -150,
+          "rank": "53位"
+        },
+        {
+          "playerId": 75666,
+          "name": "せイ帝",
+          "diff": -100,
+          "rank": "55位"
+        },
+        {
+          "playerId": 78114,
+          "name": "言葉狩りのゾロ",
+          "diff": -100,
+          "rank": "34位"
+        },
+        {
+          "playerId": 80635,
+          "name": "Genji_Star",
+          "diff": -50,
+          "rank": "54位"
+        }
+      ],
+      "ranks": [
+        34,
+        43,
+        53,
+        54,
+        55
+      ],
+      "playerCount": 5
+    },
+    {
+      "key": "173-134-2",
+      "date": "2023/02/05",
+      "tournament": "伊達CS@シーガル泉中央店",
+      "players": [
+        {
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "rank": "37位"
+        },
+        {
+          "playerId": 24608,
+          "name": "まゆずみ",
+          "diff": -100,
+          "rank": "33位"
+        },
+        {
+          "playerId": 886,
+          "name": "あーしぇ",
+          "diff": -50,
+          "rank": "36位"
+        },
+        {
+          "playerId": 66984,
+          "name": "百鬼夜行",
+          "diff": -50,
+          "rank": "44位"
+        },
+        {
+          "playerId": 10061,
+          "name": "コーオン",
+          "diff": -50,
+          "rank": "43位"
+        }
+      ],
+      "ranks": [
+        33,
+        36,
+        37,
+        43,
+        44
+      ],
+      "playerCount": 5
+    },
+    {
+      "key": "169-134-1",
+      "date": "2023/02/12",
+      "tournament": "第80回仙台CS@協賛シーガル【仙台駅前店】オリジナル構築戦",
+      "players": [
+        {
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "rank": "71位"
+        },
+        {
+          "playerId": 44767,
+          "name": "tatu/",
+          "diff": -150,
+          "rank": "60位"
+        },
+        {
+          "playerId": 78114,
+          "name": "言葉狩りのゾロ",
+          "diff": -100,
+          "rank": "43位"
+        },
+        {
+          "playerId": 886,
+          "name": "あーしぇ",
+          "diff": -50,
+          "rank": "39位"
+        },
+        {
+          "playerId": 8586,
+          "name": "キズナ",
+          "diff": -50,
+          "rank": "33位"
+        }
+      ],
+      "ranks": [
+        33,
+        39,
+        43,
+        60,
+        71
+      ],
+      "playerCount": 5
+    },
+    {
+      "key": "3648-134-2",
+      "date": "2023/02/18",
+      "tournament": "BSB仙台泉古内店CS",
+      "players": [
+        {
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "rank": "35位"
+        },
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "rank": "37位"
+        },
+        {
+          "playerId": 44767,
+          "name": "tatu/",
+          "diff": -150,
+          "rank": "33位"
+        },
+        {
+          "playerId": 65775,
+          "name": "浮球",
+          "diff": -50,
+          "rank": "41位"
+        },
+        {
+          "playerId": 80635,
+          "name": "Genji_Star",
+          "diff": -50,
+          "rank": "44位"
+        }
+      ],
+      "ranks": [
+        33,
+        35,
+        37,
+        41,
+        44
+      ],
+      "playerCount": 5
+    },
+    {
+      "key": "240-134-2",
+      "date": "2023/02/25",
+      "tournament": "第16回フルコンプ PLAYERS CENTER 仙台駅前店デュエマCS",
+      "players": [
+        {
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "rank": "39位"
+        },
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "rank": "33位"
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "52位"
+        },
+        {
+          "playerId": 1567,
+          "name": "UMEBA",
+          "diff": -50,
+          "rank": "48位"
+        },
+        {
+          "playerId": 886,
+          "name": "あーしぇ",
+          "diff": -50,
+          "rank": "34位"
+        }
+      ],
+      "ranks": [
+        33,
+        34,
+        39,
+        48,
+        52
+      ],
+      "playerCount": 5
+    },
+    {
+      "key": "3648-139-1",
+      "date": "2023/03/04",
+      "tournament": "BSB仙台泉古内CS",
+      "players": [
+        {
+          "playerId": 5703,
+          "name": "志乃",
+          "diff": -1000,
+          "rank": "35位"
+        },
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "rank": "47位"
+        },
+        {
+          "playerId": 44767,
+          "name": "tatu/",
+          "diff": -150,
+          "rank": "45位"
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "40位"
+        },
+        {
+          "playerId": 886,
+          "name": "あーしぇ",
+          "diff": -50,
+          "rank": "50位"
+        }
+      ],
+      "ranks": [
+        35,
+        40,
+        45,
+        47,
+        50
+      ],
+      "playerCount": 5
+    },
+    {
+      "key": "414-129-1",
+      "date": "2022/12/10",
+      "tournament": "第40回 真CS＠協賛シーガル　オリジナル構築",
+      "players": [
+        {
+          "playerId": 29684,
+          "name": "卜モ八⺍匕ー",
+          "diff": -250,
+          "rank": "33位"
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "38位"
+        },
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "rank": "34位"
+        },
+        {
+          "playerId": 35741,
+          "name": "コットン",
+          "diff": -50,
+          "rank": "39位"
+        }
+      ],
+      "ranks": [
+        33,
+        34,
+        38,
+        39
+      ],
+      "playerCount": 4
+    },
+    {
+      "key": "169-132-1",
+      "date": "2023/01/01",
+      "tournament": "第77回仙台CS@協賛シーガル【仙台駅前店】オリジナル構築戦",
+      "players": [
+        {
+          "playerId": 69644,
+          "name": "(ノリマキ)",
+          "diff": -500,
+          "rank": "79位"
+        },
+        {
+          "playerId": 29684,
+          "name": "卜モ八⺍匕ー",
+          "diff": -250,
+          "rank": "70位"
+        },
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "rank": "78位"
+        },
+        {
+          "playerId": 35741,
+          "name": "コットン",
+          "diff": -50,
+          "rank": "75位"
+        }
+      ],
+      "ranks": [
+        70,
+        75,
+        78,
+        79
+      ],
+      "playerCount": 4
+    },
+    {
+      "key": "3648-132-1",
+      "date": "2023/01/07",
+      "tournament": "ブックオフ仙台泉古内店CS",
+      "players": [
+        {
+          "playerId": 44767,
+          "name": "tatu/",
+          "diff": -150,
+          "rank": "43位"
+        },
+        {
+          "playerId": 75666,
+          "name": "せイ帝",
+          "diff": -100,
+          "rank": "52位"
+        },
+        {
+          "playerId": 78114,
+          "name": "言葉狩りのゾロ",
+          "diff": -100,
+          "rank": "44位"
+        },
+        {
+          "playerId": 65775,
+          "name": "浮球",
+          "diff": -50,
+          "rank": "54位"
+        }
+      ],
+      "ranks": [
+        43,
+        44,
+        52,
+        54
+      ],
+      "playerCount": 4
+    },
+    {
+      "key": "173-132-1",
+      "date": "2023/01/08",
+      "tournament": "伊達CS@シーガル泉中央店",
+      "players": [
+        {
+          "playerId": 29684,
+          "name": "卜モ八⺍匕ー",
+          "diff": -250,
+          "rank": "59位"
+        },
+        {
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "rank": "47位"
+        },
+        {
+          "playerId": 1567,
+          "name": "UMEBA",
+          "diff": -50,
+          "rank": "52位"
+        },
+        {
+          "playerId": 66984,
+          "name": "百鬼夜行",
+          "diff": -50,
+          "rank": "45位"
+        }
+      ],
+      "ranks": [
+        45,
+        47,
+        52,
+        59
+      ],
+      "playerCount": 4
+    },
+    {
+      "key": "4031-133-2",
+      "date": "2023/01/13",
+      "tournament": "仙台でゅえま部調整会@協賛シーガル",
+      "players": [
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "rank": "19位"
+        },
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "rank": "9位"
+        },
+        {
+          "playerId": 35741,
+          "name": "コットン",
+          "diff": -50,
+          "rank": "20位"
+        },
+        {
+          "playerId": 71535,
+          "name": "タナトスの花",
+          "diff": -50,
+          "rank": "18位"
+        }
+      ],
+      "ranks": [
+        9,
+        18,
+        19,
+        20
+      ],
+      "playerCount": 4
+    },
+    {
+      "key": "169-132-2",
+      "date": "2023/01/14",
+      "tournament": "伊達CS@シーガル仙台駅前",
+      "players": [
+        {
+          "playerId": 29984,
+          "name": "しあ一ん",
+          "diff": -250,
+          "rank": "70位"
+        },
+        {
+          "playerId": 29684,
+          "name": "卜モ八⺍匕ー",
+          "diff": -250,
+          "rank": "62位"
+        },
+        {
+          "playerId": 75666,
+          "name": "せイ帝",
+          "diff": -100,
+          "rank": "39位"
+        },
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "rank": "44位"
+        }
+      ],
+      "ranks": [
+        39,
+        44,
+        62,
+        70
+      ],
+      "playerCount": 4
+    },
+    {
+      "key": "3648-132-2",
+      "date": "2023/01/21",
+      "tournament": "ブックオフ仙台泉古内店CS",
+      "players": [
+        {
+          "playerId": 44767,
+          "name": "tatu/",
+          "diff": -150,
+          "rank": "34位"
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "37位"
+        },
+        {
+          "playerId": 1567,
+          "name": "UMEBA",
+          "diff": -50,
+          "rank": "36位"
+        },
+        {
+          "playerId": 80635,
+          "name": "Genji_Star",
+          "diff": -50,
+          "rank": "45位"
+        }
+      ],
+      "ranks": [
+        34,
+        36,
+        37,
+        45
+      ],
+      "playerCount": 4
+    },
+    {
+      "key": "240-132-2",
+      "date": "2023/01/22",
+      "tournament": "第14回フルコンプ PLAYERS CENTER 仙台駅前店デュエマCS",
+      "players": [
+        {
+          "playerId": 29984,
+          "name": "しあ一ん",
+          "diff": -250,
+          "rank": "38位"
+        },
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "rank": "48位"
+        },
+        {
+          "playerId": 8586,
+          "name": "キズナ",
+          "diff": -50,
+          "rank": "50位"
+        },
+        {
+          "playerId": 35741,
+          "name": "コットン",
+          "diff": -50,
+          "rank": "34位"
+        }
+      ],
+      "ranks": [
+        34,
+        38,
+        48,
+        50
+      ],
+      "playerCount": 4
+    },
+    {
+      "key": "3718-134-2",
+      "date": "2023/02/23",
+      "tournament": "第7回 WhiteCS ＠協賛シーガル オリジナル構築戦",
+      "players": [
+        {
+          "playerId": 29984,
+          "name": "しあ一ん",
+          "diff": -250,
+          "rank": "36位"
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "52位"
+        },
+        {
+          "playerId": 1567,
+          "name": "UMEBA",
+          "diff": -50,
+          "rank": "42位"
+        },
+        {
+          "playerId": 886,
+          "name": "あーしぇ",
+          "diff": -50,
+          "rank": "39位"
+        }
+      ],
+      "ranks": [
+        36,
+        39,
+        42,
+        52
+      ],
+      "playerCount": 4
+    },
+    {
+      "key": "173-125-2",
+      "date": "2022/11/06",
+      "tournament": "伊達CS@シーガル泉中央店",
+      "players": [
+        {
+          "playerId": 69644,
+          "name": "(ノリマキ)",
+          "diff": -500,
+          "rank": "38位"
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "60位"
+        },
+        {
+          "playerId": 10061,
+          "name": "コーオン",
+          "diff": -50,
+          "rank": "33位"
+        }
+      ],
+      "ranks": [
+        33,
+        38,
+        60
+      ],
+      "playerCount": 3
+    },
+    {
+      "key": "3718-125-1",
+      "date": "2022/11/26",
+      "tournament": "第6回 石巻CS",
+      "players": [
+        {
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "rank": "53位"
+        },
+        {
+          "playerId": 886,
+          "name": "あーしぇ",
+          "diff": -50,
+          "rank": "40位"
+        },
+        {
+          "playerId": 8586,
+          "name": "キズナ",
+          "diff": -50,
+          "rank": "51位"
+        }
+      ],
+      "ranks": [
+        40,
+        51,
+        53
+      ],
+      "playerCount": 3
+    },
+    {
+      "key": "224-125-2",
+      "date": "2022/11/27",
+      "tournament": "第74回・仙台CS@協賛シーガル【泉中央店】オリジナル構築戦",
+      "players": [
+        {
+          "playerId": 699,
+          "name": "しろ",
+          "diff": -150,
+          "rank": "38位"
+        },
+        {
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "rank": "34位"
+        },
+        {
+          "playerId": 8586,
+          "name": "キズナ",
+          "diff": -50,
+          "rank": "33位"
+        }
+      ],
+      "ranks": [
+        33,
+        34,
+        38
+      ],
+      "playerCount": 3
+    },
+    {
+      "key": "240-125-2",
+      "date": "2022/11/27",
+      "tournament": "第10回フルコンプ PLAYERS CENTER 仙台駅前店デュエマCS",
+      "players": [
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "rank": "42位"
+        },
+        {
+          "playerId": 66984,
+          "name": "百鬼夜行",
+          "diff": -50,
+          "rank": "59位"
+        },
+        {
+          "playerId": 71535,
+          "name": "タナトスの花",
+          "diff": -50,
+          "rank": "55位"
+        }
+      ],
+      "ranks": [
+        42,
+        55,
+        59
+      ],
+      "playerCount": 3
+    },
+    {
+      "key": "4031-133-1",
+      "date": "2023/01/06",
+      "tournament": "仙台でゅえま部調整会@協賛シーガル",
+      "players": [
+        {
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "rank": "10位"
+        },
+        {
+          "playerId": 35741,
+          "name": "コットン",
+          "diff": -50,
+          "rank": "12位"
+        },
+        {
+          "playerId": 71535,
+          "name": "タナトスの花",
+          "diff": -50,
+          "rank": "13位"
+        }
+      ],
+      "ranks": [
+        10,
+        12,
+        13
+      ],
+      "playerCount": 3
+    },
+    {
+      "key": "224-132-1",
+      "date": "2023/01/15",
+      "tournament": "第16回シーガル大河原CS（オリジナルレギュレーション）",
+      "players": [
+        {
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "rank": "36位"
+        },
+        {
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "rank": "38位"
+        },
+        {
+          "playerId": 40904,
+          "name": "とひおな",
+          "diff": -100,
+          "rank": "48位"
+        }
+      ],
+      "ranks": [
+        36,
+        38,
+        48
+      ],
+      "playerCount": 3
+    }
+  ]
+}

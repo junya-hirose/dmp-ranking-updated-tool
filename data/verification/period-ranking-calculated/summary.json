@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-05-21T17:56:49.674Z",
+  "periodCount": 1,
+  "summaries": [
+    {
+      "period": "2022-2nd",
+      "status": "diff",
+      "officialPlayers": 12070,
+      "calculatedPlayers": 18007,
+      "comparedPlayers": 12069,
+      "pointDiffCount": 0,
+      "rankDiffCount": 12045,
+      "missingOfficialCount": 66,
+      "missingCalculatedCount": 1,
+      "detailCount": 0,
+      "outputFile": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\verification\\period-ranking-calculated\\2022-2nd.json"
+    }
+  ]
+}

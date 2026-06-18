@@ -1,0 +1,6025 @@
+{
+  "scrapedAt": "2026-05-14T18:06:54.684Z",
+  "weekLabel": "2026-05-13",
+  "totalPlayers": 1003,
+  "rankings": [
+    {
+      "rank": 1,
+      "userId": 113765,
+      "name": "Grimoire",
+      "points": 12352
+    },
+    {
+      "rank": 2,
+      "userId": 98238,
+      "name": "ロポア/逆",
+      "points": 12222
+    },
+    {
+      "rank": 3,
+      "userId": 1970,
+      "name": "のすけ",
+      "points": 11760
+    },
+    {
+      "rank": 4,
+      "userId": 4923,
+      "name": "るかちゃみん",
+      "points": 9924
+    },
+    {
+      "rank": 5,
+      "userId": 43884,
+      "name": "かいそら/はっちCS",
+      "points": 9180
+    },
+    {
+      "rank": 6,
+      "userId": 19330,
+      "name": "ごっちん",
+      "points": 8280
+    },
+    {
+      "rank": 7,
+      "userId": 3202,
+      "name": "はるる",
+      "points": 8100
+    },
+    {
+      "rank": 8,
+      "userId": 28356,
+      "name": "きりさめまりさ",
+      "points": 7980
+    },
+    {
+      "rank": 9,
+      "userId": 13195,
+      "name": "ワッショイみょん太郎",
+      "points": 7860
+    },
+    {
+      "rank": 10,
+      "userId": 118281,
+      "name": "ゆー🐣",
+      "points": 7752
+    },
+    {
+      "rank": 11,
+      "userId": 100056,
+      "name": "矢乃籠",
+      "points": 7680
+    },
+    {
+      "rank": 12,
+      "userId": 528,
+      "name": "じゃきー",
+      "points": 7662
+    },
+    {
+      "rank": 13,
+      "userId": 33934,
+      "name": "みるえめ",
+      "points": 7524
+    },
+    {
+      "rank": 13,
+      "userId": 66433,
+      "name": "限界ランカー",
+      "points": 7524
+    },
+    {
+      "rank": 15,
+      "userId": 34254,
+      "name": "天国行きのガヨウ神",
+      "points": 7134
+    },
+    {
+      "rank": 16,
+      "userId": 63782,
+      "name": "そーな/前田界隈",
+      "points": 6900
+    },
+    {
+      "rank": 17,
+      "userId": 76891,
+      "name": "HUKKU",
+      "points": 6784
+    },
+    {
+      "rank": 18,
+      "userId": 126717,
+      "name": "ネームレス少年少女",
+      "points": 6690
+    },
+    {
+      "rank": 19,
+      "userId": 24915,
+      "name": "上田秋都",
+      "points": 6525
+    },
+    {
+      "rank": 20,
+      "userId": 62341,
+      "name": "ロココ/追い込み堂",
+      "points": 6432
+    },
+    {
+      "rank": 21,
+      "userId": 75697,
+      "name": "LEMODOGMA",
+      "points": 6360
+    },
+    {
+      "rank": 21,
+      "userId": 146837,
+      "name": "少年革命家いこちゃん",
+      "points": 6360
+    },
+    {
+      "rank": 23,
+      "userId": 32535,
+      "name": "あっとん",
+      "points": 6300
+    },
+    {
+      "rank": 23,
+      "userId": 438,
+      "name": "紅蓮",
+      "points": 6300
+    },
+    {
+      "rank": 25,
+      "userId": 74547,
+      "name": "地獄帰りのパーリ騎士",
+      "points": 6180
+    },
+    {
+      "rank": 26,
+      "userId": 21033,
+      "name": "タムラ/タムハウス",
+      "points": 6132
+    },
+    {
+      "rank": 27,
+      "userId": 40772,
+      "name": "stagea",
+      "points": 6108
+    },
+    {
+      "rank": 28,
+      "userId": 79802,
+      "name": "ピンキ→",
+      "points": 6072
+    },
+    {
+      "rank": 29,
+      "userId": 73159,
+      "name": "4697",
+      "points": 6060
+    },
+    {
+      "rank": 30,
+      "userId": 43587,
+      "name": "のどしろ",
+      "points": 6048
+    },
+    {
+      "rank": 31,
+      "userId": 727,
+      "name": "オチャッピィ",
+      "points": 6036
+    },
+    {
+      "rank": 32,
+      "userId": 83006,
+      "name": "Re:グッピー",
+      "points": 5922
+    },
+    {
+      "rank": 33,
+      "userId": 68160,
+      "name": "オガワ",
+      "points": 5874
+    },
+    {
+      "rank": 34,
+      "userId": 122260,
+      "name": "ニッキーs",
+      "points": 5862
+    },
+    {
+      "rank": 35,
+      "userId": 224,
+      "name": "おんそく",
+      "points": 5724
+    },
+    {
+      "rank": 36,
+      "userId": 78039,
+      "name": "さとーS/46",
+      "points": 5526
+    },
+    {
+      "rank": 37,
+      "userId": 45690,
+      "name": "徒花",
+      "points": 5460
+    },
+    {
+      "rank": 37,
+      "userId": 57910,
+      "name": "明太king",
+      "points": 5460
+    },
+    {
+      "rank": 39,
+      "userId": 111391,
+      "name": "ふねみかん",
+      "points": 5436
+    },
+    {
+      "rank": 40,
+      "userId": 78316,
+      "name": "ゴジウム",
+      "points": 5429
+    },
+    {
+      "rank": 41,
+      "userId": 521,
+      "name": "せいな",
+      "points": 5376
+    },
+    {
+      "rank": 42,
+      "userId": 105890,
+      "name": "cheat",
+      "points": 5280
+    },
+    {
+      "rank": 42,
+      "userId": 696,
+      "name": "みれう",
+      "points": 5280
+    },
+    {
+      "rank": 44,
+      "userId": 78631,
+      "name": "シン@nkg",
+      "points": 5232
+    },
+    {
+      "rank": 45,
+      "userId": 63683,
+      "name": "つっかー/",
+      "points": 5175
+    },
+    {
+      "rank": 46,
+      "userId": 64501,
+      "name": "だぶりー",
+      "points": 5136
+    },
+    {
+      "rank": 47,
+      "userId": 68151,
+      "name": "るなかす",
+      "points": 5100
+    },
+    {
+      "rank": 48,
+      "userId": 4009,
+      "name": "はまち戦車",
+      "points": 5082
+    },
+    {
+      "rank": 49,
+      "userId": 46959,
+      "name": "ラス盾ヤッタレマンだ",
+      "points": 5060
+    },
+    {
+      "rank": 50,
+      "userId": 39831,
+      "name": "いかろす.",
+      "points": 4980
+    },
+    {
+      "rank": 51,
+      "userId": 32022,
+      "name": "八坂/宿儺の器",
+      "points": 4944
+    },
+    {
+      "rank": 52,
+      "userId": 7636,
+      "name": "鬼龍",
+      "points": 4920
+    },
+    {
+      "rank": 53,
+      "userId": 77867,
+      "name": "レアメ🐓",
+      "points": 4860
+    },
+    {
+      "rank": 54,
+      "userId": 4304,
+      "name": "カルマ",
+      "points": 4824
+    },
+    {
+      "rank": 55,
+      "userId": 84746,
+      "name": "デラウェア/ラガcs",
+      "points": 4800
+    },
+    {
+      "rank": 55,
+      "userId": 100394,
+      "name": "軋轢",
+      "points": 4800
+    },
+    {
+      "rank": 57,
+      "userId": 47614,
+      "name": "メタンコ",
+      "points": 4762
+    },
+    {
+      "rank": 58,
+      "userId": 168426,
+      "name": "こんぼい",
+      "points": 4740
+    },
+    {
+      "rank": 59,
+      "userId": 84784,
+      "name": "おーがぽんいどのめん",
+      "points": 4680
+    },
+    {
+      "rank": 59,
+      "userId": 47492,
+      "name": "ポテニート/劇場",
+      "points": 4680
+    },
+    {
+      "rank": 61,
+      "userId": 77373,
+      "name": "めれめれ",
+      "points": 4677
+    },
+    {
+      "rank": 62,
+      "userId": 9058,
+      "name": "ガブ",
+      "points": 4644
+    },
+    {
+      "rank": 62,
+      "userId": 50670,
+      "name": "リン卜",
+      "points": 4644
+    },
+    {
+      "rank": 64,
+      "userId": 2869,
+      "name": "ロマノフ",
+      "points": 4635
+    },
+    {
+      "rank": 65,
+      "userId": 60057,
+      "name": "甘栗/🍦×365",
+      "points": 4632
+    },
+    {
+      "rank": 66,
+      "userId": 117977,
+      "name": "とふ",
+      "points": 4560
+    },
+    {
+      "rank": 67,
+      "userId": 68021,
+      "name": "ぽーと",
+      "points": 4522
+    },
+    {
+      "rank": 68,
+      "userId": 3716,
+      "name": "KG",
+      "points": 4500
+    },
+    {
+      "rank": 68,
+      "userId": 91754,
+      "name": "エイリアンP@神奈門",
+      "points": 4500
+    },
+    {
+      "rank": 70,
+      "userId": 83121,
+      "name": "イラタ",
+      "points": 4470
+    },
+    {
+      "rank": 70,
+      "userId": 69082,
+      "name": "ガマゲ/Ra+",
+      "points": 4470
+    },
+    {
+      "rank": 70,
+      "userId": 60403,
+      "name": "表サイバー龍",
+      "points": 4470
+    },
+    {
+      "rank": 73,
+      "userId": 83661,
+      "name": "ドライブデート都内",
+      "points": 4410
+    },
+    {
+      "rank": 74,
+      "userId": 34535,
+      "name": "すいくん",
+      "points": 4380
+    },
+    {
+      "rank": 75,
+      "userId": 35382,
+      "name": "花粉",
+      "points": 4360
+    },
+    {
+      "rank": 76,
+      "userId": 63284,
+      "name": "はおとき",
+      "points": 4332
+    },
+    {
+      "rank": 77,
+      "userId": 112578,
+      "name": "たいsay!!",
+      "points": 4305
+    },
+    {
+      "rank": 78,
+      "userId": 299,
+      "name": "ZweiLance",
+      "points": 4296
+    },
+    {
+      "rank": 79,
+      "userId": 16338,
+      "name": "YUNI@",
+      "points": 4270
+    },
+    {
+      "rank": 80,
+      "userId": 33127,
+      "name": "endo",
+      "points": 4242
+    },
+    {
+      "rank": 81,
+      "userId": 126252,
+      "name": "ミリリ",
+      "points": 4224
+    },
+    {
+      "rank": 82,
+      "userId": 76696,
+      "name": "Z4ck",
+      "points": 4216
+    },
+    {
+      "rank": 83,
+      "userId": 88945,
+      "name": "H前リョーマ「ふーん",
+      "points": 4152
+    },
+    {
+      "rank": 84,
+      "userId": 33721,
+      "name": "shushu",
+      "points": 4148
+    },
+    {
+      "rank": 85,
+      "userId": 122607,
+      "name": "阿鼻",
+      "points": 4110
+    },
+    {
+      "rank": 86,
+      "userId": 34221,
+      "name": "すわ",
+      "points": 4095
+    },
+    {
+      "rank": 87,
+      "userId": 92791,
+      "name": "みどれん",
+      "points": 4080
+    },
+    {
+      "rank": 88,
+      "userId": 99909,
+      "name": "ぴろーる",
+      "points": 4074
+    },
+    {
+      "rank": 89,
+      "userId": 38964,
+      "name": "ゲンドウ部",
+      "points": 4050
+    },
+    {
+      "rank": 90,
+      "userId": 43635,
+      "name": "ウォッカ/大和中央",
+      "points": 4032
+    },
+    {
+      "rank": 90,
+      "userId": 567,
+      "name": "ぶちょう",
+      "points": 4032
+    },
+    {
+      "rank": 92,
+      "userId": 84429,
+      "name": "コトナリ",
+      "points": 4023
+    },
+    {
+      "rank": 93,
+      "userId": 49330,
+      "name": "もっちー",
+      "points": 3990
+    },
+    {
+      "rank": 94,
+      "userId": 85493,
+      "name": "アルシン",
+      "points": 3912
+    },
+    {
+      "rank": 95,
+      "userId": 28130,
+      "name": "水鳩",
+      "points": 3856
+    },
+    {
+      "rank": 96,
+      "userId": 57083,
+      "name": "Canopus",
+      "points": 3846
+    },
+    {
+      "rank": 97,
+      "userId": 52923,
+      "name": "樹愛羅、助けにきたぞ",
+      "points": 3840
+    },
+    {
+      "rank": 98,
+      "userId": 119484,
+      "name": "けんしん🐥",
+      "points": 3830
+    },
+    {
+      "rank": 99,
+      "userId": 59205,
+      "name": "てんすう",
+      "points": 3810
+    },
+    {
+      "rank": 100,
+      "userId": 8296,
+      "name": "ユウジ",
+      "points": 3805
+    },
+    {
+      "rank": 101,
+      "userId": 32989,
+      "name": "kain",
+      "points": 3780
+    },
+    {
+      "rank": 101,
+      "userId": 80609,
+      "name": "プリンプリンのぷりん",
+      "points": 3780
+    },
+    {
+      "rank": 103,
+      "userId": 50047,
+      "name": "ポアネ",
+      "points": 3750
+    },
+    {
+      "rank": 104,
+      "userId": 56075,
+      "name": "ガブロジー",
+      "points": 3720
+    },
+    {
+      "rank": 104,
+      "userId": 109963,
+      "name": "ゼニスザーク秩序",
+      "points": 3720
+    },
+    {
+      "rank": 104,
+      "userId": 3949,
+      "name": "今泉",
+      "points": 3720
+    },
+    {
+      "rank": 104,
+      "userId": 5703,
+      "name": "志乃",
+      "points": 3720
+    },
+    {
+      "rank": 108,
+      "userId": 15542,
+      "name": "ぺて",
+      "points": 3684
+    },
+    {
+      "rank": 109,
+      "userId": 99501,
+      "name": "たくと",
+      "points": 3660
+    },
+    {
+      "rank": 109,
+      "userId": 61577,
+      "name": "天馬",
+      "points": 3660
+    },
+    {
+      "rank": 109,
+      "userId": 58556,
+      "name": "蚊取線香",
+      "points": 3660
+    },
+    {
+      "rank": 112,
+      "userId": 90971,
+      "name": "どぅ。",
+      "points": 3636
+    },
+    {
+      "rank": 113,
+      "userId": 60380,
+      "name": "なかむ",
+      "points": 3606
+    },
+    {
+      "rank": 114,
+      "userId": 65754,
+      "name": "そーうちゃん",
+      "points": 3600
+    },
+    {
+      "rank": 115,
+      "userId": 367,
+      "name": "TJM",
+      "points": 3576
+    },
+    {
+      "rank": 116,
+      "userId": 46378,
+      "name": "ぶらっきー/香取推し",
+      "points": 3570
+    },
+    {
+      "rank": 116,
+      "userId": 33580,
+      "name": "ミカヅキ",
+      "points": 3570
+    },
+    {
+      "rank": 118,
+      "userId": 119845,
+      "name": "トビウオ",
+      "points": 3552
+    },
+    {
+      "rank": 119,
+      "userId": 86224,
+      "name": "しお",
+      "points": 3528
+    },
+    {
+      "rank": 120,
+      "userId": 139059,
+      "name": "わーーお",
+      "points": 3480
+    },
+    {
+      "rank": 121,
+      "userId": 33416,
+      "name": "キヨミズ",
+      "points": 3472
+    },
+    {
+      "rank": 121,
+      "userId": 36818,
+      "name": "ざいほう",
+      "points": 3472
+    },
+    {
+      "rank": 121,
+      "userId": 86256,
+      "name": "燈りんご",
+      "points": 3472
+    },
+    {
+      "rank": 124,
+      "userId": 123414,
+      "name": "囚人A",
+      "points": 3459
+    },
+    {
+      "rank": 125,
+      "userId": 75732,
+      "name": "公琲症候群",
+      "points": 3445
+    },
+    {
+      "rank": 126,
+      "userId": 96487,
+      "name": "英進んにょお！？勢",
+      "points": 3432
+    },
+    {
+      "rank": 127,
+      "userId": 13069,
+      "name": "鰤＠ちーむだいありー",
+      "points": 3426
+    },
+    {
+      "rank": 128,
+      "userId": 4852,
+      "name": "†カナタ†",
+      "points": 3422
+    },
+    {
+      "rank": 129,
+      "userId": 18800,
+      "name": "かめさん",
+      "points": 3420
+    },
+    {
+      "rank": 129,
+      "userId": 42828,
+      "name": "希亜",
+      "points": 3420
+    },
+    {
+      "rank": 131,
+      "userId": 41773,
+      "name": "老眼鏡",
+      "points": 3402
+    },
+    {
+      "rank": 132,
+      "userId": 87781,
+      "name": "ごっとぅー",
+      "points": 3396
+    },
+    {
+      "rank": 133,
+      "userId": 20645,
+      "name": "ほりきた",
+      "points": 3378
+    },
+    {
+      "rank": 134,
+      "userId": 1664,
+      "name": "taki",
+      "points": 3360
+    },
+    {
+      "rank": 135,
+      "userId": 56716,
+      "name": "カフェオレオ",
+      "points": 3324
+    },
+    {
+      "rank": 135,
+      "userId": 76781,
+      "name": "にゃすけ",
+      "points": 3324
+    },
+    {
+      "rank": 137,
+      "userId": 86237,
+      "name": "MaXart",
+      "points": 3312
+    },
+    {
+      "rank": 137,
+      "userId": 86848,
+      "name": "うちやま。",
+      "points": 3312
+    },
+    {
+      "rank": 139,
+      "userId": 63494,
+      "name": "䡛",
+      "points": 3290
+    },
+    {
+      "rank": 140,
+      "userId": 33845,
+      "name": "ムラカミハル",
+      "points": 3278
+    },
+    {
+      "rank": 141,
+      "userId": 24364,
+      "name": "なおっち.",
+      "points": 3252
+    },
+    {
+      "rank": 142,
+      "userId": 45190,
+      "name": "カッツヲ",
+      "points": 3240
+    },
+    {
+      "rank": 143,
+      "userId": 66546,
+      "name": "ΤERU",
+      "points": 3227
+    },
+    {
+      "rank": 144,
+      "userId": 64656,
+      "name": "たこみん",
+      "points": 3216
+    },
+    {
+      "rank": 145,
+      "userId": 58889,
+      "name": "みりらーめん",
+      "points": 3210
+    },
+    {
+      "rank": 146,
+      "userId": 25244,
+      "name": "中川",
+      "points": 3204
+    },
+    {
+      "rank": 147,
+      "userId": 82899,
+      "name": "ターナー",
+      "points": 3186
+    },
+    {
+      "rank": 148,
+      "userId": 2752,
+      "name": "たぐ",
+      "points": 3182
+    },
+    {
+      "rank": 149,
+      "userId": 7462,
+      "name": "weed",
+      "points": 3180
+    },
+    {
+      "rank": 149,
+      "userId": 326,
+      "name": "ネコラック/ヒノ界隈",
+      "points": 3180
+    },
+    {
+      "rank": 151,
+      "userId": 58141,
+      "name": "@そねっと/NxSu",
+      "points": 3172
+    },
+    {
+      "rank": 152,
+      "userId": 50374,
+      "name": "大上　タスク",
+      "points": 3165
+    },
+    {
+      "rank": 153,
+      "userId": 47490,
+      "name": "ずけ",
+      "points": 3156
+    },
+    {
+      "rank": 154,
+      "userId": 58202,
+      "name": "ひなな",
+      "points": 3150
+    },
+    {
+      "rank": 155,
+      "userId": 207,
+      "name": "アーチー",
+      "points": 3144
+    },
+    {
+      "rank": 155,
+      "userId": 37111,
+      "name": "はやと",
+      "points": 3144
+    },
+    {
+      "rank": 157,
+      "userId": 160813,
+      "name": "ずっきー飛沢愛好家",
+      "points": 3138
+    },
+    {
+      "rank": 158,
+      "userId": 69598,
+      "name": "れもん",
+      "points": 3126
+    },
+    {
+      "rank": 159,
+      "userId": 144148,
+      "name": "マドマド",
+      "points": 3120
+    },
+    {
+      "rank": 159,
+      "userId": 1725,
+      "name": "ユウキング/わいきん",
+      "points": 3120
+    },
+    {
+      "rank": 161,
+      "userId": 64677,
+      "name": "こむそう",
+      "points": 3114
+    },
+    {
+      "rank": 162,
+      "userId": 58599,
+      "name": "ナイムネ",
+      "points": 3102
+    },
+    {
+      "rank": 163,
+      "userId": 110259,
+      "name": "カミ山",
+      "points": 3090
+    },
+    {
+      "rank": 164,
+      "userId": 58249,
+      "name": "カナナ",
+      "points": 3085
+    },
+    {
+      "rank": 165,
+      "userId": 121865,
+      "name": "アノマロカ",
+      "points": 3060
+    },
+    {
+      "rank": 165,
+      "userId": 7063,
+      "name": "さばねこ",
+      "points": 3060
+    },
+    {
+      "rank": 165,
+      "userId": 89984,
+      "name": "大代",
+      "points": 3060
+    },
+    {
+      "rank": 168,
+      "userId": 550,
+      "name": "りんすき",
+      "points": 3040
+    },
+    {
+      "rank": 169,
+      "userId": 61633,
+      "name": "馬王/設定6",
+      "points": 3030
+    },
+    {
+      "rank": 170,
+      "userId": 132901,
+      "name": "うどん1590",
+      "points": 3016
+    },
+    {
+      "rank": 171,
+      "userId": 109466,
+      "name": "くせぇーた",
+      "points": 3012
+    },
+    {
+      "rank": 172,
+      "userId": 126781,
+      "name": "豊里ヒン",
+      "points": 3000
+    },
+    {
+      "rank": 173,
+      "userId": 58780,
+      "name": "てん",
+      "points": 2990
+    },
+    {
+      "rank": 174,
+      "userId": 93175,
+      "name": "Ivy",
+      "points": 2988
+    },
+    {
+      "rank": 175,
+      "userId": 84541,
+      "name": "ザオ",
+      "points": 2980
+    },
+    {
+      "rank": 176,
+      "userId": 73054,
+      "name": "yamaji",
+      "points": 2970
+    },
+    {
+      "rank": 176,
+      "userId": 42691,
+      "name": "人生フォールド",
+      "points": 2970
+    },
+    {
+      "rank": 178,
+      "userId": 129879,
+      "name": "つるみぃちゃん",
+      "points": 2964
+    },
+    {
+      "rank": 179,
+      "userId": 91392,
+      "name": "ダイネ",
+      "points": 2952
+    },
+    {
+      "rank": 180,
+      "userId": 11380,
+      "name": "りんちょん",
+      "points": 2946
+    },
+    {
+      "rank": 181,
+      "userId": 36525,
+      "name": "森田/ぶぶ漬け界隈",
+      "points": 2940
+    },
+    {
+      "rank": 182,
+      "userId": 71863,
+      "name": "たかひと",
+      "points": 2931
+    },
+    {
+      "rank": 183,
+      "userId": 93543,
+      "name": "一味.",
+      "points": 2922
+    },
+    {
+      "rank": 184,
+      "userId": 37244,
+      "name": "よーへい",
+      "points": 2906
+    },
+    {
+      "rank": 185,
+      "userId": 77541,
+      "name": "ハト/Miku",
+      "points": 2902
+    },
+    {
+      "rank": 186,
+      "userId": 70776,
+      "name": "ハマコーー",
+      "points": 2880
+    },
+    {
+      "rank": 187,
+      "userId": 94074,
+      "name": "すぴ",
+      "points": 2852
+    },
+    {
+      "rank": 187,
+      "userId": 32315,
+      "name": "風呂リー",
+      "points": 2852
+    },
+    {
+      "rank": 189,
+      "userId": 97423,
+      "name": "◆カイザー",
+      "points": 2820
+    },
+    {
+      "rank": 189,
+      "userId": 114142,
+      "name": "ふーたぷーん",
+      "points": 2820
+    },
+    {
+      "rank": 189,
+      "userId": 1334,
+      "name": "砕月",
+      "points": 2820
+    },
+    {
+      "rank": 192,
+      "userId": 130299,
+      "name": "くろむ.",
+      "points": 2807
+    },
+    {
+      "rank": 193,
+      "userId": 35102,
+      "name": "マサキDX",
+      "points": 2804
+    },
+    {
+      "rank": 194,
+      "userId": 1058,
+      "name": "Runo",
+      "points": 2790
+    },
+    {
+      "rank": 195,
+      "userId": 53253,
+      "name": "。なつ",
+      "points": 2775
+    },
+    {
+      "rank": 195,
+      "userId": 60106,
+      "name": "いちみる/東京在住",
+      "points": 2775
+    },
+    {
+      "rank": 197,
+      "userId": 97933,
+      "name": "シロガネ/V3",
+      "points": 2762
+    },
+    {
+      "rank": 198,
+      "userId": 60154,
+      "name": "…通ってもいいですか",
+      "points": 2760
+    },
+    {
+      "rank": 198,
+      "userId": 117942,
+      "name": "CŁЁΛЯ YØЦ",
+      "points": 2760
+    },
+    {
+      "rank": 198,
+      "userId": 40995,
+      "name": "suga",
+      "points": 2760
+    },
+    {
+      "rank": 198,
+      "userId": 16365,
+      "name": "ラキ",
+      "points": 2760
+    },
+    {
+      "rank": 198,
+      "userId": 92432,
+      "name": "三笠kamui",
+      "points": 2760
+    },
+    {
+      "rank": 198,
+      "userId": 119490,
+      "name": "社畜めろんぱん",
+      "points": 2760
+    },
+    {
+      "rank": 204,
+      "userId": 139279,
+      "name": "岡田さぼる",
+      "points": 2740
+    },
+    {
+      "rank": 205,
+      "userId": 99884,
+      "name": "だいご/前田界隈",
+      "points": 2724
+    },
+    {
+      "rank": 206,
+      "userId": 47924,
+      "name": "一般成人男性",
+      "points": 2712
+    },
+    {
+      "rank": 207,
+      "userId": 106809,
+      "name": "タマタンゴ",
+      "points": 2710
+    },
+    {
+      "rank": 208,
+      "userId": 42569,
+      "name": "”しえる”",
+      "points": 2700
+    },
+    {
+      "rank": 208,
+      "userId": 140643,
+      "name": "りべ、",
+      "points": 2700
+    },
+    {
+      "rank": 208,
+      "userId": 36315,
+      "name": "四宮/一生ラブ宣言！",
+      "points": 2700
+    },
+    {
+      "rank": 208,
+      "userId": 4144,
+      "name": "夕",
+      "points": 2700
+    },
+    {
+      "rank": 212,
+      "userId": 2651,
+      "name": "えむつー",
+      "points": 2670
+    },
+    {
+      "rank": 213,
+      "userId": 14551,
+      "name": "どんよく",
+      "points": 2664
+    },
+    {
+      "rank": 214,
+      "userId": 65441,
+      "name": "いんふぃにてぃ吉川",
+      "points": 2640
+    },
+    {
+      "rank": 214,
+      "userId": 23974,
+      "name": "ざわもり",
+      "points": 2640
+    },
+    {
+      "rank": 214,
+      "userId": 33902,
+      "name": "タイヨー",
+      "points": 2640
+    },
+    {
+      "rank": 214,
+      "userId": 3755,
+      "name": "マリアーヌ田辺",
+      "points": 2640
+    },
+    {
+      "rank": 214,
+      "userId": 17156,
+      "name": "優季",
+      "points": 2640
+    },
+    {
+      "rank": 219,
+      "userId": 12275,
+      "name": "サラー",
+      "points": 2628
+    },
+    {
+      "rank": 220,
+      "userId": 78914,
+      "name": "ホネール大佐",
+      "points": 2621
+    },
+    {
+      "rank": 221,
+      "userId": 74358,
+      "name": "きゃもんぴっぴー",
+      "points": 2610
+    },
+    {
+      "rank": 222,
+      "userId": 85172,
+      "name": "Kinrenka",
+      "points": 2592
+    },
+    {
+      "rank": 222,
+      "userId": 108072,
+      "name": "ぜろしー",
+      "points": 2592
+    },
+    {
+      "rank": 224,
+      "userId": 5096,
+      "name": "あーくん",
+      "points": 2580
+    },
+    {
+      "rank": 224,
+      "userId": 68114,
+      "name": "とら",
+      "points": 2580
+    },
+    {
+      "rank": 224,
+      "userId": 45733,
+      "name": "ペリュ",
+      "points": 2580
+    },
+    {
+      "rank": 224,
+      "userId": 32077,
+      "name": "罰怒",
+      "points": 2580
+    },
+    {
+      "rank": 228,
+      "userId": 42030,
+      "name": "pv/スサノオCS",
+      "points": 2575
+    },
+    {
+      "rank": 229,
+      "userId": 62617,
+      "name": "ゆわ",
+      "points": 2570
+    },
+    {
+      "rank": 230,
+      "userId": 106842,
+      "name": "トグロ",
+      "points": 2562
+    },
+    {
+      "rank": 231,
+      "userId": 58401,
+      "name": "まぐろ",
+      "points": 2560
+    },
+    {
+      "rank": 232,
+      "userId": 45231,
+      "name": "あおつきなこ",
+      "points": 2550
+    },
+    {
+      "rank": 232,
+      "userId": 29105,
+      "name": "ディノム",
+      "points": 2550
+    },
+    {
+      "rank": 234,
+      "userId": 95965,
+      "name": "ふみね",
+      "points": 2532
+    },
+    {
+      "rank": 234,
+      "userId": 91102,
+      "name": "又理五月",
+      "points": 2532
+    },
+    {
+      "rank": 236,
+      "userId": 142253,
+      "name": "ARata.",
+      "points": 2526
+    },
+    {
+      "rank": 237,
+      "userId": 52615,
+      "name": "ツヨネーズ",
+      "points": 2520
+    },
+    {
+      "rank": 237,
+      "userId": 30194,
+      "name": "ろーがん",
+      "points": 2520
+    },
+    {
+      "rank": 239,
+      "userId": 113641,
+      "name": "とろろん蕎麦",
+      "points": 2490
+    },
+    {
+      "rank": 239,
+      "userId": 77138,
+      "name": "時とシャケ",
+      "points": 2490
+    },
+    {
+      "rank": 241,
+      "userId": 52428,
+      "name": "五円玉",
+      "points": 2478
+    },
+    {
+      "rank": 242,
+      "userId": 59498,
+      "name": "per",
+      "points": 2460
+    },
+    {
+      "rank": 242,
+      "userId": 44664,
+      "name": "tiroru",
+      "points": 2460
+    },
+    {
+      "rank": 242,
+      "userId": 81079,
+      "name": "うーに",
+      "points": 2460
+    },
+    {
+      "rank": 242,
+      "userId": 118389,
+      "name": "ガ癌・癌・ガ癌",
+      "points": 2460
+    },
+    {
+      "rank": 242,
+      "userId": 52795,
+      "name": "けんけんラーメン",
+      "points": 2460
+    },
+    {
+      "rank": 247,
+      "userId": 168536,
+      "name": "あーーー",
+      "points": 2450
+    },
+    {
+      "rank": 248,
+      "userId": 20066,
+      "name": "田中秀和の曲ファン",
+      "points": 2412
+    },
+    {
+      "rank": 249,
+      "userId": 3990,
+      "name": "テルガメッシュ",
+      "points": 2410
+    },
+    {
+      "rank": 250,
+      "userId": 91468,
+      "name": "かいせん",
+      "points": 2400
+    },
+    {
+      "rank": 250,
+      "userId": 152046,
+      "name": "はかせ",
+      "points": 2400
+    },
+    {
+      "rank": 250,
+      "userId": 76825,
+      "name": "位置",
+      "points": 2400
+    },
+    {
+      "rank": 250,
+      "userId": 139224,
+      "name": "通りすがりの社畜",
+      "points": 2400
+    },
+    {
+      "rank": 250,
+      "userId": 110987,
+      "name": "陽炎卍",
+      "points": 2400
+    },
+    {
+      "rank": 255,
+      "userId": 21142,
+      "name": "ビックカツ",
+      "points": 2392
+    },
+    {
+      "rank": 256,
+      "userId": 48274,
+      "name": "エイト",
+      "points": 2382
+    },
+    {
+      "rank": 256,
+      "userId": 78954,
+      "name": "スチック",
+      "points": 2382
+    },
+    {
+      "rank": 256,
+      "userId": 34771,
+      "name": "デストロイないとう",
+      "points": 2382
+    },
+    {
+      "rank": 256,
+      "userId": 1479,
+      "name": "神結",
+      "points": 2382
+    },
+    {
+      "rank": 260,
+      "userId": 128162,
+      "name": "つきれん",
+      "points": 2380
+    },
+    {
+      "rank": 261,
+      "userId": 69101,
+      "name": "くれぱす",
+      "points": 2376
+    },
+    {
+      "rank": 261,
+      "userId": 96509,
+      "name": "べいるーん",
+      "points": 2376
+    },
+    {
+      "rank": 263,
+      "userId": 25855,
+      "name": "顔面ボルメテウス",
+      "points": 2372
+    },
+    {
+      "rank": 264,
+      "userId": 1844,
+      "name": "柑橘🍋",
+      "points": 2370
+    },
+    {
+      "rank": 265,
+      "userId": 1241,
+      "name": "ジンジャー",
+      "points": 2364
+    },
+    {
+      "rank": 265,
+      "userId": 89710,
+      "name": "すいせー。",
+      "points": 2364
+    },
+    {
+      "rank": 267,
+      "userId": 127504,
+      "name": "✝魔剣士デスヤジマ✝",
+      "points": 2340
+    },
+    {
+      "rank": 267,
+      "userId": 95705,
+      "name": "askou",
+      "points": 2340
+    },
+    {
+      "rank": 267,
+      "userId": 3618,
+      "name": "うたばね",
+      "points": 2340
+    },
+    {
+      "rank": 267,
+      "userId": 7895,
+      "name": "ビックボス・タケノコ",
+      "points": 2340
+    },
+    {
+      "rank": 267,
+      "userId": 82511,
+      "name": "狂騒曲/商店組",
+      "points": 2340
+    },
+    {
+      "rank": 272,
+      "userId": 103769,
+      "name": "しましまにしまっしま",
+      "points": 2334
+    },
+    {
+      "rank": 273,
+      "userId": 1728,
+      "name": "青島",
+      "points": 2332
+    },
+    {
+      "rank": 274,
+      "userId": 31819,
+      "name": "とっつぁん",
+      "points": 2322
+    },
+    {
+      "rank": 275,
+      "userId": 69751,
+      "name": "赤レンガ",
+      "points": 2320
+    },
+    {
+      "rank": 276,
+      "userId": 54135,
+      "name": "Nea01",
+      "points": 2300
+    },
+    {
+      "rank": 277,
+      "userId": 60390,
+      "name": "A士",
+      "points": 2295
+    },
+    {
+      "rank": 278,
+      "userId": 6464,
+      "name": "うすげ",
+      "points": 2292
+    },
+    {
+      "rank": 279,
+      "userId": 34618,
+      "name": "AWCY？応援してる",
+      "points": 2280
+    },
+    {
+      "rank": 279,
+      "userId": 2696,
+      "name": "Y0",
+      "points": 2280
+    },
+    {
+      "rank": 281,
+      "userId": 52181,
+      "name": "せんちゃ",
+      "points": 2270
+    },
+    {
+      "rank": 282,
+      "userId": 134088,
+      "name": "プッチ",
+      "points": 2267
+    },
+    {
+      "rank": 283,
+      "userId": 114322,
+      "name": "マッスル7500",
+      "points": 2262
+    },
+    {
+      "rank": 284,
+      "userId": 112031,
+      "name": "優しくしてください。",
+      "points": 2259
+    },
+    {
+      "rank": 285,
+      "userId": 70170,
+      "name": "サフト",
+      "points": 2255
+    },
+    {
+      "rank": 286,
+      "userId": 54302,
+      "name": "ごみいち",
+      "points": 2250
+    },
+    {
+      "rank": 287,
+      "userId": 122698,
+      "name": "スモーキーゆうけん",
+      "points": 2244
+    },
+    {
+      "rank": 287,
+      "userId": 1635,
+      "name": "なつ。",
+      "points": 2244
+    },
+    {
+      "rank": 287,
+      "userId": 87535,
+      "name": "ハグキング太田",
+      "points": 2244
+    },
+    {
+      "rank": 287,
+      "userId": 242,
+      "name": "ももっしー",
+      "points": 2244
+    },
+    {
+      "rank": 287,
+      "userId": 1549,
+      "name": "咲耶",
+      "points": 2244
+    },
+    {
+      "rank": 292,
+      "userId": 45002,
+      "name": "けんちゃ",
+      "points": 2232
+    },
+    {
+      "rank": 292,
+      "userId": 37235,
+      "name": "悠月",
+      "points": 2232
+    },
+    {
+      "rank": 294,
+      "userId": 42154,
+      "name": "イム",
+      "points": 2225
+    },
+    {
+      "rank": 295,
+      "userId": 38895,
+      "name": "あーちゃんTV",
+      "points": 2220
+    },
+    {
+      "rank": 295,
+      "userId": 138450,
+      "name": "いのっちやと",
+      "points": 2220
+    },
+    {
+      "rank": 295,
+      "userId": 51561,
+      "name": "マゾラー",
+      "points": 2220
+    },
+    {
+      "rank": 295,
+      "userId": 114779,
+      "name": "メロン1124",
+      "points": 2220
+    },
+    {
+      "rank": 295,
+      "userId": 510,
+      "name": "やお",
+      "points": 2220
+    },
+    {
+      "rank": 300,
+      "userId": 88751,
+      "name": "びんず",
+      "points": 2214
+    },
+    {
+      "rank": 301,
+      "userId": 41210,
+      "name": "スフロ",
+      "points": 2208
+    },
+    {
+      "rank": 302,
+      "userId": 68187,
+      "name": "あじもと",
+      "points": 2190
+    },
+    {
+      "rank": 302,
+      "userId": 98855,
+      "name": "コエぅ",
+      "points": 2190
+    },
+    {
+      "rank": 302,
+      "userId": 65011,
+      "name": "にたおー",
+      "points": 2190
+    },
+    {
+      "rank": 305,
+      "userId": 31862,
+      "name": "ポッチャマVster",
+      "points": 2184
+    },
+    {
+      "rank": 306,
+      "userId": 122080,
+      "name": "水街",
+      "points": 2180
+    },
+    {
+      "rank": 307,
+      "userId": 8264,
+      "name": "えいりゅー",
+      "points": 2175
+    },
+    {
+      "rank": 308,
+      "userId": 68455,
+      "name": "duo1010",
+      "points": 2172
+    },
+    {
+      "rank": 308,
+      "userId": 20783,
+      "name": "SIG",
+      "points": 2172
+    },
+    {
+      "rank": 308,
+      "userId": 66231,
+      "name": "えるしゃ",
+      "points": 2172
+    },
+    {
+      "rank": 308,
+      "userId": 83726,
+      "name": "おちゃのみ",
+      "points": 2172
+    },
+    {
+      "rank": 308,
+      "userId": 42327,
+      "name": "ゆっきしゃん",
+      "points": 2172
+    },
+    {
+      "rank": 313,
+      "userId": 72396,
+      "name": "KALS爺",
+      "points": 2160
+    },
+    {
+      "rank": 313,
+      "userId": 956,
+      "name": "あしゅ",
+      "points": 2160
+    },
+    {
+      "rank": 313,
+      "userId": 55058,
+      "name": "カニかまピラフ",
+      "points": 2160
+    },
+    {
+      "rank": 313,
+      "userId": 1512,
+      "name": "くらちゃん",
+      "points": 2160
+    },
+    {
+      "rank": 313,
+      "userId": 120160,
+      "name": "ハルサメ/音霊",
+      "points": 2160
+    },
+    {
+      "rank": 313,
+      "userId": 41743,
+      "name": "もぐにんにん",
+      "points": 2160
+    },
+    {
+      "rank": 313,
+      "userId": 21038,
+      "name": "渋谷シャコ",
+      "points": 2160
+    },
+    {
+      "rank": 313,
+      "userId": 107480,
+      "name": "電気羊",
+      "points": 2160
+    },
+    {
+      "rank": 321,
+      "userId": 193,
+      "name": "すめらぎ",
+      "points": 2154
+    },
+    {
+      "rank": 322,
+      "userId": 11108,
+      "name": "勇者あゆり",
+      "points": 2150
+    },
+    {
+      "rank": 323,
+      "userId": 107720,
+      "name": "ななばなな",
+      "points": 2142
+    },
+    {
+      "rank": 324,
+      "userId": 90490,
+      "name": "バーサーカー中尾",
+      "points": 2136
+    },
+    {
+      "rank": 325,
+      "userId": 87775,
+      "name": "ミンミンミン",
+      "points": 2130
+    },
+    {
+      "rank": 326,
+      "userId": 5934,
+      "name": "あべこ",
+      "points": 2122
+    },
+    {
+      "rank": 327,
+      "userId": 111075,
+      "name": "いわし;",
+      "points": 2120
+    },
+    {
+      "rank": 328,
+      "userId": 120877,
+      "name": "ぺんぎん・そるじゃー",
+      "points": 2118
+    },
+    {
+      "rank": 329,
+      "userId": 4014,
+      "name": "NICK",
+      "points": 2112
+    },
+    {
+      "rank": 329,
+      "userId": 87855,
+      "name": "幸あれ",
+      "points": 2112
+    },
+    {
+      "rank": 331,
+      "userId": 56596,
+      "name": "桔梗/コンドル",
+      "points": 2111
+    },
+    {
+      "rank": 332,
+      "userId": 167,
+      "name": "Neon",
+      "points": 2109
+    },
+    {
+      "rank": 333,
+      "userId": 1809,
+      "name": "古森もぐ",
+      "points": 2105
+    },
+    {
+      "rank": 334,
+      "userId": 139769,
+      "name": "マサ/ニキ",
+      "points": 2100
+    },
+    {
+      "rank": 334,
+      "userId": 83521,
+      "name": "よしき?",
+      "points": 2100
+    },
+    {
+      "rank": 336,
+      "userId": 60717,
+      "name": "赤杉 蒼井",
+      "points": 2092
+    },
+    {
+      "rank": 337,
+      "userId": 60112,
+      "name": "あすか。",
+      "points": 2090
+    },
+    {
+      "rank": 338,
+      "userId": 2639,
+      "name": "イナえもん",
+      "points": 2076
+    },
+    {
+      "rank": 339,
+      "userId": 125240,
+      "name": "Soju@",
+      "points": 2072
+    },
+    {
+      "rank": 340,
+      "userId": 7613,
+      "name": "きくらげ",
+      "points": 2070
+    },
+    {
+      "rank": 340,
+      "userId": 80490,
+      "name": "こたさん@プレミ",
+      "points": 2070
+    },
+    {
+      "rank": 340,
+      "userId": 66895,
+      "name": "鉄牛",
+      "points": 2070
+    },
+    {
+      "rank": 343,
+      "userId": 91030,
+      "name": "あおし",
+      "points": 2069
+    },
+    {
+      "rank": 344,
+      "userId": 82833,
+      "name": "Ayu村",
+      "points": 2064
+    },
+    {
+      "rank": 345,
+      "userId": 2306,
+      "name": "（タカギ）",
+      "points": 2059
+    },
+    {
+      "rank": 346,
+      "userId": 8586,
+      "name": "キズナ",
+      "points": 2054
+    },
+    {
+      "rank": 347,
+      "userId": 101693,
+      "name": "きちく",
+      "points": 2050
+    },
+    {
+      "rank": 348,
+      "userId": 64722,
+      "name": "empty.",
+      "points": 2040
+    },
+    {
+      "rank": 348,
+      "userId": 23406,
+      "name": "ごペんなさい！氷星杯",
+      "points": 2040
+    },
+    {
+      "rank": 348,
+      "userId": 1558,
+      "name": "ソナタ",
+      "points": 2040
+    },
+    {
+      "rank": 348,
+      "userId": 102211,
+      "name": "そらはす",
+      "points": 2040
+    },
+    {
+      "rank": 348,
+      "userId": 71433,
+      "name": "まっつー/TKM",
+      "points": 2040
+    },
+    {
+      "rank": 348,
+      "userId": 67364,
+      "name": "リッチュア",
+      "points": 2040
+    },
+    {
+      "rank": 348,
+      "userId": 58918,
+      "name": "有坂リョウ",
+      "points": 2040
+    },
+    {
+      "rank": 355,
+      "userId": 22692,
+      "name": "きりがし",
+      "points": 2032
+    },
+    {
+      "rank": 356,
+      "userId": 6009,
+      "name": "神條",
+      "points": 2030
+    },
+    {
+      "rank": 357,
+      "userId": 34778,
+      "name": "イザナ",
+      "points": 2022
+    },
+    {
+      "rank": 357,
+      "userId": 30639,
+      "name": "おタクto",
+      "points": 2022
+    },
+    {
+      "rank": 359,
+      "userId": 120499,
+      "name": "ゆきーと",
+      "points": 2016
+    },
+    {
+      "rank": 360,
+      "userId": 124885,
+      "name": "sushi’",
+      "points": 2012
+    },
+    {
+      "rank": 361,
+      "userId": 81097,
+      "name": "おとみ",
+      "points": 2004
+    },
+    {
+      "rank": 361,
+      "userId": 400,
+      "name": "シーマイン",
+      "points": 2004
+    },
+    {
+      "rank": 363,
+      "userId": 40442,
+      "name": "ガブきな",
+      "points": 2000
+    },
+    {
+      "rank": 364,
+      "userId": 85573,
+      "name": "猫又/",
+      "points": 1992
+    },
+    {
+      "rank": 365,
+      "userId": 65897,
+      "name": "アーシュ/湯軍",
+      "points": 1990
+    },
+    {
+      "rank": 366,
+      "userId": 79581,
+      "name": "抹茶ういろう",
+      "points": 1985
+    },
+    {
+      "rank": 367,
+      "userId": 168259,
+      "name": "ミトラ",
+      "points": 1984
+    },
+    {
+      "rank": 368,
+      "userId": 144452,
+      "name": "naki__",
+      "points": 1980
+    },
+    {
+      "rank": 368,
+      "userId": 100464,
+      "name": "さけるチーズ",
+      "points": 1980
+    },
+    {
+      "rank": 368,
+      "userId": 64579,
+      "name": "ジェス",
+      "points": 1980
+    },
+    {
+      "rank": 368,
+      "userId": 10868,
+      "name": "みかち",
+      "points": 1980
+    },
+    {
+      "rank": 372,
+      "userId": 67370,
+      "name": "隆盛",
+      "points": 1976
+    },
+    {
+      "rank": 373,
+      "userId": 71672,
+      "name": "ざっしゅ",
+      "points": 1972
+    },
+    {
+      "rank": 374,
+      "userId": 134816,
+      "name": "Aoringo🍏",
+      "points": 1970
+    },
+    {
+      "rank": 375,
+      "userId": 76931,
+      "name": "いんふぃにてぃこまつ",
+      "points": 1966
+    },
+    {
+      "rank": 376,
+      "userId": 80379,
+      "name": "チョコパイ32号",
+      "points": 1950
+    },
+    {
+      "rank": 376,
+      "userId": 56545,
+      "name": "メネラウス",
+      "points": 1950
+    },
+    {
+      "rank": 378,
+      "userId": 93318,
+      "name": "ジョンハニ",
+      "points": 1948
+    },
+    {
+      "rank": 379,
+      "userId": 39212,
+      "name": "うみかみ",
+      "points": 1944
+    },
+    {
+      "rank": 380,
+      "userId": 1513,
+      "name": "motohi",
+      "points": 1940
+    },
+    {
+      "rank": 380,
+      "userId": 2198,
+      "name": "ザム/アクアウェーブ",
+      "points": 1940
+    },
+    {
+      "rank": 382,
+      "userId": 154,
+      "name": "マムコイ",
+      "points": 1932
+    },
+    {
+      "rank": 382,
+      "userId": 1100,
+      "name": "ミガワリ",
+      "points": 1932
+    },
+    {
+      "rank": 384,
+      "userId": 107064,
+      "name": "D魂",
+      "points": 1925
+    },
+    {
+      "rank": 384,
+      "userId": 33372,
+      "name": "kyou",
+      "points": 1925
+    },
+    {
+      "rank": 386,
+      "userId": 62288,
+      "name": "Noah.",
+      "points": 1920
+    },
+    {
+      "rank": 386,
+      "userId": 3623,
+      "name": "はたなか",
+      "points": 1920
+    },
+    {
+      "rank": 388,
+      "userId": 29572,
+      "name": "りゅうリュウり",
+      "points": 1914
+    },
+    {
+      "rank": 389,
+      "userId": 117426,
+      "name": "ばにばに/東北在住",
+      "points": 1900
+    },
+    {
+      "rank": 390,
+      "userId": 85481,
+      "name": "huka",
+      "points": 1896
+    },
+    {
+      "rank": 390,
+      "userId": 9384,
+      "name": "ikurira",
+      "points": 1896
+    },
+    {
+      "rank": 390,
+      "userId": 16227,
+      "name": "ユイル・ローウェル",
+      "points": 1896
+    },
+    {
+      "rank": 390,
+      "userId": 3902,
+      "name": "饅頭さん",
+      "points": 1896
+    },
+    {
+      "rank": 394,
+      "userId": 67964,
+      "name": "ハト派",
+      "points": 1895
+    },
+    {
+      "rank": 395,
+      "userId": 69950,
+      "name": "桜 ゲン",
+      "points": 1890
+    },
+    {
+      "rank": 396,
+      "userId": 1532,
+      "name": "ノン@ゴジット",
+      "points": 1889
+    },
+    {
+      "rank": 397,
+      "userId": 1709,
+      "name": "スライ無",
+      "points": 1884
+    },
+    {
+      "rank": 397,
+      "userId": 33966,
+      "name": "セロ",
+      "points": 1884
+    },
+    {
+      "rank": 399,
+      "userId": 65057,
+      "name": "ミシュメリア",
+      "points": 1882
+    },
+    {
+      "rank": 400,
+      "userId": 109445,
+      "name": "はしひ",
+      "points": 1880
+    },
+    {
+      "rank": 401,
+      "userId": 118,
+      "name": "メムナイト",
+      "points": 1877
+    },
+    {
+      "rank": 402,
+      "userId": 54257,
+      "name": "_＋シャドウ＋_",
+      "points": 1876
+    },
+    {
+      "rank": 403,
+      "userId": 158335,
+      "name": "あかねぐも",
+      "points": 1875
+    },
+    {
+      "rank": 404,
+      "userId": 102236,
+      "name": "Felt162",
+      "points": 1872
+    },
+    {
+      "rank": 404,
+      "userId": 65152,
+      "name": "ロト変怪",
+      "points": 1872
+    },
+    {
+      "rank": 404,
+      "userId": 20737,
+      "name": "飛彩",
+      "points": 1872
+    },
+    {
+      "rank": 407,
+      "userId": 4760,
+      "name": "@Matsu",
+      "points": 1860
+    },
+    {
+      "rank": 407,
+      "userId": 5895,
+      "name": "キョウ",
+      "points": 1860
+    },
+    {
+      "rank": 407,
+      "userId": 59953,
+      "name": "ゾア",
+      "points": 1860
+    },
+    {
+      "rank": 407,
+      "userId": 154830,
+      "name": "チュパカルの正裁Z",
+      "points": 1860
+    },
+    {
+      "rank": 407,
+      "userId": 113817,
+      "name": "はたはた焼き",
+      "points": 1860
+    },
+    {
+      "rank": 407,
+      "userId": 1186,
+      "name": "ハマチ",
+      "points": 1860
+    },
+    {
+      "rank": 407,
+      "userId": 60266,
+      "name": "ライバル",
+      "points": 1860
+    },
+    {
+      "rank": 407,
+      "userId": 76901,
+      "name": "レスター",
+      "points": 1860
+    },
+    {
+      "rank": 407,
+      "userId": 60297,
+      "name": "四半世紀",
+      "points": 1860
+    },
+    {
+      "rank": 407,
+      "userId": 81714,
+      "name": "永遠に眠る者おねんね",
+      "points": 1860
+    },
+    {
+      "rank": 407,
+      "userId": 153447,
+      "name": "蒼",
+      "points": 1860
+    },
+    {
+      "rank": 418,
+      "userId": 33601,
+      "name": "山嵐",
+      "points": 1854
+    },
+    {
+      "rank": 419,
+      "userId": 83691,
+      "name": "Ringo398",
+      "points": 1852
+    },
+    {
+      "rank": 420,
+      "userId": 119615,
+      "name": "まじかるキュアゆうき",
+      "points": 1847
+    },
+    {
+      "rank": 421,
+      "userId": 24540,
+      "name": "“ざわ”",
+      "points": 1844
+    },
+    {
+      "rank": 422,
+      "userId": 17612,
+      "name": "ポチョムキン",
+      "points": 1830
+    },
+    {
+      "rank": 423,
+      "userId": 35235,
+      "name": "凪/キャット界隈",
+      "points": 1824
+    },
+    {
+      "rank": 424,
+      "userId": 51302,
+      "name": "Lim",
+      "points": 1820
+    },
+    {
+      "rank": 424,
+      "userId": 60954,
+      "name": "砂サンド",
+      "points": 1820
+    },
+    {
+      "rank": 426,
+      "userId": 77143,
+      "name": "「HASU」",
+      "points": 1818
+    },
+    {
+      "rank": 427,
+      "userId": 56978,
+      "name": "sirinnda",
+      "points": 1812
+    },
+    {
+      "rank": 428,
+      "userId": 105946,
+      "name": "MSM",
+      "points": 1805
+    },
+    {
+      "rank": 428,
+      "userId": 79365,
+      "name": "鑑純夏/幸せにするよ",
+      "points": 1805
+    },
+    {
+      "rank": 430,
+      "userId": 35478,
+      "name": "インテリア",
+      "points": 1804
+    },
+    {
+      "rank": 431,
+      "userId": 4696,
+      "name": "ORIHIRA",
+      "points": 1800
+    },
+    {
+      "rank": 431,
+      "userId": 147389,
+      "name": "xx爆撃xx",
+      "points": 1800
+    },
+    {
+      "rank": 431,
+      "userId": 2541,
+      "name": "えもかふぇ",
+      "points": 1800
+    },
+    {
+      "rank": 431,
+      "userId": 29337,
+      "name": "オランダゼリ",
+      "points": 1800
+    },
+    {
+      "rank": 431,
+      "userId": 106125,
+      "name": "かにかまぼこ",
+      "points": 1800
+    },
+    {
+      "rank": 431,
+      "userId": 11121,
+      "name": "タコル",
+      "points": 1800
+    },
+    {
+      "rank": 431,
+      "userId": 2981,
+      "name": "ちてい",
+      "points": 1800
+    },
+    {
+      "rank": 431,
+      "userId": 55170,
+      "name": "ふぁ",
+      "points": 1800
+    },
+    {
+      "rank": 431,
+      "userId": 14627,
+      "name": "ブラーメ",
+      "points": 1800
+    },
+    {
+      "rank": 431,
+      "userId": 46821,
+      "name": "海猫",
+      "points": 1800
+    },
+    {
+      "rank": 441,
+      "userId": 39310,
+      "name": "ドロマー",
+      "points": 1792
+    },
+    {
+      "rank": 442,
+      "userId": 79212,
+      "name": "hoshi/",
+      "points": 1785
+    },
+    {
+      "rank": 443,
+      "userId": 75088,
+      "name": "金危険",
+      "points": 1782
+    },
+    {
+      "rank": 444,
+      "userId": 169605,
+      "name": "きなこ/",
+      "points": 1776
+    },
+    {
+      "rank": 445,
+      "userId": 77263,
+      "name": "えむけ",
+      "points": 1770
+    },
+    {
+      "rank": 445,
+      "userId": 12157,
+      "name": "シモンズ",
+      "points": 1770
+    },
+    {
+      "rank": 445,
+      "userId": 137577,
+      "name": "タウィル",
+      "points": 1770
+    },
+    {
+      "rank": 445,
+      "userId": 5984,
+      "name": "デスマッハ",
+      "points": 1770
+    },
+    {
+      "rank": 449,
+      "userId": 46469,
+      "name": "purulia",
+      "points": 1764
+    },
+    {
+      "rank": 449,
+      "userId": 6097,
+      "name": "てとら@",
+      "points": 1764
+    },
+    {
+      "rank": 451,
+      "userId": 79426,
+      "name": "夕凪",
+      "points": 1758
+    },
+    {
+      "rank": 452,
+      "userId": 16427,
+      "name": "「リッキー」",
+      "points": 1752
+    },
+    {
+      "rank": 452,
+      "userId": 17643,
+      "name": "凌",
+      "points": 1752
+    },
+    {
+      "rank": 454,
+      "userId": 87116,
+      "name": "青ファイテン",
+      "points": 1749
+    },
+    {
+      "rank": 455,
+      "userId": 63234,
+      "name": "あんちょ",
+      "points": 1746
+    },
+    {
+      "rank": 456,
+      "userId": 18694,
+      "name": "dadada",
+      "points": 1745
+    },
+    {
+      "rank": 456,
+      "userId": 124242,
+      "name": "Rubi",
+      "points": 1745
+    },
+    {
+      "rank": 458,
+      "userId": 134279,
+      "name": "sazan",
+      "points": 1740
+    },
+    {
+      "rank": 458,
+      "userId": 77899,
+      "name": "うちみー",
+      "points": 1740
+    },
+    {
+      "rank": 458,
+      "userId": 113537,
+      "name": "おごぽろん。",
+      "points": 1740
+    },
+    {
+      "rank": 458,
+      "userId": 49826,
+      "name": "ともー",
+      "points": 1740
+    },
+    {
+      "rank": 458,
+      "userId": 140505,
+      "name": "ひろ⭐︎",
+      "points": 1740
+    },
+    {
+      "rank": 458,
+      "userId": 43131,
+      "name": "みれちゃそ",
+      "points": 1740
+    },
+    {
+      "rank": 458,
+      "userId": 81537,
+      "name": "りると",
+      "points": 1740
+    },
+    {
+      "rank": 465,
+      "userId": 103205,
+      "name": "【？】",
+      "points": 1730
+    },
+    {
+      "rank": 465,
+      "userId": 25108,
+      "name": "けんおー",
+      "points": 1730
+    },
+    {
+      "rank": 465,
+      "userId": 84953,
+      "name": "サバラン/湯軍",
+      "points": 1730
+    },
+    {
+      "rank": 468,
+      "userId": 62999,
+      "name": "2bo",
+      "points": 1728
+    },
+    {
+      "rank": 469,
+      "userId": 36150,
+      "name": "はねね",
+      "points": 1716
+    },
+    {
+      "rank": 469,
+      "userId": 60590,
+      "name": "糸目",
+      "points": 1716
+    },
+    {
+      "rank": 469,
+      "userId": 60971,
+      "name": "鳩芽",
+      "points": 1716
+    },
+    {
+      "rank": 472,
+      "userId": 2124,
+      "name": "ゲル。",
+      "points": 1715
+    },
+    {
+      "rank": 473,
+      "userId": 27680,
+      "name": "スィーカー",
+      "points": 1710
+    },
+    {
+      "rank": 473,
+      "userId": 131213,
+      "name": "たっきん0611",
+      "points": 1710
+    },
+    {
+      "rank": 473,
+      "userId": 12568,
+      "name": "にろあ",
+      "points": 1710
+    },
+    {
+      "rank": 473,
+      "userId": 12624,
+      "name": "ボルボックス.",
+      "points": 1710
+    },
+    {
+      "rank": 477,
+      "userId": 111657,
+      "name": "ショッピ",
+      "points": 1707
+    },
+    {
+      "rank": 478,
+      "userId": 65905,
+      "name": "まつぴ",
+      "points": 1692
+    },
+    {
+      "rank": 479,
+      "userId": 59087,
+      "name": "かにの道楽",
+      "points": 1690
+    },
+    {
+      "rank": 480,
+      "userId": 47336,
+      "name": "ぺぺろんにっち",
+      "points": 1686
+    },
+    {
+      "rank": 481,
+      "userId": 79215,
+      "name": "Notorious",
+      "points": 1680
+    },
+    {
+      "rank": 481,
+      "userId": 121071,
+      "name": "アヤトラ",
+      "points": 1680
+    },
+    {
+      "rank": 481,
+      "userId": 5678,
+      "name": "あるが",
+      "points": 1680
+    },
+    {
+      "rank": 481,
+      "userId": 58549,
+      "name": "ハザマ",
+      "points": 1680
+    },
+    {
+      "rank": 485,
+      "userId": 81556,
+      "name": "二刀龍",
+      "points": 1656
+    },
+    {
+      "rank": 486,
+      "userId": 121754,
+      "name": "エクル",
+      "points": 1655
+    },
+    {
+      "rank": 486,
+      "userId": 86677,
+      "name": "おいか弍式",
+      "points": 1655
+    },
+    {
+      "rank": 488,
+      "userId": 46905,
+      "name": "Phone田翼",
+      "points": 1652
+    },
+    {
+      "rank": 489,
+      "userId": 67763,
+      "name": "@イカリング",
+      "points": 1650
+    },
+    {
+      "rank": 489,
+      "userId": 11314,
+      "name": "ぽちぽち",
+      "points": 1650
+    },
+    {
+      "rank": 489,
+      "userId": 73580,
+      "name": "小麦子",
+      "points": 1650
+    },
+    {
+      "rank": 492,
+      "userId": 83175,
+      "name": "醤油せんべぇ",
+      "points": 1644
+    },
+    {
+      "rank": 493,
+      "userId": 111347,
+      "name": "しじあす＃咲かわいい",
+      "points": 1637
+    },
+    {
+      "rank": 494,
+      "userId": 161526,
+      "name": "Ponの助",
+      "points": 1634
+    },
+    {
+      "rank": 495,
+      "userId": 17327,
+      "name": "ちばしん/はっちcs",
+      "points": 1632
+    },
+    {
+      "rank": 496,
+      "userId": 115804,
+      "name": "しむしむだよ〜！",
+      "points": 1626
+    },
+    {
+      "rank": 497,
+      "userId": 65554,
+      "name": ".gif",
+      "points": 1620
+    },
+    {
+      "rank": 497,
+      "userId": 118134,
+      "name": "あむ.",
+      "points": 1620
+    },
+    {
+      "rank": 497,
+      "userId": 122099,
+      "name": "うなおう",
+      "points": 1620
+    },
+    {
+      "rank": 497,
+      "userId": 72233,
+      "name": "おまけ",
+      "points": 1620
+    },
+    {
+      "rank": 497,
+      "userId": 121499,
+      "name": "かきぼそ",
+      "points": 1620
+    },
+    {
+      "rank": 497,
+      "userId": 146181,
+      "name": "すけほ",
+      "points": 1620
+    },
+    {
+      "rank": 497,
+      "userId": 146631,
+      "name": "たぬき鍋",
+      "points": 1620
+    },
+    {
+      "rank": 497,
+      "userId": 58870,
+      "name": "ちぇろい",
+      "points": 1620
+    },
+    {
+      "rank": 497,
+      "userId": 3636,
+      "name": "ふおん",
+      "points": 1620
+    },
+    {
+      "rank": 497,
+      "userId": 47007,
+      "name": "マサイ",
+      "points": 1620
+    },
+    {
+      "rank": 497,
+      "userId": 153954,
+      "name": "わぶ",
+      "points": 1620
+    },
+    {
+      "rank": 497,
+      "userId": 58422,
+      "name": "力ステラ",
+      "points": 1620
+    },
+    {
+      "rank": 497,
+      "userId": 35541,
+      "name": "木星/部長",
+      "points": 1620
+    },
+    {
+      "rank": 510,
+      "userId": 82472,
+      "name": "乙雅三",
+      "points": 1615
+    },
+    {
+      "rank": 511,
+      "userId": 63018,
+      "name": "♪ユウキ♪",
+      "points": 1614
+    },
+    {
+      "rank": 511,
+      "userId": 79363,
+      "name": "Amia",
+      "points": 1614
+    },
+    {
+      "rank": 511,
+      "userId": 111132,
+      "name": "ツンデレ・スナイパー",
+      "points": 1614
+    },
+    {
+      "rank": 514,
+      "userId": 21362,
+      "name": "mikaze",
+      "points": 1610
+    },
+    {
+      "rank": 514,
+      "userId": 78848,
+      "name": "レオ猫",
+      "points": 1610
+    },
+    {
+      "rank": 516,
+      "userId": 103149,
+      "name": "OKAFUKU",
+      "points": 1600
+    },
+    {
+      "rank": 517,
+      "userId": 27353,
+      "name": "seiryuu",
+      "points": 1596
+    },
+    {
+      "rank": 517,
+      "userId": 133656,
+      "name": "グッドはなまる",
+      "points": 1596
+    },
+    {
+      "rank": 517,
+      "userId": 124226,
+      "name": "ロルカス",
+      "points": 1596
+    },
+    {
+      "rank": 517,
+      "userId": 86938,
+      "name": "子アオ",
+      "points": 1596
+    },
+    {
+      "rank": 521,
+      "userId": 46024,
+      "name": "マイタ",
+      "points": 1594
+    },
+    {
+      "rank": 522,
+      "userId": 1802,
+      "name": "dearjoker",
+      "points": 1590
+    },
+    {
+      "rank": 522,
+      "userId": 155157,
+      "name": "だいはテリー",
+      "points": 1590
+    },
+    {
+      "rank": 522,
+      "userId": 20982,
+      "name": "ぷに熊",
+      "points": 1590
+    },
+    {
+      "rank": 525,
+      "userId": 78209,
+      "name": "ごぴく",
+      "points": 1584
+    },
+    {
+      "rank": 525,
+      "userId": 137372,
+      "name": "メト口ン",
+      "points": 1584
+    },
+    {
+      "rank": 527,
+      "userId": 88083,
+      "name": "まうしご",
+      "points": 1574
+    },
+    {
+      "rank": 528,
+      "userId": 72408,
+      "name": "HA★GA",
+      "points": 1572
+    },
+    {
+      "rank": 528,
+      "userId": 124641,
+      "name": "UA",
+      "points": 1572
+    },
+    {
+      "rank": 528,
+      "userId": 137945,
+      "name": "しな竹",
+      "points": 1572
+    },
+    {
+      "rank": 531,
+      "userId": 92930,
+      "name": "すぶ退化/クジャク",
+      "points": 1569
+    },
+    {
+      "rank": 532,
+      "userId": 138189,
+      "name": "チロル。",
+      "points": 1566
+    },
+    {
+      "rank": 533,
+      "userId": 43815,
+      "name": "ガチニート",
+      "points": 1564
+    },
+    {
+      "rank": 534,
+      "userId": 10494,
+      "name": "JN",
+      "points": 1560
+    },
+    {
+      "rank": 534,
+      "userId": 12552,
+      "name": "Koucha",
+      "points": 1560
+    },
+    {
+      "rank": 534,
+      "userId": 114187,
+      "name": "いいですよ",
+      "points": 1560
+    },
+    {
+      "rank": 534,
+      "userId": 102703,
+      "name": "きい。",
+      "points": 1560
+    },
+    {
+      "rank": 534,
+      "userId": 84523,
+      "name": "もめんとーふ",
+      "points": 1560
+    },
+    {
+      "rank": 534,
+      "userId": 95688,
+      "name": "ようろういん",
+      "points": 1560
+    },
+    {
+      "rank": 534,
+      "userId": 113085,
+      "name": "零O",
+      "points": 1560
+    },
+    {
+      "rank": 541,
+      "userId": 115735,
+      "name": "アイザ",
+      "points": 1550
+    },
+    {
+      "rank": 541,
+      "userId": 145607,
+      "name": "クロノス先生",
+      "points": 1550
+    },
+    {
+      "rank": 543,
+      "userId": 70424,
+      "name": "kam",
+      "points": 1548
+    },
+    {
+      "rank": 543,
+      "userId": 52372,
+      "name": "ピルミィ",
+      "points": 1548
+    },
+    {
+      "rank": 545,
+      "userId": 35011,
+      "name": "シーチキンP",
+      "points": 1542
+    },
+    {
+      "rank": 546,
+      "userId": 82950,
+      "name": "ドゥドゥバレ",
+      "points": 1540
+    },
+    {
+      "rank": 546,
+      "userId": 116948,
+      "name": "具炎",
+      "points": 1540
+    },
+    {
+      "rank": 548,
+      "userId": 19845,
+      "name": "”慢神”",
+      "points": 1538
+    },
+    {
+      "rank": 549,
+      "userId": 1443,
+      "name": "taiga",
+      "points": 1536
+    },
+    {
+      "rank": 549,
+      "userId": 105636,
+      "name": "しゃいばー",
+      "points": 1536
+    },
+    {
+      "rank": 549,
+      "userId": 79590,
+      "name": "財布",
+      "points": 1536
+    },
+    {
+      "rank": 552,
+      "userId": 21130,
+      "name": "いいじま",
+      "points": 1535
+    },
+    {
+      "rank": 552,
+      "userId": 43033,
+      "name": "やっぴぃ",
+      "points": 1535
+    },
+    {
+      "rank": 554,
+      "userId": 48351,
+      "name": "えす/水口",
+      "points": 1530
+    },
+    {
+      "rank": 554,
+      "userId": 33779,
+      "name": "クラスタ",
+      "points": 1530
+    },
+    {
+      "rank": 554,
+      "userId": 106191,
+      "name": "ラムダΔ",
+      "points": 1530
+    },
+    {
+      "rank": 554,
+      "userId": 98754,
+      "name": "歌眼鏡",
+      "points": 1530
+    },
+    {
+      "rank": 558,
+      "userId": 73425,
+      "name": "OTM",
+      "points": 1520
+    },
+    {
+      "rank": 559,
+      "userId": 112800,
+      "name": "ガラK",
+      "points": 1516
+    },
+    {
+      "rank": 560,
+      "userId": 24731,
+      "name": "Agari",
+      "points": 1512
+    },
+    {
+      "rank": 560,
+      "userId": 4485,
+      "name": "しなで",
+      "points": 1512
+    },
+    {
+      "rank": 560,
+      "userId": 130802,
+      "name": "たかハト",
+      "points": 1512
+    },
+    {
+      "rank": 560,
+      "userId": 110301,
+      "name": "みるきてぃ/甘馬",
+      "points": 1512
+    },
+    {
+      "rank": 564,
+      "userId": 158147,
+      "name": "！ゆ！",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 107629,
+      "name": "Indora",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 78601,
+      "name": "t@k",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 36622,
+      "name": "Tokky",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 127095,
+      "name": "Zoth",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 104072,
+      "name": "あがち@",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 3482,
+      "name": "カッコ",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 97608,
+      "name": "キユス",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 967,
+      "name": "セキボン",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 5529,
+      "name": "ハイド/HD6L",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 44077,
+      "name": "はまちゃん。",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 85897,
+      "name": "ブラキオサウルス",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 35816,
+      "name": "小さきどんべい",
+      "points": 1500
+    },
+    {
+      "rank": 564,
+      "userId": 43612,
+      "name": "金属バット",
+      "points": 1500
+    },
+    {
+      "rank": 578,
+      "userId": 135892,
+      "name": "はなおじ",
+      "points": 1492
+    },
+    {
+      "rank": 579,
+      "userId": 51251,
+      "name": "エスティオ",
+      "points": 1490
+    },
+    {
+      "rank": 579,
+      "userId": 117195,
+      "name": "ギャルソン",
+      "points": 1490
+    },
+    {
+      "rank": 581,
+      "userId": 3725,
+      "name": "なかじ@",
+      "points": 1484
+    },
+    {
+      "rank": 582,
+      "userId": 119559,
+      "name": "真気楼と誠偽感の決断",
+      "points": 1480
+    },
+    {
+      "rank": 583,
+      "userId": 69900,
+      "name": "つみき。",
+      "points": 1476
+    },
+    {
+      "rank": 583,
+      "userId": 53954,
+      "name": "マーブル",
+      "points": 1476
+    },
+    {
+      "rank": 583,
+      "userId": 97739,
+      "name": "上原",
+      "points": 1476
+    },
+    {
+      "rank": 586,
+      "userId": 6545,
+      "name": "chaser",
+      "points": 1470
+    },
+    {
+      "rank": 586,
+      "userId": 26940,
+      "name": "coco@",
+      "points": 1470
+    },
+    {
+      "rank": 586,
+      "userId": 50120,
+      "name": "Q@",
+      "points": 1470
+    },
+    {
+      "rank": 586,
+      "userId": 94966,
+      "name": "るぅ",
+      "points": 1470
+    },
+    {
+      "rank": 586,
+      "userId": 26449,
+      "name": "レド。",
+      "points": 1470
+    },
+    {
+      "rank": 591,
+      "userId": 146041,
+      "name": "酸漿",
+      "points": 1467
+    },
+    {
+      "rank": 592,
+      "userId": 4230,
+      "name": "はち🐝",
+      "points": 1464
+    },
+    {
+      "rank": 593,
+      "userId": 129146,
+      "name": "むかわしゅん",
+      "points": 1458
+    },
+    {
+      "rank": 594,
+      "userId": 166185,
+      "name": "ウィル",
+      "points": 1452
+    },
+    {
+      "rank": 594,
+      "userId": 158754,
+      "name": "こつもち",
+      "points": 1452
+    },
+    {
+      "rank": 596,
+      "userId": 59163,
+      "name": "A君",
+      "points": 1450
+    },
+    {
+      "rank": 596,
+      "userId": 66130,
+      "name": "Guy-R",
+      "points": 1450
+    },
+    {
+      "rank": 596,
+      "userId": 71356,
+      "name": "プレミングJドラゴン",
+      "points": 1450
+    },
+    {
+      "rank": 599,
+      "userId": 60428,
+      "name": "ジェンツー/KOH",
+      "points": 1442
+    },
+    {
+      "rank": 600,
+      "userId": 111008,
+      "name": "Happy Turn",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 754,
+      "name": "Vのもれ",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 5716,
+      "name": "アグロ奈美恵",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 80373,
+      "name": "イトウ0",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 114791,
+      "name": "くさびいし",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 92850,
+      "name": "くろすざ",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 699,
+      "name": "しろ",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 90987,
+      "name": "シン/孤狼",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 25045,
+      "name": "たいこくん",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 71485,
+      "name": "たまねぎ忍賢",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 115245,
+      "name": "ディスイズ大横綱",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 19831,
+      "name": "ブリキ",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 140276,
+      "name": "むらたく14",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 93323,
+      "name": "もすく",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 76394,
+      "name": "人造天使",
+      "points": 1440
+    },
+    {
+      "rank": 600,
+      "userId": 153269,
+      "name": "偽りの名ラグナロク",
+      "points": 1440
+    },
+    {
+      "rank": 616,
+      "userId": 106107,
+      "name": "なこった/KOH",
+      "points": 1434
+    },
+    {
+      "rank": 617,
+      "userId": 99216,
+      "name": "おかりな",
+      "points": 1430
+    },
+    {
+      "rank": 617,
+      "userId": 44854,
+      "name": "パワーロビン",
+      "points": 1430
+    },
+    {
+      "rank": 619,
+      "userId": 75229,
+      "name": "おまんじゅう",
+      "points": 1428
+    },
+    {
+      "rank": 619,
+      "userId": 129661,
+      "name": "もるみん",
+      "points": 1428
+    },
+    {
+      "rank": 619,
+      "userId": 92613,
+      "name": "考えるついん_",
+      "points": 1428
+    },
+    {
+      "rank": 622,
+      "userId": 6564,
+      "name": "parasu",
+      "points": 1426
+    },
+    {
+      "rank": 623,
+      "userId": 5474,
+      "name": "たけ",
+      "points": 1422
+    },
+    {
+      "rank": 624,
+      "userId": 41715,
+      "name": "伊豆のロドリゴ",
+      "points": 1420
+    },
+    {
+      "rank": 625,
+      "userId": 2260,
+      "name": "たすくん",
+      "points": 1416
+    },
+    {
+      "rank": 625,
+      "userId": 60077,
+      "name": "南野カナ",
+      "points": 1416
+    },
+    {
+      "rank": 625,
+      "userId": 285,
+      "name": "土亀",
+      "points": 1416
+    },
+    {
+      "rank": 628,
+      "userId": 31976,
+      "name": "とーしー/タチアオイ",
+      "points": 1410
+    },
+    {
+      "rank": 628,
+      "userId": 102160,
+      "name": "はことり",
+      "points": 1410
+    },
+    {
+      "rank": 628,
+      "userId": 72963,
+      "name": "日替わり帝国/水口",
+      "points": 1410
+    },
+    {
+      "rank": 631,
+      "userId": 88250,
+      "name": "ジェムクロ",
+      "points": 1404
+    },
+    {
+      "rank": 631,
+      "userId": 69736,
+      "name": "江戸川コナン",
+      "points": 1404
+    },
+    {
+      "rank": 633,
+      "userId": 129867,
+      "name": "ひよこ頭の彼女",
+      "points": 1402
+    },
+    {
+      "rank": 634,
+      "userId": 41585,
+      "name": "Ren♪",
+      "points": 1397
+    },
+    {
+      "rank": 634,
+      "userId": 109667,
+      "name": "ノックス",
+      "points": 1397
+    },
+    {
+      "rank": 636,
+      "userId": 23782,
+      "name": "松本/朝のYoo",
+      "points": 1396
+    },
+    {
+      "rank": 637,
+      "userId": 33805,
+      "name": "じぃじ",
+      "points": 1392
+    },
+    {
+      "rank": 637,
+      "userId": 76082,
+      "name": "ねむがき",
+      "points": 1392
+    },
+    {
+      "rank": 637,
+      "userId": 77705,
+      "name": "もっぷ",
+      "points": 1392
+    },
+    {
+      "rank": 640,
+      "userId": 10885,
+      "name": "にっしー@",
+      "points": 1391
+    },
+    {
+      "rank": 641,
+      "userId": 69679,
+      "name": "光月おでんじん",
+      "points": 1386
+    },
+    {
+      "rank": 642,
+      "userId": 1320,
+      "name": "ゆう",
+      "points": 1385
+    },
+    {
+      "rank": 643,
+      "userId": 63301,
+      "name": "Contra",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 129110,
+      "name": "PAPCo",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 68550,
+      "name": "sakaki",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 84714,
+      "name": "イオリはかせ",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 99629,
+      "name": "おかんっ！",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 6913,
+      "name": "こえんちゅ",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 3869,
+      "name": "コタツムリZ",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 36293,
+      "name": "さかこー",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 1274,
+      "name": "さば猫",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 146432,
+      "name": "ナカマール",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 4925,
+      "name": "バザガ",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 170235,
+      "name": "ぶーげん",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 127243,
+      "name": "ブサ◎",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 6955,
+      "name": "亘",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 13974,
+      "name": "塩胡椒",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 80670,
+      "name": "奈倉@7953",
+      "points": 1380
+    },
+    {
+      "rank": 643,
+      "userId": 56804,
+      "name": "翔流",
+      "points": 1380
+    },
+    {
+      "rank": 660,
+      "userId": 42540,
+      "name": "d0ro*c",
+      "points": 1374
+    },
+    {
+      "rank": 660,
+      "userId": 21158,
+      "name": "デカルト",
+      "points": 1374
+    },
+    {
+      "rank": 660,
+      "userId": 126955,
+      "name": "ワラビィ",
+      "points": 1374
+    },
+    {
+      "rank": 663,
+      "userId": 35677,
+      "name": "午後ティーのひと",
+      "points": 1370
+    },
+    {
+      "rank": 664,
+      "userId": 140286,
+      "name": "かにたき",
+      "points": 1368
+    },
+    {
+      "rank": 664,
+      "userId": 5393,
+      "name": "シモムー",
+      "points": 1368
+    },
+    {
+      "rank": 666,
+      "userId": 67196,
+      "name": "いわ.",
+      "points": 1362
+    },
+    {
+      "rank": 666,
+      "userId": 130540,
+      "name": "さとさとかった",
+      "points": 1362
+    },
+    {
+      "rank": 668,
+      "userId": 130922,
+      "name": "aporo.",
+      "points": 1356
+    },
+    {
+      "rank": 668,
+      "userId": 5200,
+      "name": "HIDE",
+      "points": 1356
+    },
+    {
+      "rank": 668,
+      "userId": 59027,
+      "name": "Kiro",
+      "points": 1356
+    },
+    {
+      "rank": 668,
+      "userId": 15185,
+      "name": "にわか",
+      "points": 1356
+    },
+    {
+      "rank": 672,
+      "userId": 75974,
+      "name": "じく氏",
+      "points": 1355
+    },
+    {
+      "rank": 672,
+      "userId": 22349,
+      "name": "ユグ",
+      "points": 1355
+    },
+    {
+      "rank": 674,
+      "userId": 164603,
+      "name": "っすお",
+      "points": 1352
+    },
+    {
+      "rank": 675,
+      "userId": 127932,
+      "name": "akp",
+      "points": 1350
+    },
+    {
+      "rank": 675,
+      "userId": 54107,
+      "name": "IT@/大和中央",
+      "points": 1350
+    },
+    {
+      "rank": 675,
+      "userId": 88657,
+      "name": "ウエイター",
+      "points": 1350
+    },
+    {
+      "rank": 675,
+      "userId": 127798,
+      "name": "タナ6002",
+      "points": 1350
+    },
+    {
+      "rank": 675,
+      "userId": 52053,
+      "name": "トップ轟轟轟",
+      "points": 1350
+    },
+    {
+      "rank": 675,
+      "userId": 45590,
+      "name": "びやーきー",
+      "points": 1350
+    },
+    {
+      "rank": 675,
+      "userId": 130760,
+      "name": "ムム次郎",
+      "points": 1350
+    },
+    {
+      "rank": 682,
+      "userId": 13137,
+      "name": "かいろはす",
+      "points": 1347
+    },
+    {
+      "rank": 683,
+      "userId": 23120,
+      "name": "クラピカ",
+      "points": 1342
+    },
+    {
+      "rank": 684,
+      "userId": 51035,
+      "name": "Thrasios",
+      "points": 1337
+    },
+    {
+      "rank": 685,
+      "userId": 78320,
+      "name": "たあこ",
+      "points": 1332
+    },
+    {
+      "rank": 685,
+      "userId": 73422,
+      "name": "タイガ一",
+      "points": 1332
+    },
+    {
+      "rank": 685,
+      "userId": 45723,
+      "name": "ちいかわ完全攻略ch",
+      "points": 1332
+    },
+    {
+      "rank": 685,
+      "userId": 113881,
+      "name": "ブサパパ",
+      "points": 1332
+    },
+    {
+      "rank": 685,
+      "userId": 38028,
+      "name": "フハツ",
+      "points": 1332
+    },
+    {
+      "rank": 685,
+      "userId": 55123,
+      "name": "無糖ラテ",
+      "points": 1332
+    },
+    {
+      "rank": 691,
+      "userId": 44034,
+      "name": "ヤンマー7",
+      "points": 1326
+    },
+    {
+      "rank": 692,
+      "userId": 103207,
+      "name": "若紫",
+      "points": 1322
+    },
+    {
+      "rank": 693,
+      "userId": 121727,
+      "name": "@0",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 73402,
+      "name": "8みつお",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 164033,
+      "name": "NT(R)",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 3983,
+      "name": "RED",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 114787,
+      "name": "saten.",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 125426,
+      "name": "YU_TO",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 28897,
+      "name": "いるかいる",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 109099,
+      "name": "オクツ",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 124377,
+      "name": "おにくちゃん2",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 40000,
+      "name": "オルデ",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 49824,
+      "name": "ガチルノ",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 4380,
+      "name": "ガック",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 6596,
+      "name": "ギガクローズ",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 130403,
+      "name": "ぎなこ",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 25576,
+      "name": "てるる。",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 41016,
+      "name": "とあぷぐ",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 91262,
+      "name": "にきやん",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 122679,
+      "name": "マホロア3",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 49475,
+      "name": "ライゴン",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 138063,
+      "name": "碧/PRD",
+      "points": 1320
+    },
+    {
+      "rank": 693,
+      "userId": 88292,
+      "name": "長岡",
+      "points": 1320
+    },
+    {
+      "rank": 714,
+      "userId": 48222,
+      "name": "高海薫/モノクロ",
+      "points": 1315
+    },
+    {
+      "rank": 715,
+      "userId": 126439,
+      "name": "松上秋都",
+      "points": 1314
+    },
+    {
+      "rank": 716,
+      "userId": 6189,
+      "name": "びっくらぽん隊長",
+      "points": 1310
+    },
+    {
+      "rank": 717,
+      "userId": 115031,
+      "name": "ケチャップズ",
+      "points": 1308
+    },
+    {
+      "rank": 718,
+      "userId": 88409,
+      "name": "まちゃちゃ。",
+      "points": 1305
+    },
+    {
+      "rank": 719,
+      "userId": 69969,
+      "name": "フータロー！",
+      "points": 1304
+    },
+    {
+      "rank": 720,
+      "userId": 24410,
+      "name": "アーチャー",
+      "points": 1302
+    },
+    {
+      "rank": 720,
+      "userId": 133654,
+      "name": "ズーミン",
+      "points": 1302
+    },
+    {
+      "rank": 720,
+      "userId": 2067,
+      "name": "ろくます",
+      "points": 1302
+    },
+    {
+      "rank": 723,
+      "userId": 133793,
+      "name": "TOP RISE",
+      "points": 1300
+    },
+    {
+      "rank": 723,
+      "userId": 127198,
+      "name": "タツキスバル/九龍会",
+      "points": 1300
+    },
+    {
+      "rank": 725,
+      "userId": 79366,
+      "name": "“カイラ",
+      "points": 1296
+    },
+    {
+      "rank": 725,
+      "userId": 3121,
+      "name": "Fei",
+      "points": 1296
+    },
+    {
+      "rank": 725,
+      "userId": 107441,
+      "name": "灯岸",
+      "points": 1296
+    },
+    {
+      "rank": 728,
+      "userId": 111811,
+      "name": "るかるかえ",
+      "points": 1294
+    },
+    {
+      "rank": 729,
+      "userId": 166236,
+      "name": "ONASU",
+      "points": 1290
+    },
+    {
+      "rank": 729,
+      "userId": 141354,
+      "name": "カクレン",
+      "points": 1290
+    },
+    {
+      "rank": 729,
+      "userId": 64087,
+      "name": "しーぱる",
+      "points": 1290
+    },
+    {
+      "rank": 729,
+      "userId": 3251,
+      "name": "すぎ",
+      "points": 1290
+    },
+    {
+      "rank": 729,
+      "userId": 129942,
+      "name": "へータロー",
+      "points": 1290
+    },
+    {
+      "rank": 729,
+      "userId": 76095,
+      "name": "マーシュ/タムハウス",
+      "points": 1290
+    },
+    {
+      "rank": 729,
+      "userId": 31687,
+      "name": "桃正義",
+      "points": 1290
+    },
+    {
+      "rank": 736,
+      "userId": 98638,
+      "name": "もめんtofu",
+      "points": 1285
+    },
+    {
+      "rank": 737,
+      "userId": 14224,
+      "name": "らむ/RAM",
+      "points": 1284
+    },
+    {
+      "rank": 737,
+      "userId": 96203,
+      "name": "退職届",
+      "points": 1284
+    },
+    {
+      "rank": 739,
+      "userId": 76225,
+      "name": "イースル",
+      "points": 1282
+    },
+    {
+      "rank": 740,
+      "userId": 109570,
+      "name": "かしぃわ",
+      "points": 1280
+    },
+    {
+      "rank": 740,
+      "userId": 87209,
+      "name": "たわいろい",
+      "points": 1280
+    },
+    {
+      "rank": 742,
+      "userId": 4659,
+      "name": "Mmj",
+      "points": 1275
+    },
+    {
+      "rank": 743,
+      "userId": 35238,
+      "name": "BetMEX",
+      "points": 1272
+    },
+    {
+      "rank": 743,
+      "userId": 66950,
+      "name": "EIWAZ",
+      "points": 1272
+    },
+    {
+      "rank": 743,
+      "userId": 149807,
+      "name": "ELIUs /MAV",
+      "points": 1272
+    },
+    {
+      "rank": 743,
+      "userId": 5800,
+      "name": "ケロット",
+      "points": 1272
+    },
+    {
+      "rank": 743,
+      "userId": 2941,
+      "name": "ダラン",
+      "points": 1272
+    },
+    {
+      "rank": 743,
+      "userId": 130409,
+      "name": "ダンガリー",
+      "points": 1272
+    },
+    {
+      "rank": 743,
+      "userId": 163219,
+      "name": "にゃーんず",
+      "points": 1272
+    },
+    {
+      "rank": 743,
+      "userId": 1976,
+      "name": "ばきゅ",
+      "points": 1272
+    },
+    {
+      "rank": 743,
+      "userId": 154436,
+      "name": "ふらん(Θ-Θ)",
+      "points": 1272
+    },
+    {
+      "rank": 743,
+      "userId": 82274,
+      "name": "わかはやしゆーや",
+      "points": 1272
+    },
+    {
+      "rank": 743,
+      "userId": 110052,
+      "name": "輝狼",
+      "points": 1272
+    },
+    {
+      "rank": 754,
+      "userId": 127569,
+      "name": "don.",
+      "points": 1270
+    },
+    {
+      "rank": 754,
+      "userId": 90479,
+      "name": "レイン@29",
+      "points": 1270
+    },
+    {
+      "rank": 754,
+      "userId": 84054,
+      "name": "覆してなんぼ逆境",
+      "points": 1270
+    },
+    {
+      "rank": 757,
+      "userId": 80675,
+      "name": "ハリコン",
+      "points": 1269
+    },
+    {
+      "rank": 758,
+      "userId": 165334,
+      "name": "インクの染み",
+      "points": 1266
+    },
+    {
+      "rank": 759,
+      "userId": 105154,
+      "name": "エスケープ",
+      "points": 1262
+    },
+    {
+      "rank": 760,
+      "userId": 6575,
+      "name": "◇ヨッシー",
+      "points": 1260
+    },
+    {
+      "rank": 760,
+      "userId": 63986,
+      "name": "Kyum",
+      "points": 1260
+    },
+    {
+      "rank": 760,
+      "userId": 78380,
+      "name": "PHA",
+      "points": 1260
+    },
+    {
+      "rank": 760,
+      "userId": 64959,
+      "name": "えたさ",
+      "points": 1260
+    },
+    {
+      "rank": 760,
+      "userId": 126945,
+      "name": "ザキ(ᐛ)/MAV",
+      "points": 1260
+    },
+    {
+      "rank": 760,
+      "userId": 114853,
+      "name": "シャチミなんだワ！",
+      "points": 1260
+    },
+    {
+      "rank": 760,
+      "userId": 124478,
+      "name": "ブロッケン",
+      "points": 1260
+    },
+    {
+      "rank": 760,
+      "userId": 108721,
+      "name": "ミン/KSICsup",
+      "points": 1260
+    },
+    {
+      "rank": 760,
+      "userId": 103833,
+      "name": "メティ",
+      "points": 1260
+    },
+    {
+      "rank": 760,
+      "userId": 169700,
+      "name": "もっぷ.",
+      "points": 1260
+    },
+    {
+      "rank": 760,
+      "userId": 24580,
+      "name": "花札",
+      "points": 1260
+    },
+    {
+      "rank": 760,
+      "userId": 99778,
+      "name": "鈍器ぃ昆布",
+      "points": 1260
+    },
+    {
+      "rank": 760,
+      "userId": 3594,
+      "name": "雀",
+      "points": 1260
+    },
+    {
+      "rank": 773,
+      "userId": 64020,
+      "name": "):ちゃんみや:(",
+      "points": 1254
+    },
+    {
+      "rank": 774,
+      "userId": 122969,
+      "name": "アサキハルヒ",
+      "points": 1250
+    },
+    {
+      "rank": 774,
+      "userId": 78605,
+      "name": "ミチャ@NTM",
+      "points": 1250
+    },
+    {
+      "rank": 774,
+      "userId": 76071,
+      "name": "めるく@リンカネ",
+      "points": 1250
+    },
+    {
+      "rank": 777,
+      "userId": 129810,
+      "name": "マスターヤン",
+      "points": 1242
+    },
+    {
+      "rank": 777,
+      "userId": 74086,
+      "name": "墓地",
+      "points": 1242
+    },
+    {
+      "rank": 779,
+      "userId": 35367,
+      "name": "あじゃどう!",
+      "points": 1240
+    },
+    {
+      "rank": 779,
+      "userId": 70514,
+      "name": "はりねず",
+      "points": 1240
+    },
+    {
+      "rank": 781,
+      "userId": 128620,
+      "name": "リィラ",
+      "points": 1238
+    },
+    {
+      "rank": 782,
+      "userId": 74592,
+      "name": "あるふ",
+      "points": 1236
+    },
+    {
+      "rank": 782,
+      "userId": 89617,
+      "name": "凛子",
+      "points": 1236
+    },
+    {
+      "rank": 782,
+      "userId": 76611,
+      "name": "逆/アポロ",
+      "points": 1236
+    },
+    {
+      "rank": 785,
+      "userId": 8567,
+      "name": "ワタナベ",
+      "points": 1232
+    },
+    {
+      "rank": 786,
+      "userId": 27643,
+      "name": "こずかほ専業",
+      "points": 1230
+    },
+    {
+      "rank": 786,
+      "userId": 120415,
+      "name": "タッピィー",
+      "points": 1230
+    },
+    {
+      "rank": 786,
+      "userId": 113207,
+      "name": "ププ",
+      "points": 1230
+    },
+    {
+      "rank": 786,
+      "userId": 45246,
+      "name": "四兄弟",
+      "points": 1230
+    },
+    {
+      "rank": 786,
+      "userId": 79573,
+      "name": "川谷絵音/ぶぶ漬け",
+      "points": 1230
+    },
+    {
+      "rank": 791,
+      "userId": 122611,
+      "name": "よみち",
+      "points": 1227
+    },
+    {
+      "rank": 792,
+      "userId": 67987,
+      "name": "優栗つとめ",
+      "points": 1222
+    },
+    {
+      "rank": 793,
+      "userId": 141457,
+      "name": "naraka",
+      "points": 1220
+    },
+    {
+      "rank": 793,
+      "userId": 86077,
+      "name": "しう",
+      "points": 1220
+    },
+    {
+      "rank": 795,
+      "userId": 59556,
+      "name": "アリミツ",
+      "points": 1217
+    },
+    {
+      "rank": 796,
+      "userId": 88150,
+      "name": "きのこんK",
+      "points": 1212
+    },
+    {
+      "rank": 796,
+      "userId": 52026,
+      "name": "タスタス",
+      "points": 1212
+    },
+    {
+      "rank": 796,
+      "userId": 94557,
+      "name": "マツ.",
+      "points": 1212
+    },
+    {
+      "rank": 796,
+      "userId": 76933,
+      "name": "もっふる",
+      "points": 1212
+    },
+    {
+      "rank": 796,
+      "userId": 74184,
+      "name": "ロニア",
+      "points": 1212
+    },
+    {
+      "rank": 796,
+      "userId": 39532,
+      "name": "骨コーラ",
+      "points": 1212
+    },
+    {
+      "rank": 802,
+      "userId": 125509,
+      "name": "きつねちゃん",
+      "points": 1204
+    },
+    {
+      "rank": 803,
+      "userId": 111488,
+      "name": "[Emerald]",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 71598,
+      "name": "KKR",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 33559,
+      "name": "Lear",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 95453,
+      "name": "ROPIA",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 24663,
+      "name": "Y.T.",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 82678,
+      "name": "ZweiRice",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 75161,
+      "name": "アンバーーー",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 128417,
+      "name": "いなお",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 3361,
+      "name": "えんがわ",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 159094,
+      "name": "カルスト",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 101366,
+      "name": "カレーチーズパン",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 13001,
+      "name": "ギルキス@酒場",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 68691,
+      "name": "さとう:|",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 33358,
+      "name": "シーモ。",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 90405,
+      "name": "シールドトリガー",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 144810,
+      "name": "シューリンガン",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 82550,
+      "name": "ダイブ",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 93325,
+      "name": "ないり",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 165962,
+      "name": "ね。",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 97591,
+      "name": "ノコノコie",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 136056,
+      "name": "ハシカ",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 19562,
+      "name": "ぴこぴこはんまー",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 148962,
+      "name": "ぽてさけ",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 128238,
+      "name": "みーとぱすた",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 132705,
+      "name": "むしよく",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 143291,
+      "name": "りつdayo",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 48876,
+      "name": "りん",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 100122,
+      "name": "れおんはーと",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 74767,
+      "name": "勝利のハニワカイザー",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 61198,
+      "name": "大鳥と波",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 126380,
+      "name": "天鎖斬月",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 111309,
+      "name": "旗魚鮪",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 63515,
+      "name": "日陰",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 76520,
+      "name": "来猫",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 129121,
+      "name": "柳葉魚@深酒",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 136353,
+      "name": "水止　はにわ",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 72169,
+      "name": "氷室六花",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 115118,
+      "name": "糞山男(へドリアン)",
+      "points": 1200
+    },
+    {
+      "rank": 803,
+      "userId": 99525,
+      "name": "飛羊羽",
+      "points": 1200
+    },
+    {
+      "rank": 842,
+      "userId": 56673,
+      "name": "おおわだ",
+      "points": 1194
+    },
+    {
+      "rank": 843,
+      "userId": 63219,
+      "name": "✖️TERU✖️",
+      "points": 1190
+    },
+    {
+      "rank": 843,
+      "userId": 122879,
+      "name": "Ren*/C1",
+      "points": 1190
+    },
+    {
+      "rank": 843,
+      "userId": 13427,
+      "name": "Twenty",
+      "points": 1190
+    },
+    {
+      "rank": 843,
+      "userId": 129589,
+      "name": "win9",
+      "points": 1190
+    },
+    {
+      "rank": 847,
+      "userId": 38590,
+      "name": "砂鉄",
+      "points": 1188
+    },
+    {
+      "rank": 848,
+      "userId": 4267,
+      "name": "Zonda",
+      "points": 1187
+    },
+    {
+      "rank": 849,
+      "userId": 19848,
+      "name": "か〜めん",
+      "points": 1182
+    },
+    {
+      "rank": 850,
+      "userId": 155519,
+      "name": "ミクリー",
+      "points": 1180
+    },
+    {
+      "rank": 851,
+      "userId": 70124,
+      "name": "龍航",
+      "points": 1176
+    },
+    {
+      "rank": 852,
+      "userId": 130571,
+      "name": "たんどりー/",
+      "points": 1172
+    },
+    {
+      "rank": 853,
+      "userId": 61753,
+      "name": "PIC",
+      "points": 1170
+    },
+    {
+      "rank": 853,
+      "userId": 70608,
+      "name": "ジアース",
+      "points": 1170
+    },
+    {
+      "rank": 853,
+      "userId": 132123,
+      "name": "シロノ",
+      "points": 1170
+    },
+    {
+      "rank": 853,
+      "userId": 81554,
+      "name": "ゼゼゼ",
+      "points": 1170
+    },
+    {
+      "rank": 853,
+      "userId": 89566,
+      "name": "やぶさか(宮城県)",
+      "points": 1170
+    },
+    {
+      "rank": 853,
+      "userId": 58884,
+      "name": "りゅう",
+      "points": 1170
+    },
+    {
+      "rank": 853,
+      "userId": 33426,
+      "name": "破壊のカタパルト",
+      "points": 1170
+    },
+    {
+      "rank": 860,
+      "userId": 68971,
+      "name": "スギウラ",
+      "points": 1165
+    },
+    {
+      "rank": 860,
+      "userId": 65005,
+      "name": "とーどう",
+      "points": 1165
+    },
+    {
+      "rank": 862,
+      "userId": 29045,
+      "name": "ゆで豆",
+      "points": 1164
+    },
+    {
+      "rank": 862,
+      "userId": 144875,
+      "name": "秘密の力でお仕置よ",
+      "points": 1164
+    },
+    {
+      "rank": 864,
+      "userId": 25683,
+      "name": "アム・ウェイ",
+      "points": 1162
+    },
+    {
+      "rank": 865,
+      "userId": 60542,
+      "name": "ライス@ご飯",
+      "points": 1156
+    },
+    {
+      "rank": 866,
+      "userId": 75222,
+      "name": "311O",
+      "points": 1152
+    },
+    {
+      "rank": 866,
+      "userId": 59889,
+      "name": "shell",
+      "points": 1152
+    },
+    {
+      "rank": 866,
+      "userId": 80901,
+      "name": "Shinocy",
+      "points": 1152
+    },
+    {
+      "rank": 866,
+      "userId": 114904,
+      "name": "Tsuki_06",
+      "points": 1152
+    },
+    {
+      "rank": 866,
+      "userId": 80245,
+      "name": "ガルガル",
+      "points": 1152
+    },
+    {
+      "rank": 866,
+      "userId": 25014,
+      "name": "さえぐさ",
+      "points": 1152
+    },
+    {
+      "rank": 866,
+      "userId": 125873,
+      "name": "なぎりん",
+      "points": 1152
+    },
+    {
+      "rank": 866,
+      "userId": 93976,
+      "name": "悠乃（はるの）",
+      "points": 1152
+    },
+    {
+      "rank": 874,
+      "userId": 128221,
+      "name": "ハルイチ",
+      "points": 1150
+    },
+    {
+      "rank": 875,
+      "userId": 49448,
+      "name": "Rahito",
+      "points": 1148
+    },
+    {
+      "rank": 875,
+      "userId": 91512,
+      "name": "ベリト",
+      "points": 1148
+    },
+    {
+      "rank": 877,
+      "userId": 191,
+      "name": "マイケル",
+      "points": 1146
+    },
+    {
+      "rank": 878,
+      "userId": 35509,
+      "name": "卍フライ卍",
+      "points": 1145
+    },
+    {
+      "rank": 878,
+      "userId": 92851,
+      "name": "釈迦ダンドメチアーレ",
+      "points": 1145
+    },
+    {
+      "rank": 880,
+      "userId": 62381,
+      "name": "A4/首領ぐり勢",
+      "points": 1140
+    },
+    {
+      "rank": 880,
+      "userId": 2986,
+      "name": "hikoju",
+      "points": 1140
+    },
+    {
+      "rank": 880,
+      "userId": 38585,
+      "name": "イッセ",
+      "points": 1140
+    },
+    {
+      "rank": 880,
+      "userId": 98730,
+      "name": "かなまる",
+      "points": 1140
+    },
+    {
+      "rank": 880,
+      "userId": 76570,
+      "name": "かまぼこカルマ",
+      "points": 1140
+    },
+    {
+      "rank": 880,
+      "userId": 81911,
+      "name": "な〜まちゃ",
+      "points": 1140
+    },
+    {
+      "rank": 880,
+      "userId": 7396,
+      "name": "はむむ",
+      "points": 1140
+    },
+    {
+      "rank": 880,
+      "userId": 70874,
+      "name": "今からでも入れる保険",
+      "points": 1140
+    },
+    {
+      "rank": 880,
+      "userId": 43763,
+      "name": "無心",
+      "points": 1140
+    },
+    {
+      "rank": 880,
+      "userId": 69759,
+      "name": "練度浅めのつぶがい",
+      "points": 1140
+    },
+    {
+      "rank": 890,
+      "userId": 162219,
+      "name": "けびお",
+      "points": 1135
+    },
+    {
+      "rank": 891,
+      "userId": 87540,
+      "name": "ネバー",
+      "points": 1134
+    },
+    {
+      "rank": 891,
+      "userId": 137874,
+      "name": "ぴゃレード",
+      "points": 1134
+    },
+    {
+      "rank": 891,
+      "userId": 5118,
+      "name": "暴食",
+      "points": 1134
+    },
+    {
+      "rank": 894,
+      "userId": 115761,
+      "name": "レイゾウコ❤️💚",
+      "points": 1130
+    },
+    {
+      "rank": 895,
+      "userId": 75337,
+      "name": "かいびゃく",
+      "points": 1128
+    },
+    {
+      "rank": 896,
+      "userId": 107940,
+      "name": "Kトム",
+      "points": 1120
+    },
+    {
+      "rank": 896,
+      "userId": 112374,
+      "name": "なかちょり",
+      "points": 1120
+    },
+    {
+      "rank": 898,
+      "userId": 1964,
+      "name": "Ayano",
+      "points": 1116
+    },
+    {
+      "rank": 898,
+      "userId": 1978,
+      "name": "dotto",
+      "points": 1116
+    },
+    {
+      "rank": 898,
+      "userId": 95298,
+      "name": "りあ/RozoN",
+      "points": 1116
+    },
+    {
+      "rank": 898,
+      "userId": 99893,
+      "name": "燈は可愛いんだよ‼️",
+      "points": 1116
+    },
+    {
+      "rank": 898,
+      "userId": 1225,
+      "name": "突撃兵",
+      "points": 1116
+    },
+    {
+      "rank": 903,
+      "userId": 63329,
+      "name": "リ・オ",
+      "points": 1115
+    },
+    {
+      "rank": 904,
+      "userId": 42971,
+      "name": "ぱっく_",
+      "points": 1112
+    },
+    {
+      "rank": 905,
+      "userId": 83442,
+      "name": "おさるのショーン",
+      "points": 1110
+    },
+    {
+      "rank": 905,
+      "userId": 155652,
+      "name": "さめはだちゃん",
+      "points": 1110
+    },
+    {
+      "rank": 905,
+      "userId": 130236,
+      "name": "せるぅ",
+      "points": 1110
+    },
+    {
+      "rank": 905,
+      "userId": 88064,
+      "name": "たぐちんユー",
+      "points": 1110
+    },
+    {
+      "rank": 905,
+      "userId": 59880,
+      "name": "とらくん",
+      "points": 1110
+    },
+    {
+      "rank": 905,
+      "userId": 133043,
+      "name": "バンビーノ/MAV",
+      "points": 1110
+    },
+    {
+      "rank": 905,
+      "userId": 68032,
+      "name": "堕っち",
+      "points": 1110
+    },
+    {
+      "rank": 905,
+      "userId": 76653,
+      "name": "牧瀬",
+      "points": 1110
+    },
+    {
+      "rank": 913,
+      "userId": 72343,
+      "name": "紫電@天上天下",
+      "points": 1106
+    },
+    {
+      "rank": 914,
+      "userId": 124142,
+      "name": "ぐちやん",
+      "points": 1105
+    },
+    {
+      "rank": 915,
+      "userId": 871,
+      "name": "さむともZ",
+      "points": 1104
+    },
+    {
+      "rank": 915,
+      "userId": 14762,
+      "name": "つんま",
+      "points": 1104
+    },
+    {
+      "rank": 915,
+      "userId": 100958,
+      "name": "みのすけ❗️",
+      "points": 1104
+    },
+    {
+      "rank": 918,
+      "userId": 66072,
+      "name": "なぴお",
+      "points": 1102
+    },
+    {
+      "rank": 919,
+      "userId": 81534,
+      "name": "いくC",
+      "points": 1100
+    },
+    {
+      "rank": 919,
+      "userId": 165259,
+      "name": "グラディオラス",
+      "points": 1100
+    },
+    {
+      "rank": 921,
+      "userId": 47217,
+      "name": "JIR0",
+      "points": 1092
+    },
+    {
+      "rank": 921,
+      "userId": 30695,
+      "name": "ドッペルチャンス",
+      "points": 1092
+    },
+    {
+      "rank": 921,
+      "userId": 137442,
+      "name": "ましそよ",
+      "points": 1092
+    },
+    {
+      "rank": 921,
+      "userId": 133433,
+      "name": "ラテ抹茶ぁ",
+      "points": 1092
+    },
+    {
+      "rank": 925,
+      "userId": 78000,
+      "name": "あつかす。",
+      "points": 1090
+    },
+    {
+      "rank": 926,
+      "userId": 1883,
+      "name": "ユイタ",
+      "points": 1082
+    },
+    {
+      "rank": 927,
+      "userId": 34915,
+      "name": "◆リュウ",
+      "points": 1080
+    },
+    {
+      "rank": 927,
+      "userId": 45088,
+      "name": "Bidoof",
+      "points": 1080
+    },
+    {
+      "rank": 927,
+      "userId": 43564,
+      "name": "おはなぴ",
+      "points": 1080
+    },
+    {
+      "rank": 927,
+      "userId": 41439,
+      "name": "きら/シムレイ軍",
+      "points": 1080
+    },
+    {
+      "rank": 927,
+      "userId": 25066,
+      "name": "そう3",
+      "points": 1080
+    },
+    {
+      "rank": 927,
+      "userId": 7530,
+      "name": "ソムチャイ",
+      "points": 1080
+    },
+    {
+      "rank": 927,
+      "userId": 29065,
+      "name": "トミ～⚓️",
+      "points": 1080
+    },
+    {
+      "rank": 927,
+      "userId": 92757,
+      "name": "まめちゃ/YAH",
+      "points": 1080
+    },
+    {
+      "rank": 927,
+      "userId": 48083,
+      "name": "ラブラビ",
+      "points": 1080
+    },
+    {
+      "rank": 927,
+      "userId": 68780,
+      "name": "謙虚/キャット界隈",
+      "points": 1080
+    },
+    {
+      "rank": 937,
+      "userId": 120820,
+      "name": "ぐりぐり",
+      "points": 1075
+    },
+    {
+      "rank": 938,
+      "userId": 162954,
+      "name": "ペンション",
+      "points": 1070
+    },
+    {
+      "rank": 939,
+      "userId": 135745,
+      "name": "ならにか",
+      "points": 1065
+    },
+    {
+      "rank": 940,
+      "userId": 2457,
+      "name": "よしぞう",
+      "points": 1062
+    },
+    {
+      "rank": 940,
+      "userId": 1640,
+      "name": "りれんざ",
+      "points": 1062
+    },
+    {
+      "rank": 940,
+      "userId": 115782,
+      "name": "周防.",
+      "points": 1062
+    },
+    {
+      "rank": 943,
+      "userId": 58562,
+      "name": "もこさん",
+      "points": 1060
+    },
+    {
+      "rank": 944,
+      "userId": 41722,
+      "name": "カイわ♩",
+      "points": 1056
+    },
+    {
+      "rank": 944,
+      "userId": 35121,
+      "name": "ジャンヌ・ダルク",
+      "points": 1056
+    },
+    {
+      "rank": 944,
+      "userId": 198,
+      "name": "スケィス",
+      "points": 1056
+    },
+    {
+      "rank": 944,
+      "userId": 156895,
+      "name": "ちいかわ≠MAD",
+      "points": 1056
+    },
+    {
+      "rank": 944,
+      "userId": 45435,
+      "name": "バクマン",
+      "points": 1056
+    },
+    {
+      "rank": 944,
+      "userId": 4414,
+      "name": "ワタリ",
+      "points": 1056
+    },
+    {
+      "rank": 944,
+      "userId": 93299,
+      "name": "山田ピーマン",
+      "points": 1056
+    },
+    {
+      "rank": 951,
+      "userId": 88491,
+      "name": "YK.",
+      "points": 1055
+    },
+    {
+      "rank": 952,
+      "userId": 61772,
+      "name": "Luna.",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 56080,
+      "name": "YamaLight",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 75956,
+      "name": "νたろたろ",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 121557,
+      "name": "エト.",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 25547,
+      "name": "ガウガウⅢ世@神奈門",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 106080,
+      "name": "ゾエ@runa",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 33980,
+      "name": "ダンディ・ナスオ",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 118336,
+      "name": "びしゃがつく",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 107061,
+      "name": "ふぁみり〜",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 94096,
+      "name": "フェアーリ",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 86268,
+      "name": "ゆったりさん",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 2166,
+      "name": "森山",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 75049,
+      "name": "毒わかめ",
+      "points": 1050
+    },
+    {
+      "rank": 952,
+      "userId": 40806,
+      "name": "紫宮",
+      "points": 1050
+    },
+    {
+      "rank": 966,
+      "userId": 127539,
+      "name": "せーご",
+      "points": 1048
+    },
+    {
+      "rank": 967,
+      "userId": 5729,
+      "name": "クロロ/山形",
+      "points": 1045
+    },
+    {
+      "rank": 968,
+      "userId": 46675,
+      "name": "ナラク",
+      "points": 1044
+    },
+    {
+      "rank": 968,
+      "userId": 155780,
+      "name": "みたに/ももかんな",
+      "points": 1044
+    },
+    {
+      "rank": 968,
+      "userId": 44566,
+      "name": "道化人形(マナ)ミケ",
+      "points": 1044
+    },
+    {
+      "rank": 971,
+      "userId": 154804,
+      "name": "kase",
+      "points": 1032
+    },
+    {
+      "rank": 971,
+      "userId": 89420,
+      "name": "mumei",
+      "points": 1032
+    },
+    {
+      "rank": 971,
+      "userId": 3054,
+      "name": "Renzo",
+      "points": 1032
+    },
+    {
+      "rank": 971,
+      "userId": 71242,
+      "name": "Uraki",
+      "points": 1032
+    },
+    {
+      "rank": 971,
+      "userId": 6248,
+      "name": "いだしゅん",
+      "points": 1032
+    },
+    {
+      "rank": 971,
+      "userId": 80103,
+      "name": "〆ましろ",
+      "points": 1032
+    },
+    {
+      "rank": 971,
+      "userId": 60665,
+      "name": "ぽんで",
+      "points": 1032
+    },
+    {
+      "rank": 978,
+      "userId": 103059,
+      "name": "pu/湯軍",
+      "points": 1030
+    },
+    {
+      "rank": 978,
+      "userId": 63422,
+      "name": "シャロン🎧",
+      "points": 1030
+    },
+    {
+      "rank": 978,
+      "userId": 109927,
+      "name": "タニシ@デュエマ部",
+      "points": 1030
+    },
+    {
+      "rank": 981,
+      "userId": 60281,
+      "name": "綺麗綺礼",
+      "points": 1029
+    },
+    {
+      "rank": 982,
+      "userId": 3029,
+      "name": "ハンゾウ",
+      "points": 1027
+    },
+    {
+      "rank": 983,
+      "userId": 20991,
+      "name": "グランザー",
+      "points": 1026
+    },
+    {
+      "rank": 984,
+      "userId": 42571,
+      "name": "くり。",
+      "points": 1024
+    },
+    {
+      "rank": 985,
+      "userId": 71928,
+      "name": "mofura",
+      "points": 1020
+    },
+    {
+      "rank": 985,
+      "userId": 165272,
+      "name": "カルピン@専業",
+      "points": 1020
+    },
+    {
+      "rank": 985,
+      "userId": 137168,
+      "name": "さちへねLL",
+      "points": 1020
+    },
+    {
+      "rank": 985,
+      "userId": 1123,
+      "name": "スズケン・ベオルブ",
+      "points": 1020
+    },
+    {
+      "rank": 985,
+      "userId": 101628,
+      "name": "たすた",
+      "points": 1020
+    },
+    {
+      "rank": 985,
+      "userId": 52730,
+      "name": "ちやせかんど",
+      "points": 1020
+    },
+    {
+      "rank": 985,
+      "userId": 111432,
+      "name": "ベーコン_",
+      "points": 1020
+    },
+    {
+      "rank": 985,
+      "userId": 162346,
+      "name": "マグオル",
+      "points": 1020
+    },
+    {
+      "rank": 993,
+      "userId": 88115,
+      "name": "SuRaMa",
+      "points": 1014
+    },
+    {
+      "rank": 993,
+      "userId": 3604,
+      "name": "リルク",
+      "points": 1014
+    },
+    {
+      "rank": 995,
+      "userId": 45505,
+      "name": "とりぽDX",
+      "points": 1012
+    },
+    {
+      "rank": 996,
+      "userId": 96435,
+      "name": "くろいふぇねっく",
+      "points": 1010
+    },
+    {
+      "rank": 997,
+      "userId": 153896,
+      "name": "大和最大寺",
+      "points": 1006
+    },
+    {
+      "rank": 998,
+      "userId": 131921,
+      "name": "やしゃまる",
+      "points": 1002
+    },
+    {
+      "rank": 999,
+      "userId": 158732,
+      "name": "No11",
+      "points": 1000
+    },
+    {
+      "rank": 999,
+      "userId": 67180,
+      "name": "y軸ガチロボ",
+      "points": 1000
+    },
+    {
+      "rank": 999,
+      "userId": 92443,
+      "name": "うたくらげ",
+      "points": 1000
+    },
+    {
+      "rank": 999,
+      "userId": 7606,
+      "name": "きりよ",
+      "points": 1000
+    },
+    {
+      "rank": 999,
+      "userId": 49056,
+      "name": "マスカド",
+      "points": 1000
+    }
+  ]
+}

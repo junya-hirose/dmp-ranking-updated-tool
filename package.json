@@ -1,0 +1,57 @@
+{
+  "name": "dmp-ranking-tracker",
+  "version": "1.0.0",
+  "description": "DMP Ranking Tracker - デュエル・マスターズランキング追跡ツール",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scraper.js",
+    "scrape:details": "node scrape-player-details.js",
+    "scrape:historical": "node scrape-historical-rankings.js",
+    "scrape:missing": "node scrape-missing-players.js",
+    "scrape:tournaments": "node scrape-tournaments.js",
+    "scrape:all": "node scrape-all-players.js",
+    "scrape:all:test": "node scrape-all-players.js --test",
+    "scrape:period": "node scrape-period-rankings.js",
+    "scrape:period:batch": "node scrape-period-rankings-batch.js",
+    "verify:period-rankings": "node scripts/verify-stats-against-period-rankings.js",
+    "verify:period-rankings:details": "node scripts/build-period-ranking-verification.js",
+    "verify:period-rankings:userrows": "node scripts/check-diff-player-userresult-rows.js",
+    "verify:period-rankings:rowpoints": "node scripts/summarize-official-row-point-diffs.js",
+    "scrape:period:results": "node scripts/scrape-period-results.js",
+    "scrape:period:results:weekly": "node scripts/scrape-period-results-by-week.js",
+    "calculate-stats": "node calculate-statistics.js",
+    "convert": "node scripts/convert-spreadsheet-data.js",
+    "convert:xlsx": "node scripts/convert-xlsx-weekly-rankings.js",
+    "build:stats:period": "node scripts/build-stats-from-period-rankings.js",
+    "build:stats:period:weekly": "node scripts/build-period-stats-from-weekly-stats.js",
+    "build:stats:chunks": "node scripts/rebuild-stats-from-player-chunks.js",
+    "build:player:index": "node scripts/build-player-tournament-classification-index.js",
+    "build:player:period-ranks": "node scripts/build-player-period-rank-index.js",
+    "build:stats:period:batch": "node scripts/build-stats-from-period-rankings-batch.js",
+    "build:tournaments": "node scripts/build-tournaments-from-player-chunks.js",
+    "build:tournaments:summary": "node scripts/build-tournaments-summary.js",
+    "build:tournaments:stats": "node scripts/build-tournaments-stats-by-period.js",
+    "build:weekly:stats": "node scripts/build-weekly-stats-from-period-results.js",
+    "build:public:split": "powershell -ExecutionPolicy Bypass -File scripts/build-public-split.ps1",
+    "dev": "npx http-server -p 8080 -c-1",
+    "test": "node --test"
+  },
+  "keywords": [
+    "dmp",
+    "ranking",
+    "tracker",
+    "scraper"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "iconv-lite": "^0.6.3",
+    "node-fetch": "^3.3.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

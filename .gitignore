@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Runtime logs and scratch files
+logs/
+*.log
+codex-write-test.txt
+
+# Generated debug output
+data/debug/
+
+# Large generated artifacts. These are rebuilt from weekly logs,
+# period rankings, rankings snapshots, and player chunks/public data.
+data/stats/
+data/public-split-output/
+data/public-pages-data/
+data/weekly-stats-by-week.json
+data/weekly-stats.json
+data/current-week-stats.json
+
+# Optional local-only backups
+*.backup
+*.bak
+*.tmp

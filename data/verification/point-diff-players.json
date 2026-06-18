@@ -1,0 +1,602 @@
+{
+  "generatedAt": "2026-05-21T16:08:13.688Z",
+  "uniqueDiffPlayerCount": 50,
+  "multiPeriodPlayerCount": 0,
+  "periods": [
+    {
+      "period": "2017",
+      "count": 0,
+      "diffSum": 0,
+      "absDiffSum": 0,
+      "players": []
+    },
+    {
+      "period": "2018",
+      "count": 0,
+      "diffSum": 0,
+      "absDiffSum": 0,
+      "players": []
+    },
+    {
+      "period": "2019",
+      "count": 0,
+      "diffSum": 0,
+      "absDiffSum": 0,
+      "players": []
+    },
+    {
+      "period": "2020",
+      "count": 0,
+      "diffSum": 0,
+      "absDiffSum": 0,
+      "players": []
+    },
+    {
+      "period": "2021",
+      "count": 0,
+      "diffSum": 0,
+      "absDiffSum": 0,
+      "players": []
+    },
+    {
+      "period": "2022-1st",
+      "count": 0,
+      "diffSum": 0,
+      "absDiffSum": 0,
+      "players": []
+    },
+    {
+      "period": "2022-2nd",
+      "count": 31,
+      "diffSum": -4150,
+      "absDiffSum": 4150,
+      "players": [
+        {
+          "period": "2022-2nd",
+          "playerId": 5703,
+          "name": "志乃",
+          "diff": -1000,
+          "officialRank": 521,
+          "officialPoints": 3379,
+          "calculatedRank": 819,
+          "calculatedPoints": 2379
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 69644,
+          "name": "(ノリマキ)",
+          "diff": -500,
+          "officialRank": 795,
+          "officialPoints": 2440,
+          "calculatedRank": 1052,
+          "calculatedPoints": 1940
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 29984,
+          "name": "しあ一ん",
+          "diff": -250,
+          "officialRank": 194,
+          "officialPoints": 6469,
+          "calculatedRank": 210,
+          "calculatedPoints": 6219
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 29684,
+          "name": "卜モ八⺍匕ー",
+          "diff": -250,
+          "officialRank": 416,
+          "officialPoints": 3940,
+          "calculatedRank": 462,
+          "calculatedPoints": 3690
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 3623,
+          "name": "はたなか",
+          "diff": -150,
+          "officialRank": 116,
+          "officialPoints": 8684,
+          "calculatedRank": 117,
+          "calculatedPoints": 8534
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 699,
+          "name": "しろ",
+          "diff": -150,
+          "officialRank": 364,
+          "officialPoints": 4349,
+          "calculatedRank": 387,
+          "calculatedPoints": 4199
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 64592,
+          "name": "金子  .",
+          "diff": -150,
+          "officialRank": 409,
+          "officialPoints": 4030,
+          "calculatedRank": 429,
+          "calculatedPoints": 3880
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 44767,
+          "name": "tatu/",
+          "diff": -150,
+          "officialRank": 3222,
+          "officialPoints": 570,
+          "calculatedRank": 3851,
+          "calculatedPoints": 420
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 5934,
+          "name": "あべこ",
+          "diff": -100,
+          "officialRank": 220,
+          "officialPoints": 6067,
+          "calculatedRank": 232,
+          "calculatedPoints": 5967
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 24608,
+          "name": "まゆずみ",
+          "diff": -100,
+          "officialRank": 401,
+          "officialPoints": 4073,
+          "calculatedRank": 412,
+          "calculatedPoints": 3973
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 40904,
+          "name": "とひおな",
+          "diff": -100,
+          "officialRank": 929,
+          "officialPoints": 2147,
+          "calculatedRank": 985,
+          "calculatedPoints": 2047
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 75666,
+          "name": "せイ帝",
+          "diff": -100,
+          "officialRank": 1232,
+          "officialPoints": 1672,
+          "calculatedRank": 1333,
+          "calculatedPoints": 1572
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 7033,
+          "name": "たん",
+          "diff": -100,
+          "officialRank": 3069,
+          "officialPoints": 600,
+          "calculatedRank": 3467,
+          "calculatedPoints": 500
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 78114,
+          "name": "言葉狩りのゾロ",
+          "diff": -100,
+          "officialRank": 3284,
+          "officialPoints": 550,
+          "calculatedRank": 3717,
+          "calculatedPoints": 450
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 65971,
+          "name": "とろろだるま",
+          "diff": -100,
+          "officialRank": 3705,
+          "officialPoints": 450,
+          "calculatedRank": 4391,
+          "calculatedPoints": 350
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 44081,
+          "name": "マカク",
+          "diff": -100,
+          "officialRank": 4676,
+          "officialPoints": 300,
+          "calculatedRank": 6014,
+          "calculatedPoints": 200
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 1567,
+          "name": "UMEBA",
+          "diff": -50,
+          "officialRank": 19,
+          "officialPoints": 17800,
+          "calculatedRank": 19,
+          "calculatedPoints": 17750
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 886,
+          "name": "あーしぇ",
+          "diff": -50,
+          "officialRank": 39,
+          "officialPoints": 13751,
+          "calculatedRank": 40,
+          "calculatedPoints": 13701
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 33590,
+          "name": "ぼーい。",
+          "diff": -50,
+          "officialRank": 199,
+          "officialPoints": 6437,
+          "calculatedRank": 202,
+          "calculatedPoints": 6387
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 66984,
+          "name": "百鬼夜行",
+          "diff": -50,
+          "officialRank": 298,
+          "officialPoints": 5025,
+          "calculatedRank": 301,
+          "calculatedPoints": 4975
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 243,
+          "name": "緑おでん",
+          "diff": -50,
+          "officialRank": 387,
+          "officialPoints": 4195,
+          "calculatedRank": 395,
+          "calculatedPoints": 4145
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 8586,
+          "name": "キズナ",
+          "diff": -50,
+          "officialRank": 407,
+          "officialPoints": 4037,
+          "calculatedRank": 411,
+          "calculatedPoints": 3987
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 35741,
+          "name": "コットン",
+          "diff": -50,
+          "officialRank": 673,
+          "officialPoints": 2725,
+          "calculatedRank": 692,
+          "calculatedPoints": 2675
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 71535,
+          "name": "タナトスの花",
+          "diff": -50,
+          "officialRank": 849,
+          "officialPoints": 2310,
+          "calculatedRank": 876,
+          "calculatedPoints": 2260
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 10061,
+          "name": "コーオン",
+          "diff": -50,
+          "officialRank": 1011,
+          "officialPoints": 2010,
+          "calculatedRank": 1039,
+          "calculatedPoints": 1960
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 52354,
+          "name": "あんこ玉",
+          "diff": -50,
+          "officialRank": 2585,
+          "officialPoints": 760,
+          "calculatedRank": 2750,
+          "calculatedPoints": 710
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 65775,
+          "name": "浮球",
+          "diff": -50,
+          "officialRank": 3387,
+          "officialPoints": 525,
+          "calculatedRank": 3630,
+          "calculatedPoints": 475
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 80635,
+          "name": "Genji_Star",
+          "diff": -50,
+          "officialRank": 4676,
+          "officialPoints": 300,
+          "calculatedRank": 5283,
+          "calculatedPoints": 250
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 13181,
+          "name": "Yoshiki.",
+          "diff": -50,
+          "officialRank": 5171,
+          "officialPoints": 260,
+          "calculatedRank": 5883,
+          "calculatedPoints": 210
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 93586,
+          "name": "楪",
+          "diff": -50,
+          "officialRank": 8296,
+          "officialPoints": 100,
+          "calculatedRank": 10754,
+          "calculatedPoints": 50
+        },
+        {
+          "period": "2022-2nd",
+          "playerId": 76091,
+          "name": "雪化粧🏢◆🐧",
+          "diff": -50,
+          "officialRank": 10702,
+          "officialPoints": 50,
+          "calculatedRank": 12135,
+          "calculatedPoints": 0
+        }
+      ]
+    },
+    {
+      "period": "2023-1st",
+      "count": 0,
+      "diffSum": 0,
+      "absDiffSum": 0,
+      "players": []
+    },
+    {
+      "period": "2023-2nd",
+      "count": 0,
+      "diffSum": 0,
+      "absDiffSum": 0,
+      "players": []
+    },
+    {
+      "period": "2024-1st",
+      "count": 0,
+      "diffSum": 0,
+      "absDiffSum": 0,
+      "players": []
+    },
+    {
+      "period": "2024-2nd",
+      "count": 1,
+      "diffSum": 50,
+      "absDiffSum": 50,
+      "players": [
+        {
+          "period": "2024-2nd",
+          "playerId": 48222,
+          "name": "高海薫/モノクロ",
+          "diff": 50,
+          "officialRank": 1113,
+          "officialPoints": 2565,
+          "calculatedRank": 1097,
+          "calculatedPoints": 2615
+        }
+      ]
+    },
+    {
+      "period": "2025-1st",
+      "count": 9,
+      "diffSum": -964,
+      "absDiffSum": 1384,
+      "players": [
+        {
+          "period": "2025-1st",
+          "playerId": 17327,
+          "name": "ちばしん/はっちcs",
+          "diff": -300,
+          "officialRank": 97,
+          "officialPoints": 13036,
+          "calculatedRank": 104,
+          "calculatedPoints": 12736
+        },
+        {
+          "period": "2025-1st",
+          "playerId": 83175,
+          "name": "醤油せんべぇ",
+          "diff": -240,
+          "officialRank": 131,
+          "officialPoints": 11423,
+          "calculatedRank": 135,
+          "calculatedPoints": 11183
+        },
+        {
+          "period": "2025-1st",
+          "playerId": 112578,
+          "name": "たいsay!!",
+          "diff": -160,
+          "officialRank": 595,
+          "officialPoints": 5071,
+          "calculatedRank": 640,
+          "calculatedPoints": 4911
+        },
+        {
+          "period": "2025-1st",
+          "playerId": 6955,
+          "name": "亘",
+          "diff": -150,
+          "officialRank": 1048,
+          "officialPoints": 3690,
+          "calculatedRank": 1096,
+          "calculatedPoints": 3540
+        },
+        {
+          "period": "2025-1st",
+          "playerId": 60665,
+          "name": "ぽんで",
+          "diff": -144,
+          "officialRank": 141,
+          "officialPoints": 10620,
+          "calculatedRank": 144,
+          "calculatedPoints": 10476
+        },
+        {
+          "period": "2025-1st",
+          "playerId": 193,
+          "name": "すめらぎ",
+          "diff": 120,
+          "officialRank": 85,
+          "officialPoints": 13533,
+          "calculatedRank": 82,
+          "calculatedPoints": 13653
+        },
+        {
+          "period": "2025-1st",
+          "playerId": 2499,
+          "name": "大谷",
+          "diff": -120,
+          "officialRank": 3226,
+          "officialPoints": 1194,
+          "calculatedRank": 3475,
+          "calculatedPoints": 1074
+        },
+        {
+          "period": "2025-1st",
+          "playerId": 78039,
+          "name": "さとーS/46",
+          "diff": 90,
+          "officialRank": 82,
+          "officialPoints": 13616,
+          "calculatedRank": 80,
+          "calculatedPoints": 13706
+        },
+        {
+          "period": "2025-1st",
+          "playerId": 52559,
+          "name": "かれまる",
+          "diff": -60,
+          "officialRank": 2498,
+          "officialPoints": 1564,
+          "calculatedRank": 2592,
+          "calculatedPoints": 1504
+        }
+      ]
+    },
+    {
+      "period": "2025-2nd",
+      "count": 9,
+      "diffSum": 42,
+      "absDiffSum": 882,
+      "players": [
+        {
+          "period": "2025-2nd",
+          "playerId": 61553,
+          "name": "TRD",
+          "diff": 180,
+          "officialRank": 4831,
+          "officialPoints": 480,
+          "calculatedRank": 3970,
+          "calculatedPoints": 660
+        },
+        {
+          "period": "2025-2nd",
+          "playerId": 99898,
+          "name": "ガベル",
+          "diff": -150,
+          "officialRank": 403,
+          "officialPoints": 5450,
+          "calculatedRank": 437,
+          "calculatedPoints": 5300
+        },
+        {
+          "period": "2025-2nd",
+          "playerId": 144486,
+          "name": "透かし王冠",
+          "diff": 150,
+          "officialRank": 4685,
+          "officialPoints": 510,
+          "calculatedRank": 3970,
+          "calculatedPoints": 660
+        },
+        {
+          "period": "2025-2nd",
+          "playerId": 99884,
+          "name": "だいご/前田界隈",
+          "diff": -90,
+          "officialRank": 13,
+          "officialPoints": 20276,
+          "calculatedRank": 13,
+          "calculatedPoints": 20186
+        },
+        {
+          "period": "2025-2nd",
+          "playerId": 63234,
+          "name": "あんちょ",
+          "diff": 72,
+          "officialRank": 90,
+          "officialPoints": 12087,
+          "calculatedRank": 88,
+          "calculatedPoints": 12159
+        },
+        {
+          "period": "2025-2nd",
+          "playerId": 45733,
+          "name": "ペリュ",
+          "diff": -60,
+          "officialRank": 3,
+          "officialPoints": 24454,
+          "calculatedRank": 3,
+          "calculatedPoints": 24394
+        },
+        {
+          "period": "2025-2nd",
+          "playerId": 7613,
+          "name": "きくらげ",
+          "diff": -60,
+          "officialRank": 88,
+          "officialPoints": 12135,
+          "calculatedRank": 90,
+          "calculatedPoints": 12075
+        },
+        {
+          "period": "2025-2nd",
+          "playerId": 87540,
+          "name": "ネバー",
+          "diff": -60,
+          "officialRank": 282,
+          "officialPoints": 6480,
+          "calculatedRank": 295,
+          "calculatedPoints": 6420
+        },
+        {
+          "period": "2025-2nd",
+          "playerId": 5310,
+          "name": "オヤシロ様",
+          "diff": 60,
+          "officialRank": 4788,
+          "officialPoints": 494,
+          "calculatedRank": 4521,
+          "calculatedPoints": 554
+        }
+      ]
+    }
+  ]
+}

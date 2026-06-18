@@ -1,0 +1,390 @@
+{
+  "summary": {
+    "generatedAt": "2026-05-21T19:36:25.183Z",
+    "officialDir": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings",
+    "statsDir": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats",
+    "periodCount": 13,
+    "okCount": 13,
+    "diffCount": 0,
+    "missingCount": 0
+  },
+  "results": [
+    {
+      "period": "2017",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2017.json",
+        "players": 7774,
+        "firstRank": 1,
+        "lastRank": 6660,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2017.json",
+        "playersInRankingSegment": 1002,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 1002,
+      "exactPointMatches": 1002,
+      "exactRankMatches": 1002,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    },
+    {
+      "period": "2018",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2018.json",
+        "players": 10933,
+        "firstRank": 1,
+        "lastRank": 10201,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2018.json",
+        "playersInRankingSegment": 1002,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 1002,
+      "exactPointMatches": 1002,
+      "exactRankMatches": 1002,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    },
+    {
+      "period": "2019",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2019.json",
+        "players": 12278,
+        "firstRank": 1,
+        "lastRank": 12208,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2019.json",
+        "playersInRankingSegment": 1001,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 1001,
+      "exactPointMatches": 1001,
+      "exactRankMatches": 1001,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    },
+    {
+      "period": "2020",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2020.json",
+        "players": 108,
+        "firstRank": 1,
+        "lastRank": 94,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2020.json",
+        "playersInRankingSegment": 108,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 108,
+      "exactPointMatches": 108,
+      "exactRankMatches": 108,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    },
+    {
+      "period": "2021",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2021.json",
+        "players": 0,
+        "firstRank": null,
+        "lastRank": null,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2021.json",
+        "playersInRankingSegment": 0,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 0,
+      "exactPointMatches": 0,
+      "exactRankMatches": 0,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    },
+    {
+      "period": "2022-1st",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2022-1st.json",
+        "players": 9007,
+        "firstRank": 1,
+        "lastRank": 7928,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2022-1st.json",
+        "playersInRankingSegment": 1000,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 1000,
+      "exactPointMatches": 1000,
+      "exactRankMatches": 1000,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    },
+    {
+      "period": "2022-2nd",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2022-2nd.json",
+        "players": 12070,
+        "firstRank": 1,
+        "lastRank": 11756,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2022-2nd.json",
+        "playersInRankingSegment": 1002,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 1002,
+      "exactPointMatches": 1002,
+      "exactRankMatches": 1002,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    },
+    {
+      "period": "2023-1st",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2023-1st.json",
+        "players": 12605,
+        "firstRank": 1,
+        "lastRank": 10630,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2023-1st.json",
+        "playersInRankingSegment": 1000,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 1000,
+      "exactPointMatches": 1000,
+      "exactRankMatches": 1000,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    },
+    {
+      "period": "2023-2nd",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2023-2nd.json",
+        "players": 9178,
+        "firstRank": 1,
+        "lastRank": 7996,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2023-2nd.json",
+        "playersInRankingSegment": 1004,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 1004,
+      "exactPointMatches": 1004,
+      "exactRankMatches": 1004,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    },
+    {
+      "period": "2024-1st",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2024-1st.json",
+        "players": 13888,
+        "firstRank": 1,
+        "lastRank": 11487,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2024-1st.json",
+        "playersInRankingSegment": 1000,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 1000,
+      "exactPointMatches": 1000,
+      "exactRankMatches": 1000,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    },
+    {
+      "period": "2024-2nd",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2024-2nd.json",
+        "players": 13165,
+        "firstRank": 1,
+        "lastRank": 10912,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2024-2nd.json",
+        "playersInRankingSegment": 1000,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 1000,
+      "exactPointMatches": 1000,
+      "exactRankMatches": 1000,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    },
+    {
+      "period": "2025-1st",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2025-1st.json",
+        "players": 16946,
+        "firstRank": 1,
+        "lastRank": 14227,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2025-1st.json",
+        "playersInRankingSegment": 1002,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 1002,
+      "exactPointMatches": 1002,
+      "exactRankMatches": 1002,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    },
+    {
+      "period": "2025-2nd",
+      "status": "ok",
+      "official": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\period-rankings\\2025-2nd.json",
+        "players": 14001,
+        "firstRank": 1,
+        "lastRank": 11398,
+        "provisional": false
+      },
+      "local": {
+        "file": "C:\\Users\\juxad\\Desktop\\work\\ai\\dmp-ranking-20260515\\dmp-ranking-update-tools\\data\\stats\\2025-2nd.json",
+        "playersInRankingSegment": 1002,
+        "sourceRankingKey": "rankings.top1000"
+      },
+      "comparedPlayers": 1002,
+      "exactPointMatches": 1002,
+      "exactRankMatches": 1002,
+      "pointMismatchCount": 0,
+      "rankMismatchCount": 0,
+      "missingOfficialForLocalCount": 0,
+      "missingLocalTop1000Count": 0,
+      "samples": {
+        "pointMismatches": [],
+        "rankMismatches": [],
+        "missingOfficialForLocal": [],
+        "missingLocalTop1000": []
+      }
+    }
+  ]
+}

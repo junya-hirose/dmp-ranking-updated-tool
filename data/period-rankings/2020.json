@@ -1,0 +1,1758 @@
+{
+  "scrapedAt": "2026-05-21T01:39:15.631Z",
+  "period": "2020",
+  "periodLabel": "2020年度",
+  "hyojiNendo": "2020",
+  "pref": "0",
+  "provisional": false,
+  "source": "dmp-ranking.com/ranking.asp",
+  "sourceUrl": "https://www.dmp-ranking.com/ranking.asp?HyojiNendo=2020&Pref=0&Range=1",
+  "scope": "official-period-ranking",
+  "totalPlayers": 108,
+  "rankRange": {
+    "first": 1,
+    "last": 94
+  },
+  "ranges": [
+    {
+      "rangeStart": 1,
+      "url": "https://www.dmp-ranking.com/ranking.asp?HyojiNendo=2020&Pref=0&Range=1",
+      "count": 108,
+      "added": 108,
+      "firstRank": 1,
+      "lastRank": 94
+    }
+  ],
+  "players": [
+    {
+      "rank": 1,
+      "playerId": 5541,
+      "userId": 5541,
+      "player": "Zamsa",
+      "name": "Zamsa",
+      "points": 4920
+    },
+    {
+      "rank": 2,
+      "playerId": 2347,
+      "userId": 2347,
+      "player": "ばら",
+      "name": "ばら",
+      "points": 2580
+    },
+    {
+      "rank": 3,
+      "playerId": 1375,
+      "userId": 1375,
+      "player": "なお",
+      "name": "なお",
+      "points": 2400
+    },
+    {
+      "rank": 4,
+      "playerId": 313,
+      "userId": 313,
+      "player": "ばんぱく",
+      "name": "ばんぱく",
+      "points": 1560
+    },
+    {
+      "rank": 5,
+      "playerId": 30641,
+      "userId": 30641,
+      "player": "忘れられた遺跡",
+      "name": "忘れられた遺跡",
+      "points": 1500
+    },
+    {
+      "rank": 6,
+      "playerId": 191,
+      "userId": 191,
+      "player": "マイケル",
+      "name": "マイケル",
+      "points": 1392
+    },
+    {
+      "rank": 7,
+      "playerId": 11702,
+      "userId": 11702,
+      "player": "ナイト",
+      "name": "ナイト",
+      "points": 1332
+    },
+    {
+      "rank": 7,
+      "playerId": 17087,
+      "userId": 17087,
+      "player": "パピヨン",
+      "name": "パピヨン",
+      "points": 1332
+    },
+    {
+      "rank": 9,
+      "playerId": 1358,
+      "userId": 1358,
+      "player": "サイタ",
+      "name": "サイタ",
+      "points": 1320
+    },
+    {
+      "rank": 9,
+      "playerId": 3489,
+      "userId": 3489,
+      "player": "ざき.",
+      "name": "ざき.",
+      "points": 1320
+    },
+    {
+      "rank": 11,
+      "playerId": 2251,
+      "userId": 2251,
+      "player": "Sabaki",
+      "name": "Sabaki",
+      "points": 1272
+    },
+    {
+      "rank": 11,
+      "playerId": 7439,
+      "userId": 7439,
+      "player": "赤髪/ォマンクス",
+      "name": "赤髪/ォマンクス",
+      "points": 1272
+    },
+    {
+      "rank": 13,
+      "playerId": 207,
+      "userId": 207,
+      "player": "アーチー",
+      "name": "アーチー",
+      "points": 1200
+    },
+    {
+      "rank": 13,
+      "playerId": 54017,
+      "userId": 54017,
+      "player": "すーぱーそーた",
+      "name": "すーぱーそーた",
+      "points": 1200
+    },
+    {
+      "rank": 13,
+      "playerId": 2307,
+      "userId": 2307,
+      "player": "たか🍃🥜",
+      "name": "たか🍃🥜",
+      "points": 1200
+    },
+    {
+      "rank": 13,
+      "playerId": 33085,
+      "userId": 33085,
+      "player": "トントン少年",
+      "name": "トントン少年",
+      "points": 1200
+    },
+    {
+      "rank": 13,
+      "playerId": 28668,
+      "userId": 28668,
+      "player": "なめし",
+      "name": "なめし",
+      "points": 1200
+    },
+    {
+      "rank": 13,
+      "playerId": 24608,
+      "userId": 24608,
+      "player": "まゆずみ",
+      "name": "まゆずみ",
+      "points": 1200
+    },
+    {
+      "rank": 13,
+      "playerId": 5376,
+      "userId": 5376,
+      "player": "豆田",
+      "name": "豆田",
+      "points": 1200
+    },
+    {
+      "rank": 20,
+      "playerId": 40680,
+      "userId": 40680,
+      "player": "キング",
+      "name": "キング",
+      "points": 1050
+    },
+    {
+      "rank": 21,
+      "playerId": 6959,
+      "userId": 6959,
+      "player": "さわむら",
+      "name": "さわむら",
+      "points": 1000
+    },
+    {
+      "rank": 21,
+      "playerId": 42634,
+      "userId": 42634,
+      "player": "泉 こなた",
+      "name": "泉 こなた",
+      "points": 1000
+    },
+    {
+      "rank": 23,
+      "playerId": 2018,
+      "userId": 2018,
+      "player": "カイザ/はっちcs",
+      "name": "カイザ/はっちcs",
+      "points": 960
+    },
+    {
+      "rank": 24,
+      "playerId": 11793,
+      "userId": 11793,
+      "player": "ゆた/前田界隈",
+      "name": "ゆた/前田界隈",
+      "points": 900
+    },
+    {
+      "rank": 25,
+      "playerId": 7157,
+      "userId": 7157,
+      "player": "◆ドラ焼き",
+      "name": "◆ドラ焼き",
+      "points": 732
+    },
+    {
+      "rank": 25,
+      "playerId": 40619,
+      "userId": 40619,
+      "player": "やまもん",
+      "name": "やまもん",
+      "points": 732
+    },
+    {
+      "rank": 27,
+      "playerId": 32830,
+      "userId": 32830,
+      "player": "ソソギ/ナゼル家",
+      "name": "ソソギ/ナゼル家",
+      "points": 720
+    },
+    {
+      "rank": 27,
+      "playerId": 3623,
+      "userId": 3623,
+      "player": "はたなか",
+      "name": "はたなか",
+      "points": 720
+    },
+    {
+      "rank": 27,
+      "playerId": 12125,
+      "userId": 12125,
+      "player": "一輝/JTPT",
+      "name": "一輝/JTPT",
+      "points": 720
+    },
+    {
+      "rank": 30,
+      "playerId": 3823,
+      "userId": 3823,
+      "player": "せんとうい",
+      "name": "せんとうい",
+      "points": 700
+    },
+    {
+      "rank": 31,
+      "playerId": 7636,
+      "userId": 7636,
+      "player": "鬼龍",
+      "name": "鬼龍",
+      "points": 672
+    },
+    {
+      "rank": 32,
+      "playerId": 3849,
+      "userId": 3849,
+      "player": "アヌス大逆転",
+      "name": "アヌス大逆転",
+      "points": 660
+    },
+    {
+      "rank": 32,
+      "playerId": 6758,
+      "userId": 6758,
+      "player": "ひんた",
+      "name": "ひんた",
+      "points": 660
+    },
+    {
+      "rank": 34,
+      "playerId": 4760,
+      "userId": 4760,
+      "player": "@Matsu",
+      "name": "@Matsu",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 3425,
+      "userId": 3425,
+      "player": "Ryu。",
+      "name": "Ryu。",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 7246,
+      "userId": 7246,
+      "player": "こーてー",
+      "name": "こーてー",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 352,
+      "userId": 352,
+      "player": "しおじ",
+      "name": "しおじ",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 6065,
+      "userId": 6065,
+      "player": "ポチ",
+      "name": "ポチ",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 454,
+      "userId": 454,
+      "player": "ゆるふわ",
+      "name": "ゆるふわ",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 26625,
+      "userId": 26625,
+      "player": "化狐",
+      "name": "化狐",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 24915,
+      "userId": 24915,
+      "player": "上田秋都",
+      "name": "上田秋都",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 8079,
+      "userId": 8079,
+      "player": "大魔王はるちゃん",
+      "name": "大魔王はるちゃん",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 188,
+      "userId": 188,
+      "player": "北のあーさん",
+      "name": "北のあーさん",
+      "points": 600
+    },
+    {
+      "rank": 44,
+      "playerId": 5933,
+      "userId": 5933,
+      "player": "あらまし",
+      "name": "あらまし",
+      "points": 552
+    },
+    {
+      "rank": 45,
+      "playerId": 250,
+      "userId": 250,
+      "player": "Musashi",
+      "name": "Musashi",
+      "points": 550
+    },
+    {
+      "rank": 46,
+      "playerId": 11121,
+      "userId": 11121,
+      "player": "タコル",
+      "name": "タコル",
+      "points": 540
+    },
+    {
+      "rank": 46,
+      "playerId": 23407,
+      "userId": 23407,
+      "player": "りはく/バイブス",
+      "name": "りはく/バイブス",
+      "points": 540
+    },
+    {
+      "rank": 48,
+      "playerId": 37888,
+      "userId": 37888,
+      "player": "西高",
+      "name": "西高",
+      "points": 504
+    },
+    {
+      "rank": 49,
+      "playerId": 3054,
+      "userId": 3054,
+      "player": "Renzo",
+      "name": "Renzo",
+      "points": 500
+    },
+    {
+      "rank": 49,
+      "playerId": 17113,
+      "userId": 17113,
+      "player": "なかなか",
+      "name": "なかなか",
+      "points": 500
+    },
+    {
+      "rank": 49,
+      "playerId": 1177,
+      "userId": 1177,
+      "player": "ナナホシ",
+      "name": "ナナホシ",
+      "points": 500
+    },
+    {
+      "rank": 52,
+      "playerId": 25847,
+      "userId": 25847,
+      "player": "ガイア@八雲会",
+      "name": "ガイア@八雲会",
+      "points": 480
+    },
+    {
+      "rank": 52,
+      "playerId": 6126,
+      "userId": 6126,
+      "player": "けっしー",
+      "name": "けっしー",
+      "points": 480
+    },
+    {
+      "rank": 52,
+      "playerId": 19807,
+      "userId": 19807,
+      "player": "せぐち",
+      "name": "せぐち",
+      "points": 480
+    },
+    {
+      "rank": 52,
+      "playerId": 13195,
+      "userId": 13195,
+      "player": "ワッショイみょん太郎",
+      "name": "ワッショイみょん太郎",
+      "points": 480
+    },
+    {
+      "rank": 56,
+      "playerId": 131,
+      "userId": 131,
+      "player": "Siri",
+      "name": "Siri",
+      "points": 444
+    },
+    {
+      "rank": 56,
+      "playerId": 2477,
+      "userId": 2477,
+      "player": "ウスラトンカチ",
+      "name": "ウスラトンカチ",
+      "points": 444
+    },
+    {
+      "rank": 58,
+      "playerId": 22325,
+      "userId": 22325,
+      "player": "うたすけ",
+      "name": "うたすけ",
+      "points": 432
+    },
+    {
+      "rank": 58,
+      "playerId": 6561,
+      "userId": 6561,
+      "player": "リョウミ",
+      "name": "リョウミ",
+      "points": 432
+    },
+    {
+      "rank": 60,
+      "playerId": 4846,
+      "userId": 4846,
+      "player": "🍿こおた",
+      "name": "🍿こおた",
+      "points": 420
+    },
+    {
+      "rank": 60,
+      "playerId": 10621,
+      "userId": 10621,
+      "player": "じぇー",
+      "name": "じぇー",
+      "points": 420
+    },
+    {
+      "rank": 60,
+      "playerId": 1532,
+      "userId": 1532,
+      "player": "ノン@ゴジット",
+      "name": "ノン@ゴジット",
+      "points": 420
+    },
+    {
+      "rank": 60,
+      "playerId": 4009,
+      "userId": 4009,
+      "player": "はまち戦車",
+      "name": "はまち戦車",
+      "points": 420
+    },
+    {
+      "rank": 60,
+      "playerId": 3202,
+      "userId": 3202,
+      "player": "はるる",
+      "name": "はるる",
+      "points": 420
+    },
+    {
+      "rank": 60,
+      "playerId": 4323,
+      "userId": 4323,
+      "player": "減額男",
+      "name": "減額男",
+      "points": 420
+    },
+    {
+      "rank": 66,
+      "playerId": 12524,
+      "userId": 12524,
+      "player": "ミカンヌ",
+      "name": "ミカンヌ",
+      "points": 410
+    },
+    {
+      "rank": 67,
+      "playerId": 200,
+      "userId": 200,
+      "player": "maruga",
+      "name": "maruga",
+      "points": 384
+    },
+    {
+      "rank": 68,
+      "playerId": 9102,
+      "userId": 9102,
+      "player": "atk",
+      "name": "atk",
+      "points": 372
+    },
+    {
+      "rank": 68,
+      "playerId": 1567,
+      "userId": 1567,
+      "player": "UMEBA",
+      "name": "UMEBA",
+      "points": 372
+    },
+    {
+      "rank": 70,
+      "playerId": 21638,
+      "userId": 21638,
+      "player": "◆斎藤",
+      "name": "◆斎藤",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 3884,
+      "userId": 3884,
+      "player": "7",
+      "name": "7",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 2485,
+      "userId": 2485,
+      "player": "765",
+      "name": "765",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 1978,
+      "userId": 1978,
+      "player": "dotto",
+      "name": "dotto",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 4563,
+      "userId": 4563,
+      "player": "P",
+      "name": "P",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 43851,
+      "userId": 43851,
+      "player": "ウスイ",
+      "name": "ウスイ",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 9489,
+      "userId": 9489,
+      "player": "し”ん/ろく",
+      "name": "し”ん/ろく",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 39960,
+      "userId": 39960,
+      "player": "じゃんぜ松村",
+      "name": "じゃんぜ松村",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 2543,
+      "userId": 2543,
+      "player": "じゃんぜ村村",
+      "name": "じゃんぜ村村",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 37097,
+      "userId": 37097,
+      "player": "たこになりたい",
+      "name": "たこになりたい",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 4083,
+      "userId": 4083,
+      "player": "とり🐥",
+      "name": "とり🐥",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 7542,
+      "userId": 7542,
+      "player": "みんたん",
+      "name": "みんたん",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 4935,
+      "userId": 4935,
+      "player": "モルペコ",
+      "name": "モルペコ",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 29654,
+      "userId": 29654,
+      "player": "ヤマタイ",
+      "name": "ヤマタイ",
+      "points": 360
+    },
+    {
+      "rank": 84,
+      "playerId": 14762,
+      "userId": 14762,
+      "player": "つんま",
+      "name": "つんま",
+      "points": 324
+    },
+    {
+      "rank": 84,
+      "playerId": 462,
+      "userId": 462,
+      "player": "ナツメ🌀/はっちCS",
+      "name": "ナツメ🌀/はっちCS",
+      "points": 324
+    },
+    {
+      "rank": 86,
+      "playerId": 9433,
+      "userId": 9433,
+      "player": "あさば こうぞう",
+      "name": "あさば こうぞう",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 2206,
+      "userId": 2206,
+      "player": "おつま",
+      "name": "おつま",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 5628,
+      "userId": 5628,
+      "player": "とく",
+      "name": "とく",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 39592,
+      "userId": 39592,
+      "player": "ブラロ",
+      "name": "ブラロ",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 27542,
+      "userId": 27542,
+      "player": "ゆうたX",
+      "name": "ゆうたX",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 46971,
+      "userId": 46971,
+      "player": "ヨシア",
+      "name": "ヨシア",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 262,
+      "userId": 262,
+      "player": "ランディ/はっちCS",
+      "name": "ランディ/はっちCS",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 4704,
+      "userId": 4704,
+      "player": "健康優良児",
+      "name": "健康優良児",
+      "points": 312
+    },
+    {
+      "rank": 94,
+      "playerId": 302,
+      "userId": 302,
+      "player": "・ぺこてん・",
+      "name": "・ぺこてん・",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 3716,
+      "userId": 3716,
+      "player": "KG",
+      "name": "KG",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 34344,
+      "userId": 34344,
+      "player": "あちらをご覧ください",
+      "name": "あちらをご覧ください",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 3137,
+      "userId": 3137,
+      "player": "あなろぐ",
+      "name": "あなろぐ",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 256,
+      "userId": 256,
+      "player": "ゲキカラ🖖",
+      "name": "ゲキカラ🖖",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 33063,
+      "userId": 33063,
+      "player": "じゃんぜ宮村",
+      "name": "じゃんぜ宮村",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 25454,
+      "userId": 25454,
+      "player": "とりのてば",
+      "name": "とりのてば",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 2457,
+      "userId": 2457,
+      "player": "よしぞう",
+      "name": "よしぞう",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 16784,
+      "userId": 16784,
+      "player": "よしもと",
+      "name": "よしもと",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 30172,
+      "userId": 30172,
+      "player": "よぴよぴお",
+      "name": "よぴよぴお",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 3877,
+      "userId": 3877,
+      "player": "リキセキタクジン",
+      "name": "リキセキタクジン",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 5983,
+      "userId": 5983,
+      "player": "ロッピー",
+      "name": "ロッピー",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 27260,
+      "userId": 27260,
+      "player": "潔世一",
+      "name": "潔世一",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 324,
+      "userId": 324,
+      "player": "青島 優子🐧",
+      "name": "青島 優子🐧",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 2406,
+      "userId": 2406,
+      "player": "戦犯",
+      "name": "戦犯",
+      "points": 300
+    }
+  ],
+  "rankings": [
+    {
+      "rank": 1,
+      "playerId": 5541,
+      "userId": 5541,
+      "player": "Zamsa",
+      "name": "Zamsa",
+      "points": 4920
+    },
+    {
+      "rank": 2,
+      "playerId": 2347,
+      "userId": 2347,
+      "player": "ばら",
+      "name": "ばら",
+      "points": 2580
+    },
+    {
+      "rank": 3,
+      "playerId": 1375,
+      "userId": 1375,
+      "player": "なお",
+      "name": "なお",
+      "points": 2400
+    },
+    {
+      "rank": 4,
+      "playerId": 313,
+      "userId": 313,
+      "player": "ばんぱく",
+      "name": "ばんぱく",
+      "points": 1560
+    },
+    {
+      "rank": 5,
+      "playerId": 30641,
+      "userId": 30641,
+      "player": "忘れられた遺跡",
+      "name": "忘れられた遺跡",
+      "points": 1500
+    },
+    {
+      "rank": 6,
+      "playerId": 191,
+      "userId": 191,
+      "player": "マイケル",
+      "name": "マイケル",
+      "points": 1392
+    },
+    {
+      "rank": 7,
+      "playerId": 11702,
+      "userId": 11702,
+      "player": "ナイト",
+      "name": "ナイト",
+      "points": 1332
+    },
+    {
+      "rank": 7,
+      "playerId": 17087,
+      "userId": 17087,
+      "player": "パピヨン",
+      "name": "パピヨン",
+      "points": 1332
+    },
+    {
+      "rank": 9,
+      "playerId": 1358,
+      "userId": 1358,
+      "player": "サイタ",
+      "name": "サイタ",
+      "points": 1320
+    },
+    {
+      "rank": 9,
+      "playerId": 3489,
+      "userId": 3489,
+      "player": "ざき.",
+      "name": "ざき.",
+      "points": 1320
+    },
+    {
+      "rank": 11,
+      "playerId": 2251,
+      "userId": 2251,
+      "player": "Sabaki",
+      "name": "Sabaki",
+      "points": 1272
+    },
+    {
+      "rank": 11,
+      "playerId": 7439,
+      "userId": 7439,
+      "player": "赤髪/ォマンクス",
+      "name": "赤髪/ォマンクス",
+      "points": 1272
+    },
+    {
+      "rank": 13,
+      "playerId": 207,
+      "userId": 207,
+      "player": "アーチー",
+      "name": "アーチー",
+      "points": 1200
+    },
+    {
+      "rank": 13,
+      "playerId": 54017,
+      "userId": 54017,
+      "player": "すーぱーそーた",
+      "name": "すーぱーそーた",
+      "points": 1200
+    },
+    {
+      "rank": 13,
+      "playerId": 2307,
+      "userId": 2307,
+      "player": "たか🍃🥜",
+      "name": "たか🍃🥜",
+      "points": 1200
+    },
+    {
+      "rank": 13,
+      "playerId": 33085,
+      "userId": 33085,
+      "player": "トントン少年",
+      "name": "トントン少年",
+      "points": 1200
+    },
+    {
+      "rank": 13,
+      "playerId": 28668,
+      "userId": 28668,
+      "player": "なめし",
+      "name": "なめし",
+      "points": 1200
+    },
+    {
+      "rank": 13,
+      "playerId": 24608,
+      "userId": 24608,
+      "player": "まゆずみ",
+      "name": "まゆずみ",
+      "points": 1200
+    },
+    {
+      "rank": 13,
+      "playerId": 5376,
+      "userId": 5376,
+      "player": "豆田",
+      "name": "豆田",
+      "points": 1200
+    },
+    {
+      "rank": 20,
+      "playerId": 40680,
+      "userId": 40680,
+      "player": "キング",
+      "name": "キング",
+      "points": 1050
+    },
+    {
+      "rank": 21,
+      "playerId": 6959,
+      "userId": 6959,
+      "player": "さわむら",
+      "name": "さわむら",
+      "points": 1000
+    },
+    {
+      "rank": 21,
+      "playerId": 42634,
+      "userId": 42634,
+      "player": "泉 こなた",
+      "name": "泉 こなた",
+      "points": 1000
+    },
+    {
+      "rank": 23,
+      "playerId": 2018,
+      "userId": 2018,
+      "player": "カイザ/はっちcs",
+      "name": "カイザ/はっちcs",
+      "points": 960
+    },
+    {
+      "rank": 24,
+      "playerId": 11793,
+      "userId": 11793,
+      "player": "ゆた/前田界隈",
+      "name": "ゆた/前田界隈",
+      "points": 900
+    },
+    {
+      "rank": 25,
+      "playerId": 7157,
+      "userId": 7157,
+      "player": "◆ドラ焼き",
+      "name": "◆ドラ焼き",
+      "points": 732
+    },
+    {
+      "rank": 25,
+      "playerId": 40619,
+      "userId": 40619,
+      "player": "やまもん",
+      "name": "やまもん",
+      "points": 732
+    },
+    {
+      "rank": 27,
+      "playerId": 32830,
+      "userId": 32830,
+      "player": "ソソギ/ナゼル家",
+      "name": "ソソギ/ナゼル家",
+      "points": 720
+    },
+    {
+      "rank": 27,
+      "playerId": 3623,
+      "userId": 3623,
+      "player": "はたなか",
+      "name": "はたなか",
+      "points": 720
+    },
+    {
+      "rank": 27,
+      "playerId": 12125,
+      "userId": 12125,
+      "player": "一輝/JTPT",
+      "name": "一輝/JTPT",
+      "points": 720
+    },
+    {
+      "rank": 30,
+      "playerId": 3823,
+      "userId": 3823,
+      "player": "せんとうい",
+      "name": "せんとうい",
+      "points": 700
+    },
+    {
+      "rank": 31,
+      "playerId": 7636,
+      "userId": 7636,
+      "player": "鬼龍",
+      "name": "鬼龍",
+      "points": 672
+    },
+    {
+      "rank": 32,
+      "playerId": 3849,
+      "userId": 3849,
+      "player": "アヌス大逆転",
+      "name": "アヌス大逆転",
+      "points": 660
+    },
+    {
+      "rank": 32,
+      "playerId": 6758,
+      "userId": 6758,
+      "player": "ひんた",
+      "name": "ひんた",
+      "points": 660
+    },
+    {
+      "rank": 34,
+      "playerId": 4760,
+      "userId": 4760,
+      "player": "@Matsu",
+      "name": "@Matsu",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 3425,
+      "userId": 3425,
+      "player": "Ryu。",
+      "name": "Ryu。",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 7246,
+      "userId": 7246,
+      "player": "こーてー",
+      "name": "こーてー",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 352,
+      "userId": 352,
+      "player": "しおじ",
+      "name": "しおじ",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 6065,
+      "userId": 6065,
+      "player": "ポチ",
+      "name": "ポチ",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 454,
+      "userId": 454,
+      "player": "ゆるふわ",
+      "name": "ゆるふわ",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 26625,
+      "userId": 26625,
+      "player": "化狐",
+      "name": "化狐",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 24915,
+      "userId": 24915,
+      "player": "上田秋都",
+      "name": "上田秋都",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 8079,
+      "userId": 8079,
+      "player": "大魔王はるちゃん",
+      "name": "大魔王はるちゃん",
+      "points": 600
+    },
+    {
+      "rank": 34,
+      "playerId": 188,
+      "userId": 188,
+      "player": "北のあーさん",
+      "name": "北のあーさん",
+      "points": 600
+    },
+    {
+      "rank": 44,
+      "playerId": 5933,
+      "userId": 5933,
+      "player": "あらまし",
+      "name": "あらまし",
+      "points": 552
+    },
+    {
+      "rank": 45,
+      "playerId": 250,
+      "userId": 250,
+      "player": "Musashi",
+      "name": "Musashi",
+      "points": 550
+    },
+    {
+      "rank": 46,
+      "playerId": 11121,
+      "userId": 11121,
+      "player": "タコル",
+      "name": "タコル",
+      "points": 540
+    },
+    {
+      "rank": 46,
+      "playerId": 23407,
+      "userId": 23407,
+      "player": "りはく/バイブス",
+      "name": "りはく/バイブス",
+      "points": 540
+    },
+    {
+      "rank": 48,
+      "playerId": 37888,
+      "userId": 37888,
+      "player": "西高",
+      "name": "西高",
+      "points": 504
+    },
+    {
+      "rank": 49,
+      "playerId": 3054,
+      "userId": 3054,
+      "player": "Renzo",
+      "name": "Renzo",
+      "points": 500
+    },
+    {
+      "rank": 49,
+      "playerId": 17113,
+      "userId": 17113,
+      "player": "なかなか",
+      "name": "なかなか",
+      "points": 500
+    },
+    {
+      "rank": 49,
+      "playerId": 1177,
+      "userId": 1177,
+      "player": "ナナホシ",
+      "name": "ナナホシ",
+      "points": 500
+    },
+    {
+      "rank": 52,
+      "playerId": 25847,
+      "userId": 25847,
+      "player": "ガイア@八雲会",
+      "name": "ガイア@八雲会",
+      "points": 480
+    },
+    {
+      "rank": 52,
+      "playerId": 6126,
+      "userId": 6126,
+      "player": "けっしー",
+      "name": "けっしー",
+      "points": 480
+    },
+    {
+      "rank": 52,
+      "playerId": 19807,
+      "userId": 19807,
+      "player": "せぐち",
+      "name": "せぐち",
+      "points": 480
+    },
+    {
+      "rank": 52,
+      "playerId": 13195,
+      "userId": 13195,
+      "player": "ワッショイみょん太郎",
+      "name": "ワッショイみょん太郎",
+      "points": 480
+    },
+    {
+      "rank": 56,
+      "playerId": 131,
+      "userId": 131,
+      "player": "Siri",
+      "name": "Siri",
+      "points": 444
+    },
+    {
+      "rank": 56,
+      "playerId": 2477,
+      "userId": 2477,
+      "player": "ウスラトンカチ",
+      "name": "ウスラトンカチ",
+      "points": 444
+    },
+    {
+      "rank": 58,
+      "playerId": 22325,
+      "userId": 22325,
+      "player": "うたすけ",
+      "name": "うたすけ",
+      "points": 432
+    },
+    {
+      "rank": 58,
+      "playerId": 6561,
+      "userId": 6561,
+      "player": "リョウミ",
+      "name": "リョウミ",
+      "points": 432
+    },
+    {
+      "rank": 60,
+      "playerId": 4846,
+      "userId": 4846,
+      "player": "🍿こおた",
+      "name": "🍿こおた",
+      "points": 420
+    },
+    {
+      "rank": 60,
+      "playerId": 10621,
+      "userId": 10621,
+      "player": "じぇー",
+      "name": "じぇー",
+      "points": 420
+    },
+    {
+      "rank": 60,
+      "playerId": 1532,
+      "userId": 1532,
+      "player": "ノン@ゴジット",
+      "name": "ノン@ゴジット",
+      "points": 420
+    },
+    {
+      "rank": 60,
+      "playerId": 4009,
+      "userId": 4009,
+      "player": "はまち戦車",
+      "name": "はまち戦車",
+      "points": 420
+    },
+    {
+      "rank": 60,
+      "playerId": 3202,
+      "userId": 3202,
+      "player": "はるる",
+      "name": "はるる",
+      "points": 420
+    },
+    {
+      "rank": 60,
+      "playerId": 4323,
+      "userId": 4323,
+      "player": "減額男",
+      "name": "減額男",
+      "points": 420
+    },
+    {
+      "rank": 66,
+      "playerId": 12524,
+      "userId": 12524,
+      "player": "ミカンヌ",
+      "name": "ミカンヌ",
+      "points": 410
+    },
+    {
+      "rank": 67,
+      "playerId": 200,
+      "userId": 200,
+      "player": "maruga",
+      "name": "maruga",
+      "points": 384
+    },
+    {
+      "rank": 68,
+      "playerId": 9102,
+      "userId": 9102,
+      "player": "atk",
+      "name": "atk",
+      "points": 372
+    },
+    {
+      "rank": 68,
+      "playerId": 1567,
+      "userId": 1567,
+      "player": "UMEBA",
+      "name": "UMEBA",
+      "points": 372
+    },
+    {
+      "rank": 70,
+      "playerId": 21638,
+      "userId": 21638,
+      "player": "◆斎藤",
+      "name": "◆斎藤",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 3884,
+      "userId": 3884,
+      "player": "7",
+      "name": "7",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 2485,
+      "userId": 2485,
+      "player": "765",
+      "name": "765",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 1978,
+      "userId": 1978,
+      "player": "dotto",
+      "name": "dotto",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 4563,
+      "userId": 4563,
+      "player": "P",
+      "name": "P",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 43851,
+      "userId": 43851,
+      "player": "ウスイ",
+      "name": "ウスイ",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 9489,
+      "userId": 9489,
+      "player": "し”ん/ろく",
+      "name": "し”ん/ろく",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 39960,
+      "userId": 39960,
+      "player": "じゃんぜ松村",
+      "name": "じゃんぜ松村",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 2543,
+      "userId": 2543,
+      "player": "じゃんぜ村村",
+      "name": "じゃんぜ村村",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 37097,
+      "userId": 37097,
+      "player": "たこになりたい",
+      "name": "たこになりたい",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 4083,
+      "userId": 4083,
+      "player": "とり🐥",
+      "name": "とり🐥",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 7542,
+      "userId": 7542,
+      "player": "みんたん",
+      "name": "みんたん",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 4935,
+      "userId": 4935,
+      "player": "モルペコ",
+      "name": "モルペコ",
+      "points": 360
+    },
+    {
+      "rank": 70,
+      "playerId": 29654,
+      "userId": 29654,
+      "player": "ヤマタイ",
+      "name": "ヤマタイ",
+      "points": 360
+    },
+    {
+      "rank": 84,
+      "playerId": 14762,
+      "userId": 14762,
+      "player": "つんま",
+      "name": "つんま",
+      "points": 324
+    },
+    {
+      "rank": 84,
+      "playerId": 462,
+      "userId": 462,
+      "player": "ナツメ🌀/はっちCS",
+      "name": "ナツメ🌀/はっちCS",
+      "points": 324
+    },
+    {
+      "rank": 86,
+      "playerId": 9433,
+      "userId": 9433,
+      "player": "あさば こうぞう",
+      "name": "あさば こうぞう",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 2206,
+      "userId": 2206,
+      "player": "おつま",
+      "name": "おつま",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 5628,
+      "userId": 5628,
+      "player": "とく",
+      "name": "とく",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 39592,
+      "userId": 39592,
+      "player": "ブラロ",
+      "name": "ブラロ",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 27542,
+      "userId": 27542,
+      "player": "ゆうたX",
+      "name": "ゆうたX",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 46971,
+      "userId": 46971,
+      "player": "ヨシア",
+      "name": "ヨシア",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 262,
+      "userId": 262,
+      "player": "ランディ/はっちCS",
+      "name": "ランディ/はっちCS",
+      "points": 312
+    },
+    {
+      "rank": 86,
+      "playerId": 4704,
+      "userId": 4704,
+      "player": "健康優良児",
+      "name": "健康優良児",
+      "points": 312
+    },
+    {
+      "rank": 94,
+      "playerId": 302,
+      "userId": 302,
+      "player": "・ぺこてん・",
+      "name": "・ぺこてん・",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 3716,
+      "userId": 3716,
+      "player": "KG",
+      "name": "KG",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 34344,
+      "userId": 34344,
+      "player": "あちらをご覧ください",
+      "name": "あちらをご覧ください",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 3137,
+      "userId": 3137,
+      "player": "あなろぐ",
+      "name": "あなろぐ",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 256,
+      "userId": 256,
+      "player": "ゲキカラ🖖",
+      "name": "ゲキカラ🖖",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 33063,
+      "userId": 33063,
+      "player": "じゃんぜ宮村",
+      "name": "じゃんぜ宮村",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 25454,
+      "userId": 25454,
+      "player": "とりのてば",
+      "name": "とりのてば",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 2457,
+      "userId": 2457,
+      "player": "よしぞう",
+      "name": "よしぞう",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 16784,
+      "userId": 16784,
+      "player": "よしもと",
+      "name": "よしもと",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 30172,
+      "userId": 30172,
+      "player": "よぴよぴお",
+      "name": "よぴよぴお",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 3877,
+      "userId": 3877,
+      "player": "リキセキタクジン",
+      "name": "リキセキタクジン",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 5983,
+      "userId": 5983,
+      "player": "ロッピー",
+      "name": "ロッピー",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 27260,
+      "userId": 27260,
+      "player": "潔世一",
+      "name": "潔世一",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 324,
+      "userId": 324,
+      "player": "青島 優子🐧",
+      "name": "青島 優子🐧",
+      "points": 300
+    },
+    {
+      "rank": 94,
+      "playerId": 2406,
+      "userId": 2406,
+      "player": "戦犯",
+      "name": "戦犯",
+      "points": 300
+    }
+  ]
+}
